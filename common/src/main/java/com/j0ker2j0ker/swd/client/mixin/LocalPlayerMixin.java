@@ -1,6 +1,7 @@
 package com.j0ker2j0ker.swd.client.mixin;
 
 import com.j0ker2j0ker.swd.client.util.SaveManager;
+import com.j0ker2j0ker.swd.client.Swd;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
 import org.spongepowered.asm.mixin.Mixin;
@@ -10,6 +11,15 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(LocalPlayer.class)
 public class LocalPlayerMixin {
+
+    @Inject(method = "tick", at = @At("TAIL"))
+    private void stopSavingOnDeath(CallbackInfo ci) {
+        LocalPlayer player = (LocalPlayer) (Object) this;
+        if (Swd.CONFIG != null && Swd.CONFIG.stopSavingOnDeath
+                && SaveManager.isSaving && player.isDeadOrDying()) {
+            SaveManager.stop();
+        }
+    }
 
     @Inject(method = "sendOpenInventory", at = @At("HEAD"))
     public void sendOpenInventory(CallbackInfo ci) {

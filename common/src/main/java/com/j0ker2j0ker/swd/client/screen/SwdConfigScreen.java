@@ -50,6 +50,11 @@ public class SwdConfigScreen extends Screen {
             Component.translatable("swd.tooltip.resume_downloads.2")
     );
 
+    private static final List<Component> STOP_ON_DEATH_DESC = List.of(
+            Component.translatable("swd.tooltip.stop_saving_on_death.1"),
+            Component.translatable("swd.tooltip.stop_saving_on_death.2")
+    );
+
     private static final List<Component> NOTIFICATION_DESC = List.of(
             Component.translatable("swd.tooltip.notification_mode.1"),
             Component.translatable("swd.tooltip.notification_mode.2")
@@ -117,9 +122,16 @@ public class SwdConfigScreen extends Screen {
                 value -> Swd.CONFIG.resumeDownloads = value
         ));
 
+        this.settings.add(new BooleanSettingEntry(
+                Component.translatable("swd.screen.config.label.stop_saving_on_death"),
+                STOP_ON_DEATH_DESC, labelX, 95, controlX, 90,
+                () -> Swd.CONFIG.stopSavingOnDeath,
+                value -> Swd.CONFIG.stopSavingOnDeath = value
+        ));
+
         this.settings.add(new EnumSettingEntry<>(
                 Component.translatable("swd.screen.config.label.notification_mode"),
-                NOTIFICATION_DESC, labelX, 95, controlX, 90, 150,
+                NOTIFICATION_DESC, labelX, 120, controlX, 115, 150,
                 SwdConfig.NotificationMode.class,
                 mode -> Component.translatable("swd.screen.config.notification_mode." + mode.name().toLowerCase()),
                 () -> Swd.CONFIG.notificationMode,

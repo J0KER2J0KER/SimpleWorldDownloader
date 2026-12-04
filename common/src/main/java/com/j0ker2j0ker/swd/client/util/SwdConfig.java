@@ -17,6 +17,7 @@ public class SwdConfig {
 
     public String saveWorldTo = "";
     public boolean autoDownload = false;
+    public boolean stopSavingOnDeath = false;
     public boolean resumeDownloads = true;
     public NotificationMode notificationMode = NotificationMode.ACTIONBAR;
     public boolean includeEntities = true;
