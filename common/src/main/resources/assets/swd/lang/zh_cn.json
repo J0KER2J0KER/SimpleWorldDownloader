@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "锁定未交易的村民：",
   "swd.screen.config.label.chunk_resave_delay": "区块重新保存延迟",
   "swd.tooltip.lock_untraded_villagers.1": "给予未交易的村民 1 点经验，以便在加载存档时",
-  "swd.tooltip.lock_untraded_villagers.2": "保留他们的交易内容。"
+  "swd.tooltip.lock_untraded_villagers.2": "保留他们的交易内容。",
+  "swd.screen.config.label.stop_saving_on_death": "死亡时停止保存：",
+  "swd.tooltip.stop_saving_on_death.1": "玩家死亡时自动停止",
+  "swd.tooltip.stop_saving_on_death.2": "保存世界。"
 }

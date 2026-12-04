@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "வர்த்தகம் செய்யாத கிராமவாசிகளைப் பூட்டு:",
   "swd.screen.config.label.chunk_resave_delay": "சங்க் மீண்டும் சேமிக்கப்படும் தாமதம்",
   "swd.tooltip.lock_untraded_villagers.1": "வர்த்தகம் செய்யாத கிராமவாசிகளுக்கு 1 XP கொடுங்கள், அதனால்",
-  "swd.tooltip.lock_untraded_villagers.2": "உலகம் ஏற்றப்படும்போது அவர்களின் வர்த்தகம் காக்கப்படும்."
+  "swd.tooltip.lock_untraded_villagers.2": "உலகம் ஏற்றப்படும்போது அவர்களின் வர்த்தகம் காக்கப்படும்.",
+  "swd.screen.config.label.stop_saving_on_death": "இறக்கும்போது சேமிப்பதை நிறுத்து:",
+  "swd.tooltip.stop_saving_on_death.1": "உங்கள் வீரர் இறந்ததும் உலகைச் சேமிப்பதை",
+  "swd.tooltip.stop_saving_on_death.2": "தானாக நிறுத்து."
 }

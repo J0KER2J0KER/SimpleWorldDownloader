@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "व्यापार न किए ग्रामीणों को लॉक करें:",
   "swd.screen.config.label.chunk_resave_delay": "चंक को फिर से सहेजने में देरी",
   "swd.tooltip.lock_untraded_villagers.1": "व्यापार न किए गए ग्रामीणों को 1 XP दें ताकि वे",
-  "swd.tooltip.lock_untraded_villagers.2": "दुनिया लोड होने पर अपने व्यापार बनाए रखें।"
+  "swd.tooltip.lock_untraded_villagers.2": "दुनिया लोड होने पर अपने व्यापार बनाए रखें।",
+  "swd.screen.config.label.stop_saving_on_death": "मृत्यु पर सहेजना रोकें:",
+  "swd.tooltip.stop_saving_on_death.1": "खिलाड़ी के मरने पर दुनिया सहेजना",
+  "swd.tooltip.stop_saving_on_death.2": "अपने आप रोकें।"
 }

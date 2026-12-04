@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Kunci penduduk yang belum ditukar:",
   "swd.screen.config.label.chunk_resave_delay": "Jeda sebelum menyimpan ulang chunk",
   "swd.tooltip.lock_untraded_villagers.1": "Beri penduduk desa 1 XP agar mereka menyimpan",
-  "swd.tooltip.lock_untraded_villagers.2": "perdagangan mereka saat dunia yang disimpan dimuat."
+  "swd.tooltip.lock_untraded_villagers.2": "perdagangan mereka saat dunia yang disimpan dimuat.",
+  "swd.screen.config.label.stop_saving_on_death": "Hentikan penyimpanan saat mati:",
+  "swd.tooltip.stop_saving_on_death.1": "Otomatis hentikan penyimpanan dunia",
+  "swd.tooltip.stop_saving_on_death.2": "ketika karaktermu mati."
 }

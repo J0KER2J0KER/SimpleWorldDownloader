@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Заключи селяните без търговия:",
   "swd.screen.config.label.chunk_resave_delay": "Забавяне преди повторно запазване на чънка",
   "swd.tooltip.lock_untraded_villagers.1": "Дава 1 XP на селяните без търговия, за да запазят",
-  "swd.tooltip.lock_untraded_villagers.2": "търговията си при зареждане на запазения свят."
+  "swd.tooltip.lock_untraded_villagers.2": "търговията си при зареждане на запазения свят.",
+  "swd.screen.config.label.stop_saving_on_death": "Спиране на запазването при смърт:",
+  "swd.tooltip.stop_saving_on_death.1": "Автоматично спиране на запазването на света,",
+  "swd.tooltip.stop_saving_on_death.2": "когато героят ви умре."
 }
-

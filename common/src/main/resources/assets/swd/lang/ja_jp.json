@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "未取引の村人を固定:",
   "swd.screen.config.label.chunk_resave_delay": "チャンク再保存までの遅延",
   "swd.tooltip.lock_untraded_villagers.1": "未取引の村人にXPを1与え、セーブされた世界が",
-  "swd.tooltip.lock_untraded_villagers.2": "読み込まれた時に取引を保持できるようにします。"
+  "swd.tooltip.lock_untraded_villagers.2": "読み込まれた時に取引を保持できるようにします。",
+  "swd.screen.config.label.stop_saving_on_death": "死亡時に保存を停止:",
+  "swd.tooltip.stop_saving_on_death.1": "プレイヤーが死亡したとき、ワールドの保存を",
+  "swd.tooltip.stop_saving_on_death.2": "自動的に停止します。"
 }

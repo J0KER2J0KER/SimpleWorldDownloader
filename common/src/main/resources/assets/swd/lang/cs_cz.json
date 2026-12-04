@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Uzamknout neobchodované vesničany:",
   "swd.screen.config.label.chunk_resave_delay": "Zpoždění opětovného uložení chunku",
   "swd.tooltip.lock_untraded_villagers.1": "Dá neobchodovaným vesničanům 1 XP, aby si zachovali",
-  "swd.tooltip.lock_untraded_villagers.2": "své obchody při načtení uloženého světa."
+  "swd.tooltip.lock_untraded_villagers.2": "své obchody při načtení uloženého světa.",
+  "swd.screen.config.label.stop_saving_on_death": "Zastavit ukládání při smrti:",
+  "swd.tooltip.stop_saving_on_death.1": "Automaticky zastavit ukládání světa,",
+  "swd.tooltip.stop_saving_on_death.2": "když vaše postava zemře."
 }
-

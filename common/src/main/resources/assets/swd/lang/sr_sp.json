@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Zaključaj seljane bez trgovine:",
   "swd.screen.config.label.chunk_resave_delay": "Одлагање поновног чувања чанка",
   "swd.tooltip.lock_untraded_villagers.1": "Daj seljanima bez trgovine 1 XP kako bi zadržali",
-  "swd.tooltip.lock_untraded_villagers.2": "svoje trgovine kada se učita sačuvani svet."
+  "swd.tooltip.lock_untraded_villagers.2": "svoje trgovine kada se učita sačuvani svet.",
+  "swd.screen.config.label.stop_saving_on_death": "Заустави чување при смрти:",
+  "swd.tooltip.stop_saving_on_death.1": "Аутоматски заустави чување света",
+  "swd.tooltip.stop_saving_on_death.2": "када твој лик умре."
 }

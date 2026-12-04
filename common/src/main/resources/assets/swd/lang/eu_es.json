@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Blokeatu trukatu gabeko herritarrak:",
   "swd.screen.config.label.chunk_resave_delay": "Zatia berriro gordetzeko atzerapena",
   "swd.tooltip.lock_untraded_villagers.1": "Eman 1 XP trukatu gabeko herritarrei, gordetako mundua",
-  "swd.tooltip.lock_untraded_villagers.2": "kargatzean haien trukeak mantendu ditzaten."
+  "swd.tooltip.lock_untraded_villagers.2": "kargatzean haien trukeak mantendu ditzaten.",
+  "swd.screen.config.label.stop_saving_on_death": "Gelditu gordetzea hiltzean:",
+  "swd.tooltip.stop_saving_on_death.1": "Gelditu mundua automatikoki gordetzea",
+  "swd.tooltip.stop_saving_on_death.2": "zure jokalaria hiltzen denean."
 }
-

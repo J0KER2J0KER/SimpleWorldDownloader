@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Заблокировать жителей без торгов:",
   "swd.screen.config.label.chunk_resave_delay": "Задержка перед повторным сохранением чанка",
   "swd.tooltip.lock_untraded_villagers.1": "Дайте жителям без торгов 1 ед. опыта, чтобы они сохранили",
-  "swd.tooltip.lock_untraded_villagers.2": "свои торги при загрузке сохраненного мира."
+  "swd.tooltip.lock_untraded_villagers.2": "свои торги при загрузке сохраненного мира.",
+  "swd.screen.config.label.stop_saving_on_death": "Остановить сохранение при смерти:",
+  "swd.tooltip.stop_saving_on_death.1": "Автоматически остановить сохранение мира,",
+  "swd.tooltip.stop_saving_on_death.2": "когда ваш персонаж умирает."
 }

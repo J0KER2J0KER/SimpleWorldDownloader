@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Gidde gilisgávppis haga gilihat:",
   "swd.screen.config.label.chunk_resave_delay": "Mannanbihttá ođđasit vurket áigi",
   "swd.tooltip.lock_untraded_villagers.1": "Atte gilihahttiide 1 XP vai sii bisuhit",
-  "swd.tooltip.lock_untraded_villagers.2": "gávppašemiid go vurkejuvvon máilbmi vižžojuvvo."
+  "swd.tooltip.lock_untraded_villagers.2": "gávppašemiid go vurkejuvvon máilbmi vižžojuvvo.",
+  "swd.screen.config.label.stop_saving_on_death": "Heaittit vurkemis jápmima dihte:",
+  "swd.tooltip.stop_saving_on_death.1": "Heaittit máilmmi vurkemis automáhtalaččat,",
+  "swd.tooltip.stop_saving_on_death.2": "go du spealli jápmá."
 }

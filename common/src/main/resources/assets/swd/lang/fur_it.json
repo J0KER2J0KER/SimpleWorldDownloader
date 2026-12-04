@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Bloche vilans cence scambis:",
   "swd.screen.config.label.chunk_resave_delay": "Ritart par tornâ a salvâ il chunk",
   "swd.tooltip.lock_untraded_villagers.1": "Da 1 XP ai vilans cence scambis par mantignî i lôr",
-  "swd.tooltip.lock_untraded_villagers.2": "scambis cuant che al ven cjamât il mont."
+  "swd.tooltip.lock_untraded_villagers.2": "scambis cuant che al ven cjamât il mont.",
+  "swd.screen.config.label.stop_saving_on_death": "Fer di salvâ cuant che tu mûrs:",
+  "swd.tooltip.stop_saving_on_death.1": "Fer di salvâ in automatic la tô partide",
+  "swd.tooltip.stop_saving_on_death.2": "cuant che il to personâl al mûr."
 }
-

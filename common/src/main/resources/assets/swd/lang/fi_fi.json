@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Lukitse kauppaamattomat kyläläiset:",
   "swd.screen.config.label.chunk_resave_delay": "Lohkon uudelleentallennuksen viive",
   "swd.tooltip.lock_untraded_villagers.1": "Anna kauppaamattomille kyläläisille 1 XP, jotta ne säilyttävät",
-  "swd.tooltip.lock_untraded_villagers.2": "kauppansa, kun tallennettu maailma ladataan."
+  "swd.tooltip.lock_untraded_villagers.2": "kauppansa, kun tallennettu maailma ladataan.",
+  "swd.screen.config.label.stop_saving_on_death": "Lopeta tallennus kuollessa:",
+  "swd.tooltip.stop_saving_on_death.1": "Lopeta maailman tallentaminen automaattisesti,",
+  "swd.tooltip.stop_saving_on_death.2": "kun pelaajasi kuolee."
 }
-

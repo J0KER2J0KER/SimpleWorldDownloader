@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "鎖未交易之民：",
   "swd.screen.config.label.chunk_resave_delay": "區塊重存之延遲",
   "swd.tooltip.lock_untraded_villagers.1": "賜未交易之民一經驗以存其",
-  "swd.tooltip.lock_untraded_villagers.2": "交易之物於載世之時。"
+  "swd.tooltip.lock_untraded_villagers.2": "交易之物於載世之時。",
+  "swd.screen.config.label.stop_saving_on_death": "死時停止保存：",
+  "swd.tooltip.stop_saving_on_death.1": "於玩家死亡時自動停止",
+  "swd.tooltip.stop_saving_on_death.2": "保存此世界。"
 }

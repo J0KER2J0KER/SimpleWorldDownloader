@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Կողպել չվաճառված գյուղացիներին:",
   "swd.screen.config.label.chunk_resave_delay": "Չանկի կրկին պահպանման ուշացում",
   "swd.tooltip.lock_untraded_villagers.1": "Տվեք չվաճառված գյուղացիներին 1 XP, որպեսզի պահպանեն",
-  "swd.tooltip.lock_untraded_villagers.2": "իրենց առևտուրը աշխարհը բեռնելիս:"
+  "swd.tooltip.lock_untraded_villagers.2": "իրենց առևտուրը աշխարհը բեռնելիս:",
+  "swd.screen.config.label.stop_saving_on_death": "Դադարեցնել պահպանումը մահանալիս՝",
+  "swd.tooltip.stop_saving_on_death.1": "Աշխարհի պահպանումն ինքնաբերաբար դադարեցնել,",
+  "swd.tooltip.stop_saving_on_death.2": "երբ քո խաղացողը մահանա։"
 }

@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "נעילת כפריים ללא מסחר:",
   "swd.screen.config.label.chunk_resave_delay": "השהיה לפני שמירת המקטע מחדש",
   "swd.tooltip.lock_untraded_villagers.1": "תן לכפריים ללא מסחר 1 XP כדי שישמרו על",
-  "swd.tooltip.lock_untraded_villagers.2": "ההצעות שלהם בעת טעינת העולם השמור."
+  "swd.tooltip.lock_untraded_villagers.2": "ההצעות שלהם בעת טעינת העולם השמור.",
+  "swd.screen.config.label.stop_saving_on_death": "עצירת השמירה במוות:",
+  "swd.tooltip.stop_saving_on_death.1": "להפסיק אוטומטית את שמירת העולם",
+  "swd.tooltip.stop_saving_on_death.2": "כשהדמות שלך מתה."
 }

@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Lås obytta bybor:",
   "swd.screen.config.label.chunk_resave_delay": "Fördröjning innan chunken sparas igen",
   "swd.tooltip.lock_untraded_villagers.1": "Ge obytta bybor 1 XP så att de behåller sina",
-  "swd.tooltip.lock_untraded_villagers.2": "byten när den sparade världen laddas."
+  "swd.tooltip.lock_untraded_villagers.2": "byten när den sparade världen laddas.",
+  "swd.screen.config.label.stop_saving_on_death": "Sluta spara vid dödsfall:",
+  "swd.tooltip.stop_saving_on_death.1": "Sluta automatiskt spara världen",
+  "swd.tooltip.stop_saving_on_death.2": "när din spelare dör."
 }

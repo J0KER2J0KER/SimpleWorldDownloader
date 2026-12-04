@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Худалдаа хийгээгүй тосгоны иргэдийг түгжих:",
   "swd.screen.config.label.chunk_resave_delay": "Хэсгийг дахин хадгалах саатал",
   "swd.tooltip.lock_untraded_villagers.1": "Дэлхийг ачаалах үед худалдаагаа хадгалахын тулд",
-  "swd.tooltip.lock_untraded_villagers.2": "худалдаа хийгээгүй тосгоны иргэдэд 1 XP өг."
+  "swd.tooltip.lock_untraded_villagers.2": "худалдаа хийгээгүй тосгоны иргэдэд 1 XP өг.",
+  "swd.screen.config.label.stop_saving_on_death": "Үхэхэд хадгалахыг зогсоох:",
+  "swd.tooltip.stop_saving_on_death.1": "Тоглогч үхэхэд ертөнцийг хадгалахыг",
+  "swd.tooltip.stop_saving_on_death.2": "автоматаар зогсооно."
 }

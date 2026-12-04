@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Prennañ ar vilajened hep eskemm:",
   "swd.screen.config.label.chunk_resave_delay": "Amzer dale evit enrollañ ar rann adarre",
   "swd.tooltip.lock_untraded_villagers.1": "Reiñ a ra 1 XP d'ar vilajened evit mirout",
-  "swd.tooltip.lock_untraded_villagers.2": "o eskemmoù pa vez karget ar bed enrollat."
+  "swd.tooltip.lock_untraded_villagers.2": "o eskemmoù pa vez karget ar bed enrollat.",
+  "swd.screen.config.label.stop_saving_on_death": "Paouez da enrollañ pa verv:",
+  "swd.tooltip.stop_saving_on_death.1": "Paouez ent emgefre da enrollañ ar bed",
+  "swd.tooltip.stop_saving_on_death.2": "pa varv ho c'hoarier."
 }

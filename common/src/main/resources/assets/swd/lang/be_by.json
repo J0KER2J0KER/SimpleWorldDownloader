@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Заблакаваць жыхароў без гандлю:",
   "swd.screen.config.label.chunk_resave_delay": "Затрымка паўторнага захавання чанка",
   "swd.tooltip.lock_untraded_villagers.1": "Дайце жыхарам без гандлю 1 вопыт, каб яны захавалі",
-  "swd.tooltip.lock_untraded_villagers.2": "свой гандаль пры загрузцы захаванага свету."
+  "swd.tooltip.lock_untraded_villagers.2": "свой гандаль пры загрузцы захаванага свету.",
+  "swd.screen.config.label.stop_saving_on_death": "Спыняць захаванне пасля смерці:",
+  "swd.tooltip.stop_saving_on_death.1": "Аўтаматычна спыняць захаванне свету,",
+  "swd.tooltip.stop_saving_on_death.2": "калі гіне ваш гулец."
 }
-

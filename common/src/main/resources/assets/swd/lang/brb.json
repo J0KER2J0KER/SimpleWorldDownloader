@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Ongeruilde dorpelinge vastzette:",
   "swd.screen.config.label.chunk_resave_delay": "Chunk weer opslaan vertraging",
   "swd.tooltip.lock_untraded_villagers.1": "Gift ongeruilde dorpelinge 1 XP zoeda ze hun",
-  "swd.tooltip.lock_untraded_villagers.2": "handel houwe as de wereld word gelaje."
+  "swd.tooltip.lock_untraded_villagers.2": "handel houwe as de wereld word gelaje.",
+  "swd.screen.config.label.stop_saving_on_death": "Stoppe mè opsloan as geej doot gaot:",
+  "swd.tooltip.stop_saving_on_death.1": "Stop vanzelf mè het opsloan van de wereld",
+  "swd.tooltip.stop_saving_on_death.2": "as aawe speuler doot gaot."
 }
-

@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Illokkja r-raħħala li ma tpartitx:",
   "swd.screen.config.label.chunk_resave_delay": "Dewmien qabel terġa’ tissejvja l-chunk",
   "swd.tooltip.lock_untraded_villagers.1": "Agħti r-raħħala 1 XP biex iżommu n-negozji",
-  "swd.tooltip.lock_untraded_villagers.2": "tagħhom meta tgħabbi d-dinja ffrankata."
+  "swd.tooltip.lock_untraded_villagers.2": "tagħhom meta tgħabbi d-dinja ffrankata.",
+  "swd.screen.config.label.stop_saving_on_death": "Waqqaf l-iffrankar mal-mewt:",
+  "swd.tooltip.stop_saving_on_death.1": "Waqqaf awtomatikament l-iffrankar tad-dinja",
+  "swd.tooltip.stop_saving_on_death.2": "meta jmut il-plejer tiegħek."
 }

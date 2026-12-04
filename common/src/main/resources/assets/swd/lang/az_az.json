@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Ticarətsiz kəndliləri kilidlə:",
   "swd.screen.config.label.chunk_resave_delay": "Bölmənin yenidən saxlanma gecikməsi",
   "swd.tooltip.lock_untraded_villagers.1": "Ticarətsiz kəndlilərə 1 XP ver ki, dünya yüklənəndə",
-  "swd.tooltip.lock_untraded_villagers.2": "ticarətlərini qoruya bilsinlər."
+  "swd.tooltip.lock_untraded_villagers.2": "ticarətlərini qoruya bilsinlər.",
+  "swd.screen.config.label.stop_saving_on_death": "Ölüm zamanı yadda saxlamağı dayandır:",
+  "swd.tooltip.stop_saving_on_death.1": "Oyunçu öləndə dünyanı yadda saxlamağı",
+  "swd.tooltip.stop_saving_on_death.2": "avtomatik dayandır."
 }
-

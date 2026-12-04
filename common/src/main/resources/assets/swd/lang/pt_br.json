@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Bloquear aldeões sem trocas:",
   "swd.screen.config.label.chunk_resave_delay": "Atraso para voltar a guardar o chunk",
   "swd.tooltip.lock_untraded_villagers.1": "Dê 1 XP aos aldeões sem trocas para que mantenham",
-  "swd.tooltip.lock_untraded_villagers.2": "suas trocas quando o mundo salvo for carregado."
+  "swd.tooltip.lock_untraded_villagers.2": "suas trocas quando o mundo salvo for carregado.",
+  "swd.screen.config.label.stop_saving_on_death": "Parar de salvar ao morrer:",
+  "swd.tooltip.stop_saving_on_death.1": "Parar automaticamente de salvar o mundo",
+  "swd.tooltip.stop_saving_on_death.2": "quando seu personagem morrer."
 }

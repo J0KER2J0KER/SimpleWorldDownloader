@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "ล็อคชาวบ้านที่ยังไม่ได้แลกเปลี่ยน:",
   "swd.screen.config.label.chunk_resave_delay": "หน่วงเวลาก่อนบันทึกชังก์อีกครั้ง",
   "swd.tooltip.lock_untraded_villagers.1": "มอบ XP 1 หน่วยให้ชาวบ้านที่ยังไม่ได้แลกเปลี่ยน",
-  "swd.tooltip.lock_untraded_villagers.2": "เพื่อรักษาการแลกเปลี่ยนไว้เมื่อโหลดโลกที่บันทึกไว้"
+  "swd.tooltip.lock_untraded_villagers.2": "เพื่อรักษาการแลกเปลี่ยนไว้เมื่อโหลดโลกที่บันทึกไว้",
+  "swd.screen.config.label.stop_saving_on_death": "หยุดบันทึกเมื่อตาย:",
+  "swd.tooltip.stop_saving_on_death.1": "หยุดบันทึกโลกโดยอัตโนมัติ",
+  "swd.tooltip.stop_saving_on_death.2": "เมื่อผู้เล่นของคุณตาย"
 }

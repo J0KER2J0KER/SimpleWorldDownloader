@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Tepë úmanca nostalë:",
   "swd.screen.config.label.chunk_resave_delay": "Chunk hora-lúmë",
   "swd.tooltip.lock_untraded_villagers.1": "Anta úmanca nostalë 1 XP yé tyarë mancalë",
-  "swd.tooltip.lock_untraded_villagers.2": "yé martya arda."
+  "swd.tooltip.lock_untraded_villagers.2": "yé martya arda.",
+  "swd.screen.config.label.stop_saving_on_death": "Pusta i hemen sina qualme:",
+  "swd.tooltip.stop_saving_on_death.1": "Pusta i nér quetë i Ambar",
+  "swd.tooltip.stop_saving_on_death.2": "ilqua yéva i tyaliéva qualme."
 }

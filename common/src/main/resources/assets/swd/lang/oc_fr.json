@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Varrolhar los vilatgeses sens escambis:",
   "swd.screen.config.label.chunk_resave_delay": "Relambi abans de tornar enregistrar lo chunk",
   "swd.tooltip.lock_untraded_villagers.1": "Donatz 1 XP als vilatgeses sens escambis per que gardon",
-  "swd.tooltip.lock_untraded_villagers.2": "lors escambis al cargament del mond."
+  "swd.tooltip.lock_untraded_villagers.2": "lors escambis al cargament del mond.",
+  "swd.screen.config.label.stop_saving_on_death": "Arrestar l’enregistrament a la mòrt:",
+  "swd.tooltip.stop_saving_on_death.1": "Arrestar automaticament l’enregistrament del mond",
+  "swd.tooltip.stop_saving_on_death.2": "quand morís vòstre personatge."
 }

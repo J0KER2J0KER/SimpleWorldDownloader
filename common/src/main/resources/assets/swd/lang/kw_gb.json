@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Kloya trevesigyon heb marghas:",
   "swd.screen.config.label.chunk_resave_delay": "Termyn a-ragta kerdhya an rann arta",
   "swd.tooltip.lock_untraded_villagers.1": "Ro 1 XP dhe drevesigyon rag gwitha aga marghasow",
-  "swd.tooltip.lock_untraded_villagers.2": "pan vo kargys an bys gwithys."
+  "swd.tooltip.lock_untraded_villagers.2": "pan vo kargys an bys gwithys.",
+  "swd.screen.config.label.stop_saving_on_death": "Hedhi gorra pan vedh:",
+  "swd.tooltip.stop_saving_on_death.1": "Hedhi gorra an vor an ober,",
+  "swd.tooltip.stop_saving_on_death.2": "pan vedh dha gwarior."
 }

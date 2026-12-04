@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Заклучи селани без трговија:",
   "swd.screen.config.label.chunk_resave_delay": "Одложување пред повторно зачувување на делот",
   "swd.tooltip.lock_untraded_villagers.1": "Дај на селаните без трговија 1 XP за да ги задржат",
-  "swd.tooltip.lock_untraded_villagers.2": "своите трговии кога ќе се вчита зачуваниот свет."
+  "swd.tooltip.lock_untraded_villagers.2": "своите трговии кога ќе се вчита зачуваниот свет.",
+  "swd.screen.config.label.stop_saving_on_death": "Запри зачувување при смрт:",
+  "swd.tooltip.stop_saving_on_death.1": "Автоматски прекини со зачувување на светот",
+  "swd.tooltip.stop_saving_on_death.2": "кога ќе умре твојот лик."
 }

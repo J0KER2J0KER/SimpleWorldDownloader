@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Bloquiar aldeanos ensin intercambios:",
   "swd.screen.config.label.chunk_resave_delay": "Retardu pa volver guardar bloques",
   "swd.tooltip.lock_untraded_villagers.1": "Da a los aldeanos ensin intercambios 1 d'esperiencia p'asina",
-  "swd.tooltip.lock_untraded_villagers.2": "caltener los intercambios al cargar el mundu."
+  "swd.tooltip.lock_untraded_villagers.2": "caltener los intercambios al cargar el mundu.",
+  "swd.screen.config.label.stop_saving_on_death": "Dexar de guardar al morrer:",
+  "swd.tooltip.stop_saving_on_death.1": "Dexa de guardar el mundu automáticamente",
+  "swd.tooltip.stop_saving_on_death.2": "cuando muerra’l personaxe."
 }
-

@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Сәүдә итмәгән авылдашларны бикләү:",
   "swd.screen.config.label.chunk_resave_delay": "Чанкны кабат саклау тоткарлыгы",
   "swd.tooltip.lock_untraded_villagers.1": "Дөнья йөкләнгәндә сәүдәләрен саклап калсыннар өчен",
-  "swd.tooltip.lock_untraded_villagers.2": "сәүдә итмәгән авылдашларга 1 XP бирегез."
+  "swd.tooltip.lock_untraded_villagers.2": "сәүдә итмәгән авылдашларга 1 XP бирегез.",
+  "swd.screen.config.label.stop_saving_on_death": "Үлгәндә саклауны туктат:",
+  "swd.tooltip.stop_saving_on_death.1": "Уенчың үлгәч, дөньяны саклауны",
+  "swd.tooltip.stop_saving_on_death.2": "автоматик рәвештә туктат."
 }

@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Κλείδωμα χωρικών χωρίς συναλλαγές:",
   "swd.screen.config.label.chunk_resave_delay": "Καθυστέρηση επαναποθήκευσης τμήματος",
   "swd.tooltip.lock_untraded_villagers.1": "Δώστε 1 XP στους χωρικούς ώστε να κρατήσουν",
-  "swd.tooltip.lock_untraded_villagers.2": "τις συναλλαγές τους όταν φορτώνεται ο κόσμος."
+  "swd.tooltip.lock_untraded_villagers.2": "τις συναλλαγές τους όταν φορτώνεται ο κόσμος.",
+  "swd.screen.config.label.stop_saving_on_death": "Διακοπή αποθήκευσης στον θάνατο:",
+  "swd.tooltip.stop_saving_on_death.1": "Αυτόματη διακοπή αποθήκευσης του κόσμου",
+  "swd.tooltip.stop_saving_on_death.2": "όταν πεθάνει ο παίκτης σου."
 }
-

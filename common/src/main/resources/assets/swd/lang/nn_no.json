@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Lås ubytta landsbybuarar:",
   "swd.screen.config.label.chunk_resave_delay": "Forseinking før chunken blir lagra på nytt",
   "swd.tooltip.lock_untraded_villagers.1": "Gje ubytta landsbybuarar 1 XP slik at dei beheld",
-  "swd.tooltip.lock_untraded_villagers.2": "handlane sine når den lagra verda vert lasta inn."
+  "swd.tooltip.lock_untraded_villagers.2": "handlane sine når den lagra verda vert lasta inn.",
+  "swd.screen.config.label.stop_saving_on_death": "Stopp lagring når du døyr:",
+  "swd.tooltip.stop_saving_on_death.1": "Stopp automatisk lagringa av verda",
+  "swd.tooltip.stop_saving_on_death.2": "når spelaren din døyr."
 }

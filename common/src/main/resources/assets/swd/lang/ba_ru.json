@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Ungehandelte Dorfbewohna sperrn:",
   "swd.screen.config.label.chunk_resave_delay": "Задержка повторного сохранения чанка",
   "swd.tooltip.lock_untraded_villagers.1": "Gibt ungehandelten Dorfbewohnan 1 XP, damit's eanare",
-  "swd.tooltip.lock_untraded_villagers.2": "Angebote behaltn, wenn de gspeicherte Welt gladn wird."
+  "swd.tooltip.lock_untraded_villagers.2": "Angebote behaltn, wenn de gspeicherte Welt gladn wird.",
+  "swd.screen.config.label.stop_saving_on_death": "Үлгәндә һаҡлауҙы туҡтатырға:",
+  "swd.tooltip.stop_saving_on_death.1": "Уйынсы үлгәндә донъяны һаҡлауҙы",
+  "swd.tooltip.stop_saving_on_death.2": "автоматик туҡтатырға."
 }
-

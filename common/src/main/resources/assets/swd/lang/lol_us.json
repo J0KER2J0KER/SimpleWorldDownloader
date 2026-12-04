@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "LOK N00B VILJURS:",
   "swd.screen.config.label.chunk_resave_delay": "Chunk re-save delayz",
   "swd.tooltip.lock_untraded_villagers.1": "GIV N00B VILJURS 1 XP SO DEY KEEPS DER",
-  "swd.tooltip.lock_untraded_villagers.2": "TRADZ WEN UR WURLD IZ LOADED."
+  "swd.tooltip.lock_untraded_villagers.2": "TRADZ WEN UR WURLD IZ LOADED.",
+  "swd.screen.config.label.stop_saving_on_death": "STOPPZ SAVIN WEN U DYE!!",
+  "swd.tooltip.stop_saving_on_death.1": "STOPPZ SAVIN DA WURLD AUTO-MAGIK-LY",
+  "swd.tooltip.stop_saving_on_death.2": "WEN UR PLAYR DYEZ!!"
 }

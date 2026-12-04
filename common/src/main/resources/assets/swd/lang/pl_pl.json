@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Zablokuj osadników bez ofert:",
   "swd.screen.config.label.chunk_resave_delay": "Opóźnienie ponownego zapisu chunka",
   "swd.tooltip.lock_untraded_villagers.1": "Daj osadnikom bez ofert 1 PD, aby zachowali",
-  "swd.tooltip.lock_untraded_villagers.2": "swoje oferty po załadowaniu zapisanego świata."
+  "swd.tooltip.lock_untraded_villagers.2": "swoje oferty po załadowaniu zapisanego świata.",
+  "swd.screen.config.label.stop_saving_on_death": "Zatrzymaj zapisywanie po śmierci:",
+  "swd.tooltip.stop_saving_on_death.1": "Automatycznie zatrzymaj zapisywanie świata,",
+  "swd.tooltip.stop_saving_on_death.2": "gdy twoja postać zginie."
 }

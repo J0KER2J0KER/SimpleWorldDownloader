@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Lås ubesøgte landsbyboere:",
   "swd.screen.config.label.chunk_resave_delay": "Forsinkelse før chunken gemmes igen",
   "swd.tooltip.lock_untraded_villagers.1": "Giv landsbyboere uden handel 1 XP, så de beholder",
-  "swd.tooltip.lock_untraded_villagers.2": "deres handler, når den gemte verden indlæses."
+  "swd.tooltip.lock_untraded_villagers.2": "deres handler, når den gemte verden indlæses.",
+  "swd.screen.config.label.stop_saving_on_death": "Stop med at gemme ved død:",
+  "swd.tooltip.stop_saving_on_death.1": "Stop automatisk med at gemme verden,",
+  "swd.tooltip.stop_saving_on_death.2": "når din spiller dør."
 }
-

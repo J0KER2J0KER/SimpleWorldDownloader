@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Bloca vilan sensa scambi:",
   "swd.screen.config.label.chunk_resave_delay": "Ritard per salvà incoeu el chunk",
   "swd.tooltip.lock_untraded_villagers.1": "Dà 1 XP ai vilan sensa scambi per fà mantegnì",
-  "swd.tooltip.lock_untraded_villagers.2": "i sò scambi quant l'è caregad el mond salvad."
+  "swd.tooltip.lock_untraded_villagers.2": "i sò scambi quant l'è caregad el mond salvad.",
+  "swd.screen.config.label.stop_saving_on_death": "Fermà el salvà quand se moeur:",
+  "swd.tooltip.stop_saving_on_death.1": "Fermà in automatic el salvà del mond",
+  "swd.tooltip.stop_saving_on_death.2": "quand el tò personagg el moeur."
 }

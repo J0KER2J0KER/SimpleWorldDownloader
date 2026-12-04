@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Verrouiller les villageois sans échange :",
   "swd.screen.config.label.chunk_resave_delay": "Délai avant de réenregistrer le chunk",
   "swd.tooltip.lock_untraded_villagers.1": "Donne 1 XP aux villageois sans échange pour qu'ils",
-  "swd.tooltip.lock_untraded_villagers.2": "gardent leurs échanges au chargement du monde."
+  "swd.tooltip.lock_untraded_villagers.2": "gardent leurs échanges au chargement du monde.",
+  "swd.screen.config.label.stop_saving_on_death": "Arrêter la sauvegarde à la mort :",
+  "swd.tooltip.stop_saving_on_death.1": "Arrêter automatiquement la sauvegarde du monde",
+  "swd.tooltip.stop_saving_on_death.2": "quand votre personnage meurt."
 }
-

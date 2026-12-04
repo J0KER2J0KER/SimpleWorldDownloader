@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Glasáil sráidbhaileoirí gan trádáil:",
   "swd.screen.config.label.chunk_resave_delay": "Moill sula sábhálfar an blúire arís",
   "swd.tooltip.lock_untraded_villagers.1": "Tabhair 1 XP do shráidbhaileoirí ionas go gcoimeádfaidh siad",
-  "swd.tooltip.lock_untraded_villagers.2": "a gcuid trádálacha nuair a lódáiltear an domhan."
+  "swd.tooltip.lock_untraded_villagers.2": "a gcuid trádálacha nuair a lódáiltear an domhan.",
+  "swd.screen.config.label.stop_saving_on_death": "Stop den sábháil ar bhás:",
+  "swd.tooltip.stop_saving_on_death.1": "Stop sábháil an domhain go huathoibríoch",
+  "swd.tooltip.stop_saving_on_death.2": "nuair a fhaigheann do charachtar bás."
 }
-

@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "ჩაკეტეთ უვაჭრელი სოფლელები:",
   "swd.screen.config.label.chunk_resave_delay": "ჩანკის ხელახლა შენახვის დაყოვნება",
   "swd.tooltip.lock_untraded_villagers.1": "მიეცით უვაჭრელ სოფლელებს 1 XP, რათა შეინარჩუნონ",
-  "swd.tooltip.lock_untraded_villagers.2": "თავისი ვაჭრობა მსოფლიოს ჩატვირთვისას."
+  "swd.tooltip.lock_untraded_villagers.2": "თავისი ვაჭრობა მსოფლიოს ჩატვირთვისას.",
+  "swd.screen.config.label.stop_saving_on_death": "სიკვდილისას შენახვის შეწყვეტა:",
+  "swd.tooltip.stop_saving_on_death.1": "ავტომატურად შეწყვიტე სამყაროს შენახვა,",
+  "swd.tooltip.stop_saving_on_death.2": "როცა შენი მოთამაშე მოკვდება."
 }

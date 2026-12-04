@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Саудаласпаған тұрғындарды құлыптау:",
   "swd.screen.config.label.chunk_resave_delay": "Чанкіні қайта сақтау кідірісі",
   "swd.tooltip.lock_untraded_villagers.1": "Саудаласпаған тұрғындарға 1 XP беріңіз, олар әлем",
-  "swd.tooltip.lock_untraded_villagers.2": "жүктелгенде саудаларын сақтап қалуы үшін."
+  "swd.tooltip.lock_untraded_villagers.2": "жүктелгенде саудаларын сақтап қалуы үшін.",
+  "swd.screen.config.label.stop_saving_on_death": "Өлгенде сақтауды тоқтату:",
+  "swd.tooltip.stop_saving_on_death.1": "Ойыншы өлгенде әлемді сақтауды",
+  "swd.tooltip.stop_saving_on_death.2": "автоматты түрде тоқтату."
 }

@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "I-lock ang di nakipagkalakalang taganayon:",
   "swd.screen.config.label.chunk_resave_delay": "Pagkaantala bago muling i-save ang chunk",
   "swd.tooltip.lock_untraded_villagers.1": "Bigyan ng 1 XP ang mga taganayon para panatilihin ang",
-  "swd.tooltip.lock_untraded_villagers.2": "kanilang mga kalakal pag na-load na ang mundo."
+  "swd.tooltip.lock_untraded_villagers.2": "kanilang mga kalakal pag na-load na ang mundo.",
+  "swd.screen.config.label.stop_saving_on_death": "Itigil ang pag-save kapag namatay:",
+  "swd.tooltip.stop_saving_on_death.1": "Awtomatikong itigil ang pag-save ng mundo",
+  "swd.tooltip.stop_saving_on_death.2": "kapag namatay ang manlalaro mo."
 }

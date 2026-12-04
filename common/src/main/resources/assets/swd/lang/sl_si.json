@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Zakleni vaščane brez trgovine:",
   "swd.screen.config.label.chunk_resave_delay": "Zakasnitev pred ponovnim shranjevanjem območja",
   "swd.tooltip.lock_untraded_villagers.1": "Dajte vaščanom brez trgovine 1 XP, da ohranijo svoje",
-  "swd.tooltip.lock_untraded_villagers.2": "trgovine, ko se shranjen svet znova naloži."
+  "swd.tooltip.lock_untraded_villagers.2": "trgovine, ko se shranjen svet znova naloži.",
+  "swd.screen.config.label.stop_saving_on_death": "Ustavi shranjevanje ob smrti:",
+  "swd.tooltip.stop_saving_on_death.1": "Samodejno ustavi shranjevanje sveta,",
+  "swd.tooltip.stop_saving_on_death.2": "ko tvoj lik umre."
 }

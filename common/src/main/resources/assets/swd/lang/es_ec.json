@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Bloquear aldeanos sin intercambios:",
   "swd.screen.config.label.chunk_resave_delay": "Retraso para volver a guardar el chunk",
   "swd.tooltip.lock_untraded_villagers.1": "Da 1 de experiencia a aldeanos sin intercambios para que",
-  "swd.tooltip.lock_untraded_villagers.2": "mantengan sus intercambios al cargar el mundo."
+  "swd.tooltip.lock_untraded_villagers.2": "mantengan sus intercambios al cargar el mundo.",
+  "swd.screen.config.label.stop_saving_on_death": "Detener el guardado al morir:",
+  "swd.tooltip.stop_saving_on_death.1": "Detén automáticamente el guardado del mundo",
+  "swd.tooltip.stop_saving_on_death.2": "cuando muera tu personaje."
 }

@@ -41,5 +41,8 @@
   "swd.screen.config.notification_mode.bossbar": "Boss Bar",
   "swd.screen.config.notification_mode.off": "Off",
   "swd.tooltip.notification_mode.1": "Choose how download status messages",
-  "swd.tooltip.notification_mode.2": "are shown: action bar, boss bar, or not at all."
+  "swd.tooltip.notification_mode.2": "are shown: action bar, boss bar, or not at all.",
+  "swd.screen.config.label.stop_saving_on_death": "Stop saving on death:",
+  "swd.tooltip.stop_saving_on_death.1": "Automatically stop saving the world",
+  "swd.tooltip.stop_saving_on_death.2": "when your player dies."
 }

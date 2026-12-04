@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Claude vicanos inemptos:",
   "swd.screen.config.label.chunk_resave_delay": "Mora ante segmentum iterum servandum",
   "swd.tooltip.lock_untraded_villagers.1": "Da vicanis inemptis 1 XP ut teneant commercia",
-  "swd.tooltip.lock_untraded_villagers.2": "cum mundus servatus onustus est."
+  "swd.tooltip.lock_untraded_villagers.2": "cum mundus servatus onustus est.",
+  "swd.screen.config.label.stop_saving_on_death": "Servare in morte desinere:",
+  "swd.tooltip.stop_saving_on_death.1": "Salvum mundi automatice sistere,",
+  "swd.tooltip.stop_saving_on_death.2": "cum lusor tuus moritur."
 }

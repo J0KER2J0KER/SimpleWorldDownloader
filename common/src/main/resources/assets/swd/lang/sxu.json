@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Unjehandelde Dorfbohooner sperren:",
   "swd.screen.config.label.chunk_resave_delay": "Chunk widder speichern Verzögerung",
   "swd.tooltip.lock_untraded_villagers.1": "Gibb unjehandelten Dorfbohoonern 1 XP, damit se",
-  "swd.tooltip.lock_untraded_villagers.2": "ihre Angebote b'haltn, wenn de Welt jeladen wörd."
+  "swd.tooltip.lock_untraded_villagers.2": "ihre Angebote b'haltn, wenn de Welt jeladen wörd.",
+  "swd.screen.config.label.stop_saving_on_death": "Beim Doodn s Speichern stoppn:",
+  "swd.tooltip.stop_saving_on_death.1": "S Speichern vo da Weld automatisch stoppn,",
+  "swd.tooltip.stop_saving_on_death.2": "wann dei Spiila stirbt."
 }

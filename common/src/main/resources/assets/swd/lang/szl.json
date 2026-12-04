@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Zablokuj ôsadnikōw bez handlu:",
   "swd.screen.config.label.chunk_resave_delay": "Ôpóźniyni ponownego zapisu chunka",
   "swd.tooltip.lock_untraded_villagers.1": "Dej ôsadnikōm bez handlu 1 PD, żeby zachowali",
-  "swd.tooltip.lock_untraded_villagers.2": "swoje ôferty po załadowaniu zaszrajbowanego świata."
+  "swd.tooltip.lock_untraded_villagers.2": "swoje ôferty po załadowaniu zaszrajbowanego świata.",
+  "swd.screen.config.label.stop_saving_on_death": "Zastawić zapisywanie przi śmierci:",
+  "swd.tooltip.stop_saving_on_death.1": "Autōmatycznie zastawić zapisywanie świata,",
+  "swd.tooltip.stop_saving_on_death.2": "kej twoja postać umrze."
 }

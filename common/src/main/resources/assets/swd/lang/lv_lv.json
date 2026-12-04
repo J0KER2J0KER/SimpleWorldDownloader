@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Ieslēgt netirgojušos ciematniekus:",
   "swd.screen.config.label.chunk_resave_delay": "Kavēšanās pirms apgabala atkārtotas saglabāšanas",
   "swd.tooltip.lock_untraded_villagers.1": "Dodiet 1 XP ciematniekiem, lai viņi saglabātu",
-  "swd.tooltip.lock_untraded_villagers.2": "savus piedāvājumus, kad tiek ielādēta pasaule."
+  "swd.tooltip.lock_untraded_villagers.2": "savus piedāvājumus, kad tiek ielādēta pasaule.",
+  "swd.screen.config.label.stop_saving_on_death": "Pārtraukt saglabāšanu pēc nāves:",
+  "swd.tooltip.stop_saving_on_death.1": "Automātiski pārtraukt pasaules saglabāšanu,",
+  "swd.tooltip.stop_saving_on_death.2": "kad tavs spēlētājs nomirst."
 }

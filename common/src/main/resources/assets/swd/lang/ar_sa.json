@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "قفل القرويين غير المتعاملين:",
   "swd.screen.config.label.chunk_resave_delay": "تأخير إعادة حفظ المقطع",
   "swd.tooltip.lock_untraded_villagers.1": "امنح القرويين غير المتعاملين 1 XP ليحافظوا على",
-  "swd.tooltip.lock_untraded_villagers.2": "تداولاتهم عند تحميل العالم المحفوظ."
+  "swd.tooltip.lock_untraded_villagers.2": "تداولاتهم عند تحميل العالم المحفوظ.",
+  "swd.screen.config.label.stop_saving_on_death": "أوقف الحفظ عند الموت:",
+  "swd.tooltip.stop_saving_on_death.1": "أوقف حفظ العالم تلقائيًا",
+  "swd.tooltip.stop_saving_on_death.2": "عندما تموت شخصيتك."
 }
-

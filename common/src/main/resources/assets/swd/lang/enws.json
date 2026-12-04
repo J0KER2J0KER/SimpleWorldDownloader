@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Lock untraded villagers:",
   "swd.screen.config.label.chunk_resave_delay": "Chonk re-save delay",
   "swd.tooltip.lock_untraded_villagers.1": "Give untraded villagers 1 XP so they keepeth their",
-  "swd.tooltip.lock_untraded_villagers.2": "trades when thy saved world is loaded."
+  "swd.tooltip.lock_untraded_villagers.2": "trades when thy saved world is loaded.",
+  "swd.screen.config.label.stop_saving_on_death": "Forsooth, cease saving upon death:",
+  "swd.tooltip.stop_saving_on_death.1": "The world shall be saved no longer",
+  "swd.tooltip.stop_saving_on_death.2": "when thy player perisheth."
 }

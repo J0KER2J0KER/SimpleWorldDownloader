@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Cloi pentrefwyr heb fasnach:",
   "swd.screen.config.label.chunk_resave_delay": "Oedi cyn ailgadw darn",
   "swd.tooltip.lock_untraded_villagers.1": "Rhoddwch 1 XP i bentrefwyr i gadw eu",
-  "swd.tooltip.lock_untraded_villagers.2": "masnachau pan lwythir y byd a arbedwyd."
+  "swd.tooltip.lock_untraded_villagers.2": "masnachau pan lwythir y byd a arbedwyd.",
+  "swd.screen.config.label.stop_saving_on_death": "Stopio cadw wrth farw:",
+  "swd.tooltip.stop_saving_on_death.1": "Rhoi’r gorau’n awtomatig i gadw’r byd",
+  "swd.tooltip.stop_saving_on_death.2": "pan fydd eich chwaraewr yn marw."
 }
-

@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Klozez ne-komecita vilajani:",
   "swd.screen.config.label.chunk_resave_delay": "Prokrasto ante ri-savar la peco",
   "swd.tooltip.lock_untraded_villagers.1": "Donez ne-komecita vilajani 1 XP por ke li",
-  "swd.tooltip.lock_untraded_villagers.2": "retenas sua komerci kande la savita mondo kargesas."
+  "swd.tooltip.lock_untraded_villagers.2": "retenas sua komerci kande la savita mondo kargesas.",
+  "swd.screen.config.label.stop_saving_on_death": "Stopar konservado ye morti:",
+  "swd.tooltip.stop_saving_on_death.1": "Automate stopar la konservado dil mondo",
+  "swd.tooltip.stop_saving_on_death.2": "ube tua ludanto mortas."
 }

@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Sluit onverhandelde dorpenaars:",
   "swd.screen.config.label.chunk_resave_delay": "Vertraging vir herstoor van stukke",
   "swd.tooltip.lock_untraded_villagers.1": "Gee onverhandelde dorpenaars 1 XP sodat hulle hul",
-  "swd.tooltip.lock_untraded_villagers.2": "handel behou wanneer die wêreld gelaai word."
+  "swd.tooltip.lock_untraded_villagers.2": "handel behou wanneer die wêreld gelaai word.",
+  "swd.screen.config.label.stop_saving_on_death": "Hou op met stoor wanneer jy sterf:",
+  "swd.tooltip.stop_saving_on_death.1": "Hou outomaties op om die wêreld te stoor",
+  "swd.tooltip.stop_saving_on_death.2": "wanneer jou speler sterf."
 }
-

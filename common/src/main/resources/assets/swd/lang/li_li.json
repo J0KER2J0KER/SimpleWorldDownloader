@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Ongehandelde dörpsbewoners blokkere:",
   "swd.screen.config.label.chunk_resave_delay": "Vertraging veur ’t opnuuj opslaon van de chunk",
   "swd.tooltip.lock_untraded_villagers.1": "Geuf ongehandelde dörpsbewoners 1 XP zodet ze häör",
-  "swd.tooltip.lock_untraded_villagers.2": "hanjel behawwe es de opgeslage wereld weurt gelaje."
+  "swd.tooltip.lock_untraded_villagers.2": "hanjel behawwe es de opgeslage wereld weurt gelaje.",
+  "swd.screen.config.label.stop_saving_on_death": "Slaop mit opsjlaon bie deej:",
+  "swd.tooltip.stop_saving_on_death.1": "Slaop mit ’t opsjlaon van de welt automatisch,",
+  "swd.tooltip.stop_saving_on_death.2": "as dien speuler sterft."
 }

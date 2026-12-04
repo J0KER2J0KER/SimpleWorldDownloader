@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Læs ókeypt bygdafólk:",
   "swd.screen.config.label.chunk_resave_delay": "Seinking áðrenn parturin verður goymdur aftur",
   "swd.tooltip.lock_untraded_villagers.1": "Gev ókeyptum bygdafólki 1 XP so tey halda sínum",
-  "swd.tooltip.lock_untraded_villagers.2": "handlum tá goymdi heimurin verður innlisin."
+  "swd.tooltip.lock_untraded_villagers.2": "handlum tá goymdi heimurin verður innlisin.",
+  "swd.screen.config.label.stop_saving_on_death": "Steðga goymslu við deyða:",
+  "swd.tooltip.stop_saving_on_death.1": "Steðga sjálvvirkandi goymsluni av heiminum,",
+  "swd.tooltip.stop_saving_on_death.2": "tá ið spælarin hjá tær doyr."
 }
-

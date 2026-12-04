@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Khóa dân làng chưa giao dịch:",
   "swd.screen.config.label.chunk_resave_delay": "Độ trễ trước khi lưu lại chunk",
   "swd.tooltip.lock_untraded_villagers.1": "Cung cấp 1 XP cho dân làng chưa giao dịch để họ giữ",
-  "swd.tooltip.lock_untraded_villagers.2": "giao dịch khi thế giới đã lưu được tải lên."
+  "swd.tooltip.lock_untraded_villagers.2": "giao dịch khi thế giới đã lưu được tải lên.",
+  "swd.screen.config.label.stop_saving_on_death": "Dừng lưu khi chết:",
+  "swd.tooltip.stop_saving_on_death.1": "Tự động dừng lưu thế giới",
+  "swd.tooltip.stop_saving_on_death.2": "khi nhân vật của bạn chết."
 }

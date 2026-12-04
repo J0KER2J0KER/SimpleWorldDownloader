@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Kyç fshatarët pa tregti:",
   "swd.screen.config.label.chunk_resave_delay": "Vonesë para ruajtjes sërish të chunk-ut",
   "swd.tooltip.lock_untraded_villagers.1": "Jepu fshatarëve 1 XP që të mbajnë tregtitë e tyre",
-  "swd.tooltip.lock_untraded_villagers.2": "kur të ngarkohet bota e ruajtur."
+  "swd.tooltip.lock_untraded_villagers.2": "kur të ngarkohet bota e ruajtur.",
+  "swd.screen.config.label.stop_saving_on_death": "Ndalo ruajtjen pas vdekjes:",
+  "swd.tooltip.stop_saving_on_death.1": "Ndalo automatikisht ruajtjen e botës",
+  "swd.tooltip.stop_saving_on_death.2": "kur personazhi yt vdes."
 }

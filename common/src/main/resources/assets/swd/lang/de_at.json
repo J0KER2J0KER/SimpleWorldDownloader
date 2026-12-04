@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Unerhandelte Dorfbewohner sperren:",
   "swd.screen.config.label.chunk_resave_delay": "Verzögerung bis zum erneuten Speichern des Chunks",
   "swd.tooltip.lock_untraded_villagers.1": "Gib unerhandelten Dorfbewohnern 1 XP, damit sie ihre",
-  "swd.tooltip.lock_untraded_villagers.2": "Angebote behalten, wenn die Welt geladen wird."
+  "swd.tooltip.lock_untraded_villagers.2": "Angebote behalten, wenn die Welt geladen wird.",
+  "swd.screen.config.label.stop_saving_on_death": "Speichern bei Tod stoppen:",
+  "swd.tooltip.stop_saving_on_death.1": "Das Speichern der Welt automatisch beenden,",
+  "swd.tooltip.stop_saving_on_death.2": "wenn dei Spielfigur stirbt."
 }

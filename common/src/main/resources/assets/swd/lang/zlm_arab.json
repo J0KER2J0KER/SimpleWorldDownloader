@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "کونچي ڤندودوق کامڤوڠ يڠ تيدق بردݢڠ:",
   "swd.screen.config.label.chunk_resave_delay": "چانک دوباݢي سمڤن تندا",
   "swd.tooltip.lock_untraded_villagers.1": "بري 1 XP کڤد ڤندودوق کامڤوڠ سوڤايا مريک",
-  "swd.tooltip.lock_untraded_villagers.2": "مڠکلکن ڤردݢڠن اڤابيلا دنيا يڠ دسيڤن دموأتکن."
+  "swd.tooltip.lock_untraded_villagers.2": "مڠکلکن ڤردݢڠن اڤابيلا دنيا يڠ دسيڤن دموأتکن.",
+  "swd.screen.config.label.stop_saving_on_death": "Hentikan simpanan apabila mati:",
+  "swd.tooltip.stop_saving_on_death.1": "Hentikan simpanan dunia secara automatik",
+  "swd.tooltip.stop_saving_on_death.2": "apabila watak anda mati."
 }

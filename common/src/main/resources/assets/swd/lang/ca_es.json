@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Bloqueja aldeans sense intercanvis:",
   "swd.screen.config.label.chunk_resave_delay": "Retard per tornar a desar el fragment",
   "swd.tooltip.lock_untraded_villagers.1": "Dona 1 XP als aldeans sense intercanvis perquè mantinguin",
-  "swd.tooltip.lock_untraded_villagers.2": "els seus intercanvis quan es carregui el món."
+  "swd.tooltip.lock_untraded_villagers.2": "els seus intercanvis quan es carregui el món.",
+  "swd.screen.config.label.stop_saving_on_death": "Atura el desat en morir:",
+  "swd.tooltip.stop_saving_on_death.1": "Atura automàticament el desat del món",
+  "swd.tooltip.stop_saving_on_death.2": "quan mori el teu jugador."
 }
-

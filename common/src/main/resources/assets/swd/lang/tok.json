@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "jan pi esun ala li awen:",
   "swd.screen.config.label.chunk_resave_delay": "tenpo awen pi sin pana e kulupu",
   "swd.tooltip.lock_untraded_villagers.1": "o pana e wawa wan tawa jan pi esun ala la",
-  "swd.tooltip.lock_untraded_villagers.2": "ona li awen e esun ona lon tenpo kama open."
+  "swd.tooltip.lock_untraded_villagers.2": "ona li awen e esun ona lon tenpo kama open.",
+  "swd.screen.config.label.stop_saving_on_death": "o pini e awen ma lon moli:",
+  "swd.tooltip.stop_saving_on_death.1": "o pini e awen pi ma ni lon tenpo",
+  "swd.tooltip.stop_saving_on_death.2": "la jan pali sina li moli."
 }

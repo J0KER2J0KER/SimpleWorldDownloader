@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Lukusta kauplemata külaelanikud:",
   "swd.screen.config.label.chunk_resave_delay": "Tüki uuesti salvestamise viivitus",
   "swd.tooltip.lock_untraded_villagers.1": "Annab kauplemata külaelanikele 1 XP, et nad säilitaksid",
-  "swd.tooltip.lock_untraded_villagers.2": "oma tehingud, kui salvestatud maailm laetakse."
+  "swd.tooltip.lock_untraded_villagers.2": "oma tehingud, kui salvestatud maailm laetakse.",
+  "swd.screen.config.label.stop_saving_on_death": "Peata salvestamine surma korral:",
+  "swd.tooltip.stop_saving_on_death.1": "Peata maailma salvestamine automaatselt,",
+  "swd.tooltip.stop_saving_on_death.2": "kui su mängija sureb."
 }
-

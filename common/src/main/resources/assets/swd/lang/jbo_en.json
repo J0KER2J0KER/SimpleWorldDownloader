@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "gandi lo na canja cmana:",
   "swd.screen.config.label.chunk_resave_delay": "lo temci be lo za'u vreji lo chunko",
   "swd.tooltip.lock_untraded_villagers.1": "dunda 1 XP lo na canja cmana tezu'e lo",
-  "swd.tooltip.lock_untraded_villagers.2": "nunca'a ca lo nu se snuti lo se cmaxau."
+  "swd.tooltip.lock_untraded_villagers.2": "nunca'a ca lo nu se snuti lo se cmaxau.",
+  "swd.screen.config.label.stop_saving_on_death": "sistemi lo sorcu lo munje ca lo morsi:",
+  "swd.tooltip.stop_saving_on_death.1": "sistemi lo sorcu lo munje",
+  "swd.tooltip.stop_saving_on_death.2": "ca lo do kelci cu morsi."
 }

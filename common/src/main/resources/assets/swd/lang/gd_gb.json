@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Glais muinntir gun mhalairt:",
   "swd.screen.config.label.chunk_resave_delay": "Dàil mus tèid an earrann a shàbhaladh a-rithist",
   "swd.tooltip.lock_untraded_villagers.1": "Thoir 1 XP do mhuinntir gun mhalairt gus am bi an",
-  "swd.tooltip.lock_untraded_villagers.2": "malairtean aca nuair a lùchdar an saoghal."
+  "swd.tooltip.lock_untraded_villagers.2": "malairtean aca nuair a lùchdar an saoghal.",
+  "swd.screen.config.label.stop_saving_on_death": "Cuir stad air an sàbhaladh nuair a gheibh thu bàs:",
+  "swd.tooltip.stop_saving_on_death.1": "Cuir stad gu fèin-obrachail air sàbhaladh an t-saoghail",
+  "swd.tooltip.stop_saving_on_death.2": "nuair a gheibh an cluicheadair agad bàs."
 }
-

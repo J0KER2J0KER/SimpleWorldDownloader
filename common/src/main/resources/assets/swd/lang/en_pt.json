@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Lock untraded landlubbers:",
   "swd.screen.config.label.chunk_resave_delay": "Chunk re-save delay",
   "swd.tooltip.lock_untraded_villagers.1": "Give untraded scallywags 1 XP so they keeps their",
-  "swd.tooltip.lock_untraded_villagers.2": "booty trades when ye load yer world."
+  "swd.tooltip.lock_untraded_villagers.2": "booty trades when ye load yer world.",
+  "swd.screen.config.label.stop_saving_on_death": "Stop saving on death, mate:",
+  "swd.tooltip.stop_saving_on_death.1": "Automatically stop saving the world",
+  "swd.tooltip.stop_saving_on_death.2": "when your player cops it."
 }

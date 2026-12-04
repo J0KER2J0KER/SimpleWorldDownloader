@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Ongehandelt Duerfbewunner spären:",
   "swd.screen.config.label.chunk_resave_delay": "Verspéidung vir d’Chunk nei ze späicheren",
   "swd.tooltip.lock_untraded_villagers.1": "Gëff ongehandelt Duerfbewunner 1 XP, fir dass si hir",
-  "swd.tooltip.lock_untraded_villagers.2": "Offere behalen, wann d'gespäichert Welt geluede gëtt."
+  "swd.tooltip.lock_untraded_villagers.2": "Offere behalen, wann d'gespäichert Welt geluede gëtt.",
+  "swd.screen.config.label.stop_saving_on_death": "Späicheren beim Doud stoppen:",
+  "swd.tooltip.stop_saving_on_death.1": "D’Späichere vun der Welt automatesch stoppen,",
+  "swd.tooltip.stop_saving_on_death.2": "wann däi Spiller stierft."
 }

@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Tìpa àwọn ará abúlé tí kò tíì ṣòwò:",
   "swd.screen.config.label.chunk_resave_delay": "Ìdádúró kí a tó tún fi chunk pamọ́",
   "swd.tooltip.lock_untraded_villagers.1": "Fún àwọn ará abúlé ní 1 XP kí wọ́n lè pa",
-  "swd.tooltip.lock_untraded_villagers.2": "òwò wọn mọ́ nígbàtí ayé bá ṣíṣẹ."
+  "swd.tooltip.lock_untraded_villagers.2": "òwò wọn mọ́ nígbàtí ayé bá ṣíṣẹ.",
+  "swd.screen.config.label.stop_saving_on_death": "Dá ìfipamọ́ dúró nígbà ikú:",
+  "swd.tooltip.stop_saving_on_death.1": "Dá ìfipamọ́ ayé dúró láìfọwọ́sí",
+  "swd.tooltip.stop_saving_on_death.2": "nígbà tí ohun kikọ rẹ bá kú."
 }

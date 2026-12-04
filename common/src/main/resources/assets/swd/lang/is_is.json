@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Læsa óviðskiptum þorpsbúum:",
   "swd.screen.config.label.chunk_resave_delay": "Töf áður en kubburinn er vistaður aftur",
   "swd.tooltip.lock_untraded_villagers.1": "Gefðu óviðskiptum þorpsbúum 1 XP svo þeir haldi",
-  "swd.tooltip.lock_untraded_villagers.2": "viðskiptum sínum þegar vistaður heimur er hlaðinn."
+  "swd.tooltip.lock_untraded_villagers.2": "viðskiptum sínum þegar vistaður heimur er hlaðinn.",
+  "swd.screen.config.label.stop_saving_on_death": "Stöðva vistun við dauða:",
+  "swd.tooltip.stop_saving_on_death.1": "Stöðva vistun heimsins sjálfkrafa",
+  "swd.tooltip.stop_saving_on_death.2": "þegar spilarinn þinn deyr."
 }

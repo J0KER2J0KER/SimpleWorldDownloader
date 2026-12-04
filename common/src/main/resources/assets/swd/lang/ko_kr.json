@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "거래하지 않은 주민 잠금:",
   "swd.screen.config.label.chunk_resave_delay": "청크 다시 저장 지연",
   "swd.tooltip.lock_untraded_villagers.1": "거래하지 않은 주민에게 1 XP를 주어 저장된 세계가",
-  "swd.tooltip.lock_untraded_villagers.2": "불러와질 때 거래 목록을 유지하게 합니다."
+  "swd.tooltip.lock_untraded_villagers.2": "불러와질 때 거래 목록을 유지하게 합니다.",
+  "swd.screen.config.label.stop_saving_on_death": "사망 시 저장 중지:",
+  "swd.tooltip.stop_saving_on_death.1": "플레이어가 사망하면 월드 저장을",
+  "swd.tooltip.stop_saving_on_death.2": "자동으로 중지합니다."
 }

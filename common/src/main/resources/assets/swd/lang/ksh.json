@@ -41,5 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Ungehandelte Dorfbewohna sperre:",
   "swd.screen.config.label.chunk_resave_delay": "Verzöjerung för et Chunk widder ze späächere",
   "swd.tooltip.lock_untraded_villagers.1": "Gitt ungehandelten Dorfbewohnan 1 XP, domet se",
-  "swd.tooltip.lock_untraded_villagers.2": "ihre Angebote behalde, wenn de Welt jelade weed."
+  "swd.tooltip.lock_untraded_villagers.2": "ihre Angebote behalde, wenn de Welt jelade weed.",
+  "swd.screen.config.label.stop_saving_on_death": "Beim Dood op_speichere ophüre:",
+  "swd.tooltip.stop_saving_on_death.1": "Et Speichere vun dä Welt automatesch aanhalde,",
+  "swd.tooltip.stop_saving_on_death.2": "wann Ding Spiiler stirv."
 }

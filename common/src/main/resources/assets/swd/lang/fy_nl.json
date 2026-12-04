@@ -41,6 +41,8 @@
   "swd.screen.config.label.lock_untraded_villagers": "Net-hannele doarpsbewenners beskoattelje:",
   "swd.screen.config.label.chunk_resave_delay": "Fertraging foar it opnij bewarjen fan de chunk",
   "swd.tooltip.lock_untraded_villagers.1": "Jou net-hannele doarpsbewenners 1 XP sadat se harren",
-  "swd.tooltip.lock_untraded_villagers.2": "hannel behâlde by it laden fan de wrâld."
+  "swd.tooltip.lock_untraded_villagers.2": "hannel behâlde by it laden fan de wrâld.",
+  "swd.screen.config.label.stop_saving_on_death": "Stopje mei bewarjen by dea:",
+  "swd.tooltip.stop_saving_on_death.1": "Stop automatysk mei it bewarjen fan de wrâld",
+  "swd.tooltip.stop_saving_on_death.2": "as dyn spiler stjert."
 }
-
