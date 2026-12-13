@@ -193,9 +193,8 @@ public class SwdConfigScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(
-            GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
-        super.extractRenderState(graphics, mouseX, mouseY, partialTick);
+    public void extractRenderState(GuiGraphicsExtractor graphics) {
+        super.extractRenderState(graphics);
 
         graphics.nextStratum();
         graphics.centeredText(this.font, this.title, this.width / 2, 20, 0xFFFFFFFF);
@@ -252,8 +251,9 @@ public class SwdConfigScreen extends Screen {
         }
 
         @Override
-        protected void extractWidgetRenderState(
-                GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+        protected void extractWidgetRenderState(GuiGraphicsExtractor graphics) {
+            int mouseX = graphics.mouseX();
+            int mouseY = graphics.mouseY();
             graphics.enableScissor(
                     this.getX(),
                     this.getY(),
@@ -269,11 +269,11 @@ public class SwdConfigScreen extends Screen {
             }
 
             for (AbstractWidget widget : this.widgets) {
-                widget.extractRenderState(graphics, mouseX, mouseY, partialTick);
+                widget.extractRenderState(graphics);
             }
 
             graphics.disableScissor();
-            this.extractScrollbar(graphics, mouseX, mouseY);
+            this.extractScrollbar(graphics);
         }
 
         @Override

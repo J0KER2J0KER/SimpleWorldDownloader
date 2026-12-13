@@ -63,7 +63,7 @@ public class SwdClient implements ClientModInitializer {
             return InteractionResult.PASS;
         });
 
-        HudElementRegistry.addLast(Identifier.fromNamespaceAndPath(Swd.MOD_ID, "bossbar"), (graphics, tickCounter) -> {
+        HudElementRegistry.addLast(Identifier.fromNamespaceAndPath(Swd.MOD_ID, "bossbar"), graphics -> {
             Minecraft client = Minecraft.getInstance();
             SwdBossBar.render(graphics, client.font, client.getWindow().getGuiScaledWidth());
         });

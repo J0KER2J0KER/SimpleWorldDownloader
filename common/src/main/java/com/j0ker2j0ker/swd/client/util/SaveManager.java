@@ -77,8 +77,8 @@ import java.util.concurrent.TimeUnit;
 
 public class SaveManager {
 
-    private static final int DATA_VERSION = 5023;
-    private static final String VERSION_NAME = "26.3";
+    private static final int DATA_VERSION = 5136;
+    private static final String VERSION_NAME = "26.4";
     private static final byte IS_SNAPSHOT = (byte) 0;
 
     private static final int PLAYER_INVENTORY_SLOTS = 36;

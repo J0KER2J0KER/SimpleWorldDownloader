@@ -3,7 +3,7 @@ package com.j0ker2j0ker.swd.client.mixin;
 import com.google.common.hash.Hashing;
 import com.j0ker2j0ker.swd.client.Swd;
 import net.minecraft.client.resources.server.ServerPackManager;
-import net.minecraft.server.packs.DownloadQueue;
+import net.minecraft.client.resources.server.DownloadQueue;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
