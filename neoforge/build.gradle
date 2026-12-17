@@ -6,6 +6,11 @@ base {
     archivesName = "${rootProject.archives_base_name}-neoforge"
 }
 
+def modVersion = project.version.toString()
+def minecraftVersionMin = rootProject.minecraft_version_min
+def minecraftVersionMax = rootProject.minecraft_version_max
+def licenseSuffix = rootProject.archives_base_name
+
 neoForge {
     version = "${rootProject.neoforge_version}"
 
@@ -30,16 +35,20 @@ sourceSets {
 }
 
 processResources {
-    inputs.property "version", project.version
+    inputs.property "version", modVersion
+    inputs.property "minecraft_version_min", minecraftVersionMin
+    inputs.property "minecraft_version_max", minecraftVersionMax
     filteringCharset = "UTF-8"
 
     filesMatching("META-INF/neoforge.mods.toml") {
-        expand "version": project.version
+        expand "version": modVersion,
+                "minecraft_version_min": minecraftVersionMin,
+                "minecraft_version_max": minecraftVersionMax
     }
 }
 
 jar {
     from(rootProject.file("LICENSE.txt")) {
-        rename { "${it}_${rootProject.archives_base_name}" }
+        rename { "${it}_${licenseSuffix}" }
     }
 }

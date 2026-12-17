@@ -23,7 +23,7 @@ Container inventories (Enderchest, Chests, Barrels, ...) can only be saved if yo
 Advancements and Statistics can only be saved if the corresponding UI's are opened at least once while the download is running.
 
 # Fabric API
-The Fabric API is required for this Mod to work. It can be downloaded [here](https://modrinth.com/mod/fabric-api).
+The Fabric API is required when using the Fabric JAR on Fabric or Quilt. It can be downloaded [here](https://modrinth.com/mod/fabric-api).
 # Config
 Use "/swd config" to access the config.
 

@@ -27,6 +27,6 @@ side = "CLIENT"
 [[dependencies.swd]]
 modId = "minecraft"
 type = "required"
-versionRange = "[26.4]"
+versionRange = "[${minecraft_version_min},${minecraft_version_max})"
 ordering = "NONE"
 side = "CLIENT"

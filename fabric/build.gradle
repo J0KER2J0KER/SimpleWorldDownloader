@@ -6,6 +6,12 @@ base {
     archivesName = "${rootProject.archives_base_name}-fabric"
 }
 
+def modVersion = project.version.toString()
+def minecraftVersion = rootProject.minecraft_version
+def minecraftVersionMin = rootProject.minecraft_version_min
+def fabricLoaderVersion = rootProject.loader_version
+def licenseSuffix = rootProject.archives_base_name
+
 loom {
     splitEnvironmentSourceSets()
 
@@ -45,15 +51,17 @@ dependencies {
 }
 
 processResources {
-    inputs.property "version", project.version
-    inputs.property "minecraft_version", rootProject.minecraft_version
-    inputs.property "loader_version", rootProject.loader_version
+    inputs.property "version", modVersion
+    inputs.property "minecraft_version", minecraftVersion
+    inputs.property "minecraft_version_min", minecraftVersionMin
+    inputs.property "loader_version", fabricLoaderVersion
     filteringCharset = "UTF-8"
 
     filesMatching("fabric.mod.json") {
-        expand "version": project.version,
-                "minecraft_version": rootProject.minecraft_version,
-                "loader_version": rootProject.loader_version
+        expand "version": modVersion,
+                "minecraft_version": minecraftVersion,
+                "minecraft_version_min": minecraftVersionMin,
+                "loader_version": fabricLoaderVersion
     }
 }
 
@@ -63,6 +71,6 @@ java {
 
 jar {
     from(rootProject.file("LICENSE.txt")) {
-        rename { "${it}_${rootProject.archives_base_name}" }
+        rename { "${it}_${licenseSuffix}" }
     }
 }

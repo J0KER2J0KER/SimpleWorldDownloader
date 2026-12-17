@@ -1,0 +1,75 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '[7.0.29,8.0)'
+}
+
+base {
+    archivesName = "${rootProject.archives_base_name}-forge"
+}
+
+def modVersion = project.version.toString()
+def minecraftVersion = rootProject.minecraft_version
+def minecraftVersionMin = rootProject.minecraft_version_min
+def minecraftVersionMax = rootProject.minecraft_version_max
+def licenseSuffix = rootProject.archives_base_name
+
+repositories {
+    minecraft.mavenizer(it)
+    maven fg.forgeMaven
+    maven fg.minecraftLibsMaven
+}
+
+minecraft {
+    mappings channel: 'official', version: rootProject.minecraft_version
+
+    runs {
+        client {
+            workingDir = project.file('run')
+            args '--mixin.config=swd.client.mixins.json'
+            environment 'MOD_CLASSES', '{source_roots}'
+            if (System.getProperty('os.name').toLowerCase(Locale.ROOT).contains('mac')) {
+                jvmArgs '-XstartOnFirstThread'
+            }
+            mods {
+                swd {
+                    source sourceSets.main
+                }
+            }
+        }
+    }
+}
+
+sourceSets {
+    main {
+        output.setResourcesDir(layout.buildDirectory.dir('classes/java/main'))
+        java.srcDir rootProject.file('common/src/main/java')
+        resources.srcDir rootProject.file('common/src/main/resources')
+    }
+}
+
+dependencies {
+    implementation minecraft.dependency("net.minecraftforge:forge:${rootProject.forge_version}")
+}
+
+processResources {
+    inputs.property 'version', modVersion
+    inputs.property 'minecraft_version', minecraftVersion
+    inputs.property 'minecraft_version_min', minecraftVersionMin
+    inputs.property 'minecraft_version_max', minecraftVersionMax
+    filteringCharset = 'UTF-8'
+
+    filesMatching('META-INF/mods.toml') {
+        expand 'version': modVersion,
+                'minecraft_version': minecraftVersion,
+                'minecraft_version_min': minecraftVersionMin,
+                'minecraft_version_max': minecraftVersionMax
+    }
+}
+
+jar {
+    manifest {
+        attributes 'MixinConfigs': 'swd.client.mixins.json'
+    }
+    from(rootProject.file('LICENSE.txt')) {
+        rename { "${it}_${licenseSuffix}" }
+    }
+}

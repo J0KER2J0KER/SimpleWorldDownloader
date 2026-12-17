@@ -5,18 +5,16 @@
   "compatibilityLevel": "JAVA_21",
   "client": [
     "ClientPacketListenerMixin",
-    "PauseScreenMixin"
+    "PauseScreenMixin",
+    "ClientCommonPacketListenerImplMixin",
+    "LocalPlayerMixin",
+    "MinecraftMixin",
+    "WorldOpenFlowsMixin"
   ],
   "injectors": {
     "defaultRequire": 1
   },
   "overwrites": {
     "requireAnnotations": true
-  },
-  "mixins": [
-    "ClientCommonPacketListenerImplMixin",
-    "LocalPlayerMixin",
-    "MinecraftMixin",
-    "WorldOpenFlowsMixin"
-  ]
+  }
 }
