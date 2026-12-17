@@ -2,7 +2,7 @@ package com.j0ker2j0ker.swd.neoforge;
 
 import com.j0ker2j0ker.swd.client.Swd;
 import com.j0ker2j0ker.swd.client.screen.SwdConfigScreen;
-import com.j0ker2j0ker.swd.client.util.SaveManager;
+import com.j0ker2j0ker.swd.client.download.SaveManager;
 import com.j0ker2j0ker.swd.client.util.SwdBossBar;
 import net.minecraft.client.Minecraft;
 import net.neoforged.api.distmarker.Dist;

@@ -1,7 +1,7 @@
 package com.j0ker2j0ker.swd.client.mixin;
 
 import com.j0ker2j0ker.swd.client.screen.SwdConfigScreen;
-import com.j0ker2j0ker.swd.client.util.SaveManager;
+import com.j0ker2j0ker.swd.client.download.SaveManager;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.PauseScreen;
 import net.minecraft.client.gui.screens.Screen;

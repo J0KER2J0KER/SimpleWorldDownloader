@@ -1,4 +1,4 @@
-package com.j0ker2j0ker.swd.client.util;
+package com.j0ker2j0ker.swd.client.download;
 
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;

@@ -1,6 +1,6 @@
 package com.j0ker2j0ker.swd.client.mixin;
 
-import com.j0ker2j0ker.swd.client.util.SwdWorldMarker;
+import com.j0ker2j0ker.swd.client.download.SwdWorldMarker;
 import net.minecraft.client.gui.screens.worldselection.WorldOpenFlows;
 import net.minecraft.world.level.storage.LevelResource;
 import net.minecraft.world.level.storage.LevelStorageSource.LevelStorageAccess;

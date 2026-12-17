@@ -1,4 +1,4 @@
-package com.j0ker2j0ker.swd.client.util;
+package com.j0ker2j0ker.swd.client.download;
 
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.nbt.NbtIo;

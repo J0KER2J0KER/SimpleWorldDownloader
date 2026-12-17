@@ -3,22 +3,14 @@ package com.j0ker2j0ker.swd.client.screen;
 import com.j0ker2j0ker.swd.client.Swd;
 import com.j0ker2j0ker.swd.client.util.SwdConfig;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.gui.components.AbstractScrollArea;
-import net.minecraft.client.gui.components.AbstractWidget;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.components.Checkbox;
 import net.minecraft.client.gui.components.CycleButton;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.components.AbstractSliderButton;
-import net.minecraft.client.gui.components.events.GuiEventListener;
-import net.minecraft.client.gui.narration.NarrationElementOutput;
 import net.minecraft.client.gui.screens.Screen;
-import net.minecraft.client.input.CharacterEvent;
-import net.minecraft.client.input.KeyEvent;
-import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.network.chat.CommonComponents;
 import net.minecraft.network.chat.Component;
-import org.jspecify.annotations.Nullable;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -31,7 +23,7 @@ public class SwdConfigScreen extends Screen {
     private final Screen parent;
     private final List<SettingEntry> settings = new ArrayList<>();
 
-    private ScrollPanel scrollPanel;
+    private ConfigScrollPanel scrollPanel;
 
     // description texts
     private static final List<Component> NAME_DESC = List.of(
@@ -96,7 +88,7 @@ public class SwdConfigScreen extends Screen {
         int panelX = centerX - panelWidth / 2;
         int panelHeight = Math.max(1, contentBottom - contentTop);
 
-        this.scrollPanel = new ScrollPanel(panelX, contentTop, panelWidth, panelHeight);
+        this.scrollPanel = new ConfigScrollPanel(this, panelX, contentTop, panelWidth, panelHeight);
 
         int labelX = panelX + 8;
         int controlX = panelX + 190;
@@ -205,184 +197,15 @@ public class SwdConfigScreen extends Screen {
         this.minecraft.setScreenAndShow(parent);
     }
 
-    private final class ScrollPanel extends AbstractScrollArea {
-        private final List<AbstractWidget> widgets = new ArrayList<>();
-        private final int panelX;
-        private final int panelY;
-        private final int panelWidth;
-        private final int panelHeight;
-
-        private ScrollPanel(int x, int y, int width, int height) {
-            super(x, y, width, height,
-                    Component.translatable("swd.screen.config.title"),
-                    AbstractScrollArea.defaultSettings(12));
-
-            this.panelX = x;
-            this.panelY = y;
-            this.panelWidth = width;
-            this.panelHeight = height;
+    void updateEntryPositions(int panelY, int scrollOffset) {
+        for (SettingEntry setting : settings) {
+            setting.updateWidgetPosition(panelY, scrollOffset);
         }
+    }
 
-        private void addWidget(AbstractWidget widget) {
-            this.widgets.add(widget);
-            this.updateChildPositions();
-        }
-
-        @Override
-        public void setScrollAmount(double scrollAmount) {
-            super.setScrollAmount(scrollAmount);
-            this.updateChildPositions();
-        }
-
-        private void updateChildPositions() {
-            int offset = (int) this.scrollAmount();
-            for (SettingEntry setting : SwdConfigScreen.this.settings) {
-                setting.updateWidgetPosition(this.getY(), offset);
-            }
-        }
-
-        @Override
-        protected int contentHeight() {
-            return 285;
-        }
-
-        @Override
-        protected void updateWidgetNarration(NarrationElementOutput narrationElementOutput) {
-        }
-
-        @Override
-        protected void extractWidgetRenderState(GuiGraphicsExtractor graphics) {
-            int mouseX = graphics.mouseX();
-            int mouseY = graphics.mouseY();
-            graphics.enableScissor(
-                    this.getX(),
-                    this.getY(),
-                    this.getRight(),
-                    this.getBottom());
-
-            graphics.nextStratum();
-
-            this.updateChildPositions();
-
-            for (SettingEntry setting : settings) {
-                setting.renderLabel(SwdConfigScreen.this.font, graphics, this.getY(), mouseX, mouseY);
-            }
-
-            for (AbstractWidget widget : this.widgets) {
-                widget.extractRenderState(graphics);
-            }
-
-            graphics.disableScissor();
-            this.extractScrollbar(graphics);
-        }
-
-        @Override
-        public boolean mouseClicked(MouseButtonEvent event, boolean doubleClick) {
-            if (!this.visible || !this.active) {
-                return false;
-            }
-
-            if (this.updateScrolling(event)) {
-                return true;
-            }
-
-            if (!this.isMouseOver(event.x(), event.y())) {
-                return false;
-            }
-
-            for (int i = this.widgets.size() - 1; i >= 0; i--) {
-                AbstractWidget widget = this.widgets.get(i);
-                if (widget.mouseClicked(event, doubleClick)) {
-                    this.setFocusedWidget(widget);
-                    return true;
-                }
-            }
-
-            return true;
-        }
-
-        @Override
-        public boolean mouseReleased(MouseButtonEvent event) {
-            boolean handled = false;
-
-            for (AbstractWidget widget : this.widgets) {
-                handled |= widget.mouseReleased(event);
-            }
-
-            this.onRelease(event);
-            return handled;
-        }
-
-        @Override
-        public boolean mouseDragged(MouseButtonEvent event, double dx, double dy) {
-            for (AbstractWidget widget : this.widgets) {
-                if (widget.isFocused() && widget.mouseDragged(event, dx, dy)) {
-                    return true;
-                }
-            }
-
-            return super.mouseDragged(event, dx, dy);
-        }
-
-        @Override
-        public void mouseMoved(double x, double y) {
-            for (AbstractWidget widget : this.widgets) {
-                widget.mouseMoved(x, y);
-            }
-        }
-
-        @Override
-        public boolean mouseScrolled(
-                double mouseX, double mouseY, double scrollX, double scrollY) {
-            if (!this.isMouseOver(mouseX, mouseY)) {
-                return false;
-            }
-
-            return super.mouseScrolled(mouseX, mouseY, scrollX, scrollY);
-        }
-
-        @Override
-        public boolean keyPressed(KeyEvent event) {
-            for (AbstractWidget widget : this.widgets) {
-                if (widget.isFocused() && widget.keyPressed(event)) {
-                    return true;
-                }
-            }
-            return false;
-        }
-
-        @Override
-        public boolean keyReleased(KeyEvent event) {
-            for (AbstractWidget widget : this.widgets) {
-                if (widget.isFocused() && widget.keyReleased(event)) {
-                    return true;
-                }
-            }
-            return false;
-        }
-
-        @Override
-        public boolean charTyped(CharacterEvent event) {
-            for (AbstractWidget widget : this.widgets) {
-                if (widget.isFocused() && widget.charTyped(event)) {
-                    return true;
-                }
-            }
-            return false;
-        }
-
-        @Override
-        public boolean isMouseOver(double mouseX, double mouseY) {
-            return mouseX >= this.getX()
-                    && mouseX < this.getRight()
-                    && mouseY >= this.getY()
-                    && mouseY < this.getBottom();
-        }
-
-        private void setFocusedWidget(@Nullable GuiEventListener focused) {
-            for (AbstractWidget widget : this.widgets) {
-                widget.setFocused(widget == focused);
-            }
+    void renderEntryLabels(GuiGraphicsExtractor graphics, int panelY, int mouseX, int mouseY) {
+        for (SettingEntry setting : settings) {
+            setting.renderLabel(this.font, graphics, panelY, mouseX, mouseY);
         }
     }
 
@@ -415,7 +238,7 @@ public class SwdConfigScreen extends Screen {
             }
         }
 
-        public abstract void addWidgets(ScrollPanel panel);
+        public abstract void addWidgets(ConfigScrollPanel panel);
 
         public abstract void updateWidgetPosition(int panelY, int scrollOffset);
 
@@ -447,7 +270,7 @@ public class SwdConfigScreen extends Screen {
         }
 
         @Override
-        public void addWidgets(ScrollPanel panel) {
+        public void addWidgets(ConfigScrollPanel panel) {
             this.editBox = new EditBox(
                     SwdConfigScreen.this.font,
                     fieldX,
@@ -516,7 +339,7 @@ public class SwdConfigScreen extends Screen {
         }
 
         @Override
-        public void addWidgets(ScrollPanel panel) {
+        public void addWidgets(ConfigScrollPanel panel) {
             this.checkbox = Checkbox.builder(Component.empty(), SwdConfigScreen.this.font)
                     .pos(checkboxX, panel.getY() + baseCheckboxY)
                     .selected(getter.getAsBoolean())
@@ -566,7 +389,7 @@ public class SwdConfigScreen extends Screen {
         }
 
         @Override
-        public void addWidgets(ScrollPanel panel) {
+        public void addWidgets(ConfigScrollPanel panel) {
             this.button = CycleButton.builder(valueName, getter.get())
                     .withValues(values)
                     .displayOnlyValue()
@@ -612,7 +435,7 @@ public class SwdConfigScreen extends Screen {
         }
 
         @Override
-        public void addWidgets(ScrollPanel panel) {
+        public void addWidgets(ConfigScrollPanel panel) {
             int initialValue = Math.max(0, Math.min(5, getter.getAsInt()));
             this.selectedValue = initialValue;
             this.slider = new AbstractSliderButton(sliderX, panel.getY() + baseSliderY,
