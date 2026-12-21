@@ -2,10 +2,13 @@ package com.j0ker2j0ker.swd.client.util;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
+import com.google.gson.JsonParseException;
+import com.j0ker2j0ker.swd.client.Swd;
 
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.nio.file.StandardCopyOption;
 
 public class SwdConfig {
 
@@ -33,14 +36,39 @@ public class SwdConfig {
 
     public static SwdConfig load(Path configDir) {
         path = configDir.resolve("SimpleWorldDownloader.json");
+        if (!Files.exists(path)) return new SwdConfig();
+
+        String json;
         try {
-            if (Files.exists(path)) {
-                return GSON.fromJson(Files.readString(path), SwdConfig.class);
-            }
+            json = Files.readString(path);
         } catch (IOException e) {
-            e.printStackTrace();
+            Swd.LOGGER.warn("Could not read config {}, using defaults", path, e);
+            return new SwdConfig();
         }
-        return new SwdConfig();
+
+        SwdConfig loaded = null;
+        try {
+            loaded = GSON.fromJson(json, SwdConfig.class);
+        } catch (JsonParseException e) {
+            Swd.LOGGER.warn("Config {} is invalid, using defaults", path, e);
+            backupBrokenConfig();
+        }
+        if (loaded == null) loaded = new SwdConfig();
+        loaded.normalize();
+        return loaded;
+    }
+
+    private void normalize() {
+        if (notificationMode == null) notificationMode = NotificationMode.ACTIONBAR;
+        if (saveWorldTo == null) saveWorldTo = "";
+    }
+
+    private static void backupBrokenConfig() {
+        try {
+            Files.copy(path, path.resolveSibling("SimpleWorldDownloader.json.bak"), StandardCopyOption.REPLACE_EXISTING);
+        } catch (IOException e) {
+            Swd.LOGGER.warn("Could not back up invalid config {}", path, e);
+        }
     }
 
     public void save() {
