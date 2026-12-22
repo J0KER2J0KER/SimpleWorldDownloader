@@ -14,6 +14,7 @@ public class LocalPlayerMixin {
 
     @Inject(method = "tick", at = @At("TAIL"))
     private void stopSavingOnDeath(CallbackInfo ci) {
+        SaveManager.tickScoreboard();
         LocalPlayer player = (LocalPlayer) (Object) this;
         if (Swd.CONFIG != null && Swd.CONFIG.stopSavingOnDeath
                 && SaveManager.isSaving && player.isDeadOrDying()) {

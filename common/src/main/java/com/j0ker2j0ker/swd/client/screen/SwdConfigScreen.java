@@ -57,6 +57,11 @@ public class SwdConfigScreen extends Screen {
             Component.translatable("swd.tooltip.include_entities.2")
     );
 
+    private static final List<Component> SCOREBOARD_DESC = List.of(
+            Component.translatable("swd.tooltip.include_scoreboard.1"),
+            Component.translatable("swd.tooltip.include_scoreboard.2")
+    );
+
     private static final List<Component> PLAYER_DATA_DESC = List.of(
             Component.translatable("swd.tooltip.include_player_data.1"),
             Component.translatable("swd.tooltip.include_player_data.2")
@@ -138,29 +143,36 @@ public class SwdConfigScreen extends Screen {
         ));
 
         this.settings.add(new BooleanSettingEntry(
+                Component.translatable("swd.screen.config.label.include_scoreboard"),
+                SCOREBOARD_DESC, labelX, 170, controlX, 165,
+                () -> Swd.CONFIG.includeScoreboard,
+                value -> Swd.CONFIG.includeScoreboard = value
+        ));
+
+        this.settings.add(new BooleanSettingEntry(
                 Component.translatable("swd.screen.config.label.include_player_data"),
-                PLAYER_DATA_DESC, labelX, 170, controlX, 165,
+                PLAYER_DATA_DESC, labelX, 195, controlX, 190,
                 () -> Swd.CONFIG.includePlayerData,
                 value -> Swd.CONFIG.includePlayerData = value
         ));
 
         this.settings.add(new BooleanSettingEntry(
                 Component.translatable("swd.screen.config.label.include_resource_packs"),
-                RESOURCE_PACKS_DESC, labelX, 195, controlX, 190,
+                RESOURCE_PACKS_DESC, labelX, 220, controlX, 215,
                 () -> Swd.CONFIG.includeResourcePacks,
                 value -> Swd.CONFIG.includeResourcePacks = value
         ));
 
         this.settings.add(new BooleanSettingEntry(
                 Component.translatable("swd.screen.config.label.lock_untraded_villagers"),
-                LOCK_UNTRADED_DESC, labelX, 220, controlX, 215,
+                LOCK_UNTRADED_DESC, labelX, 245, controlX, 240,
                 () -> Swd.CONFIG.lockUntradedVillagers,
                 value -> Swd.CONFIG.lockUntradedVillagers = value
         ));
 
         this.settings.add(new IntegerSliderSettingEntry(
                 Component.translatable("swd.screen.config.label.chunk_resave_delay"), List.of(),
-                labelX, 245, controlX, 240, 150,
+                labelX, 270, controlX, 265, 150,
                 () -> Swd.CONFIG.chunkResaveDelaySeconds,
                 value -> Swd.CONFIG.chunkResaveDelaySeconds = value
         ));

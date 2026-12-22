@@ -24,6 +24,7 @@ public class SwdConfig {
     public boolean resumeDownloads = true;
     public NotificationMode notificationMode = NotificationMode.ACTIONBAR;
     public boolean includeEntities = true;
+    public boolean includeScoreboard = true;
     public boolean includePlayerData = true;
     public boolean includeResourcePacks = true;
     public boolean lockUntradedVillagers = false;
