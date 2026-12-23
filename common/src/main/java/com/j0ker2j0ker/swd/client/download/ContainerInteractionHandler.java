@@ -5,9 +5,11 @@ import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.gui.screens.inventory.AbstractFurnaceScreen;
 import net.minecraft.client.gui.screens.inventory.HorseInventoryScreen;
+import net.minecraft.client.gui.screens.inventory.LecternScreen;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.ChestBlock;
+import net.minecraft.world.level.block.LecternBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.ChestType;
 import net.minecraft.client.gui.screens.inventory.MerchantScreen;
@@ -15,6 +17,7 @@ import net.minecraft.nbt.*;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.core.Direction;
+import net.minecraft.world.inventory.LecternMenu;
 import net.minecraft.world.inventory.MerchantMenu;
 import net.minecraft.world.item.trading.MerchantOffers;
 import net.minecraft.world.entity.npc.villager.AbstractVillager;
@@ -50,6 +53,36 @@ final class ContainerInteractionHandler {
             }
 
             SaveManager.printStatus(Component.translatable("swd.status.enderchest_saved").withStyle(ChatFormatting.GREEN));
+            return;
+        }
+
+        if (screen instanceof LecternScreen lecternScreen) {
+            if (!(SaveManager.lastClicked instanceof BlockPos pos)) return;
+            if (SaveManager.mc.level == null
+                    || !(SaveManager.mc.level.getBlockState(pos).getBlock() instanceof LecternBlock)) {
+                return;
+            }
+
+            LecternMenu menu = lecternScreen.getMenu();
+            ItemStack book = menu.getBook();
+            int page = menu.getPage();
+
+            if (book.isEmpty()) {
+                // Page without Book marks a lectern as known to be empty, so a resume merge does not restore the old book.
+                CompoundTag tag = new CompoundTag();
+                tag.putInt("Page", 0);
+                SaveManager.cacheLecterns.put(pos, tag);
+            } else {
+                Optional<CompoundTag> bookTag = EntityDataSerializer.saveItem(book, SaveManager.ops);
+                if (bookTag.isEmpty()) return;
+                CompoundTag tag = new CompoundTag();
+                tag.put("Book", bookTag.get());
+                tag.putInt("Page", page);
+                SaveManager.cacheLecterns.put(pos, tag);
+                SaveManager.printStatus(Component.translatable("swd.status.container_saved").withStyle(ChatFormatting.GREEN));
+            }
+
+            SaveManager.saveChunkNow(pos);
             return;
         }
 

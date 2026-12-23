@@ -127,12 +127,19 @@ final class ChunkNbtMerger {
                 Tag oldDisabled = copyTag(oldNbt, "Disabled");
                 Tag oldTriggered = copyTag(oldNbt, "Triggered");
                 Tag oldCrafting = copyTag(oldNbt, "crafting_ticks_remaining");
+                Tag oldBook = copyTag(oldNbt, "Book");
 
                 if (!newHasInv && oldItems != null) mergedBe.put("Items", oldItems);
                 if (!newNbt.contains("Disabled") && oldDisabled != null) mergedBe.put("Disabled", oldDisabled);
                 if (!newNbt.contains("Triggered") && oldTriggered != null) mergedBe.put("Triggered", oldTriggered);
                 if (!newNbt.contains("crafting_ticks_remaining") && oldCrafting != null)
                     mergedBe.put("crafting_ticks_remaining", oldCrafting);
+                // Page without Book means the lectern is known to be empty.
+                if (!newNbt.contains("Book") && !newNbt.contains("Page") && oldBook != null) {
+                    mergedBe.put("Book", oldBook);
+                    Tag oldPage = copyTag(oldNbt, "Page");
+                    if (oldPage != null) mergedBe.put("Page", oldPage);
+                }
 
                 merged.add(mergedBe);
                 matchedNewKeys.add(key);

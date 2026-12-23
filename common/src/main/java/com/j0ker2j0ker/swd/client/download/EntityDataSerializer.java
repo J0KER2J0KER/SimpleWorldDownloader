@@ -10,6 +10,8 @@ import net.minecraft.world.item.trading.MerchantOffers;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.npc.villager.VillagerData;
+import net.minecraft.world.level.block.LecternBlock;
+import net.minecraft.world.level.block.entity.LecternBlockEntity;
 import net.minecraft.world.level.chunk.LevelChunk;
 import net.minecraft.world.level.ChunkPos;
 import java.util.*;
@@ -65,6 +67,9 @@ final class EntityDataSerializer {
             }
             CompoundTag beTag = be.saveWithFullMetadata(wc.getLevel().registryAccess());
             injectCachedBlockInventory(bePos, beTag);
+            if (be instanceof LecternBlockEntity) {
+                injectCachedLectern(bePos, wc.getBlockState(bePos).getValue(LecternBlock.HAS_BOOK), beTag);
+            }
             blockEntities.add(beTag);
         });
         chunk.put("block_entities", blockEntities);
@@ -75,6 +80,19 @@ final class EntityDataSerializer {
         if (SaveManager.cacheBlockInventories.containsKey(pos)) {
             beTag.put("Items", buildItemsListTag(SaveManager.cacheBlockInventories.get(pos)));
         }
+    }
+
+    static void injectCachedLectern(BlockPos pos, boolean hasBook, CompoundTag beTag) {
+        if (!hasBook) {
+            SaveManager.cacheLecterns.remove(pos);
+            beTag.putInt("Page", 0); // known to be empty, see ChunkNbtMerger
+            return;
+        }
+        CompoundTag cached = SaveManager.cacheLecterns.get(pos);
+        if (cached == null) return;
+        Tag book = cached.get("Book");
+        if (book != null) beTag.put("Book", book.copy());
+        beTag.putInt("Page", cached.getIntOr("Page", 0));
     }
 
     static UUID readUuidFromNbt(CompoundTag nbt) {

@@ -49,6 +49,7 @@ public class SaveManager {
     public static Path path;
 
     static HashMap<BlockPos, List<ItemStack>> cacheBlockInventories;
+    static HashMap<BlockPos, CompoundTag> cacheLecterns;
     static HashMap<UUID, List<ItemStack>> cacheEntityInventories;
     static HashMap<UUID, CompoundTag> cacheEntityOverrides;
     static HashMap<BlockPos, CompoundTag> blockEntitySnapshots;
@@ -89,6 +90,7 @@ public class SaveManager {
         }
 
         cacheBlockInventories = new HashMap<>();
+        cacheLecterns = new HashMap<>();
         cacheEntityInventories = new HashMap<>();
         cacheEntityOverrides = new HashMap<>();
         blockEntitySnapshots = new HashMap<>();
@@ -131,6 +133,7 @@ public class SaveManager {
         pendingDelayedResaves.clear();
 
         if (cacheBlockInventories != null) cacheBlockInventories.clear();
+        if (cacheLecterns != null) cacheLecterns.clear();
         if (cacheEntityInventories != null) cacheEntityInventories.clear();
         if (cacheEntityOverrides != null) cacheEntityOverrides.clear();
         if (blockEntitySnapshots != null) blockEntitySnapshots.clear();
