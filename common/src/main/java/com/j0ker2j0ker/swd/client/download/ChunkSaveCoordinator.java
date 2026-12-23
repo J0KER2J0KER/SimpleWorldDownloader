@@ -60,7 +60,8 @@ final class ChunkSaveCoordinator {
         CompoundTag blockNbt = EntityDataSerializer.buildChunkNbt(wc);
         CompoundTag entityNbt = EntityDataSerializer.buildEntityChunkNbt(wc);
 
-        SaveManager.saveQueue.add(new SaveManager.ChunkSaveTask(wc.getPos(), blockNbt, entityNbt, dimension));
+        SaveManager.saveQueue.add(new SaveManager.ChunkSaveTask(wc.getPos(), blockNbt, entityNbt, dimension,
+                SaveManager.isResumingExistingWorld, SaveManager.touchedChunks.contains(dedupKey)));
 
         // Detect dimension change: when player enters a new dimension, trigger a batch save.
         // Update SaveManager.lastSavedDimension BEFORE saveChunksAround to prevent re-entrant triggering.

@@ -5,6 +5,7 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientPacketListener;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.network.protocol.game.ClientboundAwardStatsPacket;
+import net.minecraft.network.protocol.game.ClientboundForgetLevelChunkPacket;
 import net.minecraft.network.protocol.game.ClientboundLevelChunkWithLightPacket;
 import net.minecraft.network.protocol.game.ClientboundUpdateAdvancementsPacket;
 import net.minecraft.world.level.chunk.LevelChunk;
@@ -33,6 +34,17 @@ public abstract class ClientPacketListenerMixin {
 
         SaveManager.saveChunkToRegion(SaveManager.path, wc, true, mc.level.dimension());
         SaveManager.scheduleDelayedChunkResave(chunkX, chunkZ, mc.level.dimension());
+    }
+
+    @Inject(method = "handleForgetLevelChunk", at = @At(value = "INVOKE",
+            target = "Lnet/minecraft/client/multiplayer/ClientChunkCache;drop(Lnet/minecraft/world/level/ChunkPos;)V"))
+    private void handleForgetLevelChunk(ClientboundForgetLevelChunkPacket packet, CallbackInfo ci) {
+        if(!SaveManager.isSaving) return;
+
+        Minecraft mc = Minecraft.getInstance();
+        if(mc.isLocalServer() || mc.getCurrentServer() == null) return;
+
+        SaveManager.saveChunkNow(packet.pos().getWorldPosition());
     }
 
     @Inject(method = "handleAwardStats", at = @At("TAIL"))

@@ -109,10 +109,10 @@ public class SaveManager {
 
         if (isResumingExistingWorld) {
             printStatus(Component.translatable("swd.status.resume_saving").withStyle(ChatFormatting.GREEN));
-            ChunkSaveCoordinator.saveChunksAround(mc.options.renderDistance().get(), true);
+            ChunkSaveCoordinator.saveChunksAround(mc.options.renderDistance().get() + 3, true);
         } else {
             printStatus(Component.translatable("swd.status.started_saving").withStyle(ChatFormatting.GREEN));
-            saveChunksAround(mc.options.renderDistance().get());
+            saveChunksAround(mc.options.renderDistance().get() + 3);
         }
     }
 
@@ -120,6 +120,7 @@ public class SaveManager {
         if (!isSaving) return;
         ScoreboardWriter.stop();
         PlayerProgressTracker.flushPlayerMetaFiles(true);
+        resaveLoadedChunks(mc.options.renderDistance().get() + 3);
         isSaving = false;
 
         if (Swd.CONFIG.includePlayerData) {
@@ -175,7 +176,18 @@ public class SaveManager {
         saveChunkNow(entity.blockPosition());
     }
 
-    static void saveChunkNow(BlockPos pos) {
+    private static void resaveLoadedChunks(int radius) {
+        if (mc.level == null || mc.player == null) return;
+
+        ChunkPos center = mc.player.chunkPosition();
+        for (int x = center.x() - radius; x <= center.x() + radius; x++) {
+            for (int z = center.z() - radius; z <= center.z() + radius; z++) {
+                saveChunkNow(new ChunkPos(x, z).getWorldPosition());
+            }
+        }
+    }
+
+    public static void saveChunkNow(BlockPos pos) {
         if (mc.level == null) return;
         LevelChunk wc = mc.level.getChunkSource().getChunkNow(pos.getX() >> 4, pos.getZ() >> 4);
         if (wc != null) {
@@ -212,7 +224,8 @@ public class SaveManager {
     }
 
     static record ChunkSaveTask(ChunkPos pos, CompoundTag blockNbt, CompoundTag entityNbt,
-                                 net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level> dimension) {
+                                 net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level> dimension,
+                                 boolean resuming, boolean touched) {
     }
 
 }

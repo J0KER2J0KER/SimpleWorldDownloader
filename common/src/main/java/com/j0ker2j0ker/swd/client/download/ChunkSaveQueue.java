@@ -47,13 +47,12 @@ final class ChunkSaveQueue {
                     return new RegionStorage(dir);
                 });
 
-                String dedupKey = ChunkSaveCoordinator.packChunkDimKey(task.pos(), task.dimension());
-                boolean touched = SaveManager.touchedChunks.contains(dedupKey);
+                boolean touched = task.touched();
                 boolean skipBlockWrite = false;
                 boolean skipEntityWrite = false;
                 CompoundTag oldBlockNbt = null;
 
-                if (SaveManager.isResumingExistingWorld && !touched) {
+                if (task.resuming() && !touched) {
                     try {
                         oldBlockNbt = blockStorage.read(task.pos(), task.dimension());
                         boolean hasRealBlockChunk = oldBlockNbt != null && !ChunkNbtMerger.isEmptyChunkNbt(oldBlockNbt);
@@ -70,7 +69,7 @@ final class ChunkSaveQueue {
 
                 if (!skipBlockWrite) {
                     CompoundTag finalBlockNbt = task.blockNbt();
-                    if (SaveManager.isResumingExistingWorld && touched && task.blockNbt() != null) {
+                    if (task.resuming() && touched && task.blockNbt() != null) {
                         try {
                             CompoundTag mergeSource = oldBlockNbt != null ? oldBlockNbt : blockStorage.read(task.pos(), task.dimension());
                             boolean mergeSourceEmpty = mergeSource != null && ChunkNbtMerger.isEmptyChunkNbt(mergeSource);
@@ -85,7 +84,7 @@ final class ChunkSaveQueue {
 
                 if (!skipEntityWrite) {
                     CompoundTag finalEntityNbt = task.entityNbt();
-                    if (SaveManager.isResumingExistingWorld && touched && task.entityNbt() != null) {
+                    if (task.resuming() && touched && task.entityNbt() != null) {
                         try {
                             CompoundTag oldEntityNbt = entityStorage.read(task.pos(), task.dimension());
                             if (oldEntityNbt != null) {
