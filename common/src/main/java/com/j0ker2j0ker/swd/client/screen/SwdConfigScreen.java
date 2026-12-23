@@ -14,6 +14,7 @@ import net.minecraft.network.chat.Component;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Locale;
 import java.util.function.BooleanSupplier;
 import java.util.function.Consumer;
 import java.util.function.Function;
@@ -82,6 +83,11 @@ public class SwdConfigScreen extends Screen {
             Component.translatable("swd.tooltip.save_distance.2")
     );
 
+    private static final List<Component> CHUNK_MAP_DESC = List.of(
+            Component.translatable("swd.tooltip.chunk_map.1"),
+            Component.translatable("swd.tooltip.chunk_map.2")
+    );
+
     public SwdConfigScreen(Screen parent) {
         super(Component.translatable("swd.screen.config.title"));
         this.parent = parent;
@@ -135,7 +141,7 @@ public class SwdConfigScreen extends Screen {
                 Component.translatable("swd.screen.config.label.notification_mode"),
                 NOTIFICATION_DESC, labelX, 120, controlX, 115, 150,
                 SwdConfig.NotificationMode.class,
-                mode -> Component.translatable("swd.screen.config.notification_mode." + mode.name().toLowerCase()),
+                mode -> Component.translatable("swd.screen.config.notification_mode." + mode.name().toLowerCase(Locale.ROOT)),
                 () -> Swd.CONFIG.notificationMode,
                 value -> Swd.CONFIG.notificationMode = value
         ));
@@ -187,6 +193,15 @@ public class SwdConfigScreen extends Screen {
                 labelX, 295, controlX, 290, 150,
                 () -> Swd.CONFIG.chunkResaveDelaySeconds,
                 value -> Swd.CONFIG.chunkResaveDelaySeconds = value
+        ));
+
+        this.settings.add(new EnumSettingEntry<>(
+                Component.translatable("swd.screen.config.label.chunk_map"),
+                CHUNK_MAP_DESC, labelX, 320, controlX, 315, 150,
+                SwdConfig.ChunkMapMode.class,
+                mode -> Component.translatable("swd.screen.config.chunk_map_mode." + mode.name().toLowerCase(Locale.ROOT)),
+                () -> Swd.CONFIG.chunkMapMode,
+                value -> Swd.CONFIG.chunkMapMode = value
         ));
 
         for (SettingEntry setting : this.settings) {

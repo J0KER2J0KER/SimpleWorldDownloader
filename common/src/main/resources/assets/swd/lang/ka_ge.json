@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 მხოლოდ მოთამაშის ჩანკს ინახავს; რენდერის მანძილი მთელ რენდერის დიაპაზონს ინახავს.",
   "swd.screen.config.save_distance.chunk": "%s ჩანკი",
   "swd.screen.config.save_distance.chunks": "%s ჩანკი",
-  "swd.screen.config.save_distance.render_distance": "რენდერის მანძილი"
+  "swd.screen.config.save_distance.render_distance": "რენდერის მანძილი",
+  "swd.screen.config.label.chunk_map": "ჩანკების რუკა:",
+  "swd.screen.config.chunk_map_mode.off": "გამორთული",
+  "swd.screen.config.chunk_map_mode.while_downloading": "ჩამოტვირთვის დროს",
+  "swd.screen.config.chunk_map_mode.always": "ყოველთვის",
+  "swd.tooltip.chunk_map.1": "დააყენეთ, აჩვენებს თუ არა რუკა, რომელი ჩანკები მოთამაშის გარშემო",
+  "swd.tooltip.chunk_map.2": "შენახულია ჩამოტვირთვის საქაღალდეში, წინა ჩამოტვირთვების ჩათვლით."
 }

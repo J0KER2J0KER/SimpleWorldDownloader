@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "lo 0 cu vreji lo tcila pe lo kelci po'o; lo klani pe lo jarco cu vreji lo dukni jarco",
   "swd.screen.config.save_distance.chunk": "%s tcila",
   "swd.screen.config.save_distance.chunks": "%s tcila",
-  "swd.screen.config.save_distance.render_distance": "klani pe lo jarco"
+  "swd.screen.config.save_distance.render_distance": "klani pe lo jarco",
+  "swd.screen.config.label.chunk_map": "cartu lo chunk:",
+  "swd.screen.config.chunk_map_mode.off": "co'u",
+  "swd.screen.config.chunk_map_mode.while_downloading": "ca lo nu kargu",
+  "swd.screen.config.chunk_map_mode.always": "roroi",
+  "swd.tooltip.chunk_map.1": "ko cuxna lo nu cartu cu jarco lo chunk poi sruri lo kelci",
+  "swd.tooltip.chunk_map.2": "poi se vreji ki lo kargu dinju, ji'a lo purci kargu"
 }

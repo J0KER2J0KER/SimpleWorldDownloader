@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0はプレイヤーのチャンクのみ保存します。描画距離は描画範囲全体を保存します。",
   "swd.screen.config.save_distance.chunk": "%s チャンク",
   "swd.screen.config.save_distance.chunks": "%s チャンク",
-  "swd.screen.config.save_distance.render_distance": "描画距離"
+  "swd.screen.config.save_distance.render_distance": "描画距離",
+  "swd.screen.config.label.chunk_map": "チャンクマップ:",
+  "swd.screen.config.chunk_map_mode.off": "オフ",
+  "swd.screen.config.chunk_map_mode.while_downloading": "ダウンロード中",
+  "swd.screen.config.chunk_map_mode.always": "常に",
+  "swd.tooltip.chunk_map.1": "プレイヤー周囲のどのチャンクがダウンロードフォルダに",
+  "swd.tooltip.chunk_map.2": "保存されているかを地図に表示するか設定します（以前のダウンロードも含む）。"
 }

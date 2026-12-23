@@ -21,11 +21,18 @@ public class SwdConfig {
         OFF
     }
 
+    public enum ChunkMapMode {
+        OFF,
+        WHILE_DOWNLOADING,
+        ALWAYS
+    }
+
     public String saveWorldTo = "";
     public boolean autoDownload = false;
     public boolean stopSavingOnDeath = false;
     public boolean resumeDownloads = true;
     public NotificationMode notificationMode = NotificationMode.ACTIONBAR;
+    public ChunkMapMode chunkMapMode = ChunkMapMode.WHILE_DOWNLOADING;
     public boolean includeEntities = true;
     public boolean includeScoreboard = true;
     public boolean includePlayerData = true;
@@ -65,6 +72,7 @@ public class SwdConfig {
 
     private void normalize() {
         if (notificationMode == null) notificationMode = NotificationMode.ACTIONBAR;
+        if (chunkMapMode == null) chunkMapMode = ChunkMapMode.WHILE_DOWNLOADING;
         if (saveWorldTo == null) saveWorldTo = "";
         if (saveDistance < 0) saveDistance = 0;
         if (saveDistance > RENDER_DISTANCE_SAVE_DISTANCE) saveDistance = RENDER_DISTANCE_SAVE_DISTANCE;

@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 gemmer kun spillerens chunk; Renderafstand gemmer hele renderingsafstanden.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunks",
-  "swd.screen.config.save_distance.render_distance": "Renderafstand"
+  "swd.screen.config.save_distance.render_distance": "Renderafstand",
+  "swd.screen.config.label.chunk_map": "Chunkkort:",
+  "swd.screen.config.chunk_map_mode.off": "Fra",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Under download",
+  "swd.screen.config.chunk_map_mode.always": "Altid",
+  "swd.tooltip.chunk_map.1": "Indstil om et kort viser, hvilke chunks omkring spilleren",
+  "swd.tooltip.chunk_map.2": "der er gemt i downloadmappen, også fra tidligere downloads."
 }

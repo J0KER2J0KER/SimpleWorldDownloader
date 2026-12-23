@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 sprema samo igračev chunk; Udaljenost renderiranja sprema cijeli raspon renderiranja.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunkova",
-  "swd.screen.config.save_distance.render_distance": "Udaljenost renderiranja"
+  "swd.screen.config.save_distance.render_distance": "Udaljenost renderiranja",
+  "swd.screen.config.label.chunk_map": "Karta chunkova:",
+  "swd.screen.config.chunk_map_mode.off": "Isključeno",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Tijekom preuzimanja",
+  "swd.screen.config.chunk_map_mode.always": "Uvijek",
+  "swd.tooltip.chunk_map.1": "Postavite prikazuje li karta koji su chunkovi oko igrača",
+  "swd.tooltip.chunk_map.2": "spremljeni u mapi za preuzimanje, uključujući ranija preuzimanja."
 }

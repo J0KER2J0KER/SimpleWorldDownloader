@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 hapa ri runda i keldo; Renda distancia hapa i runda-ranga.",
   "swd.screen.config.save_distance.chunk": "%s runda",
   "swd.screen.config.save_distance.chunks": "%s rundar",
-  "swd.screen.config.save_distance.render_distance": "Renda distancia"
+  "swd.screen.config.save_distance.render_distance": "Renda distancia",
+  "swd.screen.config.label.chunk_map": "Carta chunk:",
+  "swd.screen.config.chunk_map_mode.off": "Fúmë",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Ecareldo",
+  "swd.screen.config.chunk_map_mode.always": "Illumë",
+  "swd.tooltip.chunk_map.1": "Pé cé rumba rundar yé kelder hapier",
+  "swd.tooltip.chunk_map.2": "yé thandor download, asaré i fúmë."
 }

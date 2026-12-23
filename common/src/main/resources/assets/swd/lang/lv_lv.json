@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 saglabā tikai spēlētāja čanku; Renderēšanas attālums saglabā visu renderēšanas diapazonu.",
   "swd.screen.config.save_distance.chunk": "%s čanks",
   "swd.screen.config.save_distance.chunks": "%s čanku",
-  "swd.screen.config.save_distance.render_distance": "Renderēšanas attālums"
+  "swd.screen.config.save_distance.render_distance": "Renderēšanas attālums",
+  "swd.screen.config.label.chunk_map": "Čanku karte:",
+  "swd.screen.config.chunk_map_mode.off": "Izslēgts",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Lejupielādes laikā",
+  "swd.screen.config.chunk_map_mode.always": "Vienmēr",
+  "swd.tooltip.chunk_map.1": "Iestata, vai karte rāda, kuri čanki ap spēlētāju",
+  "swd.tooltip.chunk_map.2": "ir saglabāti lejupielādes mapē, arī no iepriekšējām lejupielādēm."
 }

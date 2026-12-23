@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 saves only the player's chunk; Render Distance saves the full render distance.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunks",
-  "swd.screen.config.save_distance.render_distance": "Render Distance"
+  "swd.screen.config.save_distance.render_distance": "Render Distance",
+  "swd.screen.config.label.chunk_map": "Chunk map:",
+  "swd.screen.config.chunk_map_mode.off": "Off",
+  "swd.screen.config.chunk_map_mode.while_downloading": "While downloading",
+  "swd.screen.config.chunk_map_mode.always": "Always",
+  "swd.tooltip.chunk_map.1": "Set whether a map shows which chunks around the player",
+  "swd.tooltip.chunk_map.2": "are saved in the download folder, including earlier downloads."
 }

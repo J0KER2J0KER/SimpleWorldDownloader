@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 sparar endast spelarens chunk; Renderavstånd sparar hela renderingsområdet.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunks",
-  "swd.screen.config.save_distance.render_distance": "Renderavstånd"
+  "swd.screen.config.save_distance.render_distance": "Renderavstånd",
+  "swd.screen.config.label.chunk_map": "Chunkkarta:",
+  "swd.screen.config.chunk_map_mode.off": "Av",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Vid nedladdning",
+  "swd.screen.config.chunk_map_mode.always": "Alltid",
+  "swd.tooltip.chunk_map.1": "Ställ in om en karta visar vilka chunks runt spelaren",
+  "swd.tooltip.chunk_map.2": "som är sparade i nedladdningsmappen, även från tidigare nedladdningar."
 }

@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "Chan eil 0 a' sàbhaladh ach chunk a' chluicheadair; Bidh Astar Reandar a' sàbhaladh an raon gu lèir.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunkan",
-  "swd.screen.config.save_distance.render_distance": "Astar Reandar"
+  "swd.screen.config.save_distance.render_distance": "Astar Reandar",
+  "swd.screen.config.label.chunk_map": "Mappa chunk:",
+  "swd.screen.config.chunk_map_mode.off": "Dheth",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Fhad 's a' luchdadh a-nuas",
+  "swd.screen.config.chunk_map_mode.always": "An-còmhnaidh",
+  "swd.tooltip.chunk_map.1": "Suidhich am bi mapa a' sealltainn dè na chunk timcheall air a' chluicheadair",
+  "swd.tooltip.chunk_map.2": "a tha air an sàbhaladh san fhilltean luchdaidh, a' gabhail a-steach luchdaidhean roimhe."
 }

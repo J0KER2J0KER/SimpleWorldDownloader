@@ -4,6 +4,7 @@ import com.j0ker2j0ker.swd.client.Swd;
 import com.j0ker2j0ker.swd.client.download.SaveManager;
 import com.j0ker2j0ker.swd.client.screen.SwdConfigScreen;
 import com.j0ker2j0ker.swd.client.util.SwdBossBar;
+import com.j0ker2j0ker.swd.client.util.SwdChunkMap;
 import net.minecraft.client.Minecraft;
 import net.minecraft.commands.Commands;
 import net.minecraft.resources.Identifier;
@@ -28,7 +29,10 @@ public final class SwdForgeClient {
         );
 
         ClientPlayerNetworkEvent.LoggingIn.BUS.addListener(SwdForgeClient::onLoggingIn);
-        ClientPlayerNetworkEvent.LoggingOut.BUS.addListener(event -> SaveManager.stop());
+        ClientPlayerNetworkEvent.LoggingOut.BUS.addListener(event -> {
+            SaveManager.stop();
+            SwdChunkMap.clear();
+        });
         ScreenEvent.Closing.BUS.addListener(event -> SaveManager.onScreenClosed(event.getScreen()));
         PlayerInteractEvent.RightClickBlock.BUS.addListener(event -> {
             if (event.getEntity().level().isClientSide()) {
@@ -64,6 +68,7 @@ public final class SwdForgeClient {
                 (graphics, deltaTracker) -> {
                     Minecraft client = Minecraft.getInstance();
                     SwdBossBar.render(graphics, client.font, client.getWindow().getGuiScaledWidth());
+                    SwdChunkMap.render(graphics, client);
                 }
         );
     }
@@ -81,6 +86,7 @@ public final class SwdForgeClient {
 
     private static void stopAndSave() {
         SaveManager.stop();
+        SwdChunkMap.clear();
         Swd.CONFIG.save();
 
         if (SaveManager.saveThread != null && SaveManager.saveThread.isAlive()) {

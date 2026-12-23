@@ -1,6 +1,7 @@
 package com.j0ker2j0ker.swd.client.download;
 
 import com.j0ker2j0ker.swd.client.Swd;
+import com.j0ker2j0ker.swd.client.util.SwdChunkMap;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.nbt.CompoundTag;
@@ -66,6 +67,7 @@ final class ChunkSaveCoordinator {
 
         SaveManager.saveQueue.add(new SaveManager.ChunkSaveTask(wc.getPos(), blockNbt, entityNbt, dimension,
                 SaveManager.isResumingExistingWorld, SaveManager.touchedChunks.contains(dedupKey)));
+        SwdChunkMap.markChunk(dimension, wc);
 
         // Detect dimension change: when player enters a new dimension, trigger a batch save.
         // Update SaveManager.lastSavedDimension BEFORE saveChunksAround to prevent re-entrant triggering.

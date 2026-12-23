@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "۰ فقط چانک بازیکن را ذخیره می‌کند؛ فاصله رندر کل محدوده رندر را ذخیره می‌کند.",
   "swd.screen.config.save_distance.chunk": "%s چانک",
   "swd.screen.config.save_distance.chunks": "%s چانک",
-  "swd.screen.config.save_distance.render_distance": "فاصله رندر"
+  "swd.screen.config.save_distance.render_distance": "فاصله رندر",
+  "swd.screen.config.label.chunk_map": "نقشه چانک:",
+  "swd.screen.config.chunk_map_mode.off": "خاموش",
+  "swd.screen.config.chunk_map_mode.while_downloading": "در حین دانلود",
+  "swd.screen.config.chunk_map_mode.always": "همیشه",
+  "swd.tooltip.chunk_map.1": "تعیین کنید آیا نقشه نشان دهد کدام چانک‌های اطراف بازیکن",
+  "swd.tooltip.chunk_map.2": "در پوشه دانلود ذخیره شده‌اند، از جمله دانلودهای قبلی."
 }

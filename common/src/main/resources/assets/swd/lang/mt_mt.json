@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 isalva biss il-chunk tal-plejer; Id-Distanza tar-Render issalva firxa sħiħa.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunks",
-  "swd.screen.config.save_distance.render_distance": "Distanza tar-Render"
+  "swd.screen.config.save_distance.render_distance": "Distanza tar-Render",
+  "swd.screen.config.label.chunk_map": "Mappa ta' chunks:",
+  "swd.screen.config.chunk_map_mode.off": "Mitfi",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Waqt it-tniżżil",
+  "swd.screen.config.chunk_map_mode.always": "Dejjem",
+  "swd.tooltip.chunk_map.1": "Issettja jekk mappa turix liema chunks madwar il-plejer",
+  "swd.tooltip.chunk_map.2": "huma salvati fil-folder tat-tniżżil, inkluż tniżżil preċedenti."
 }

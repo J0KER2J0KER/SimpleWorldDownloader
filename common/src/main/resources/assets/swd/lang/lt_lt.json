@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 išsaugo tik žaidėjo čanką; Atvaizdavimo atstumas išsaugo visą atvaizdavimo diapazoną.",
   "swd.screen.config.save_distance.chunk": "%s čankas",
   "swd.screen.config.save_distance.chunks": "%s čankų",
-  "swd.screen.config.save_distance.render_distance": "Atvaizdavimo atstumas"
+  "swd.screen.config.save_distance.render_distance": "Atvaizdavimo atstumas",
+  "swd.screen.config.label.chunk_map": "Chunkų žemėlapis:",
+  "swd.screen.config.chunk_map_mode.off": "Išjungta",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Atsiunčiant",
+  "swd.screen.config.chunk_map_mode.always": "Visada",
+  "swd.tooltip.chunk_map.1": "Nustato, ar žemėlapis rodo, kurie chunkai aplink žaidėją",
+  "swd.tooltip.chunk_map.2": "yra išsaugoti atsisiuntimų aplanke, įskaitant ankstesnius atsisiuntimus."
 }

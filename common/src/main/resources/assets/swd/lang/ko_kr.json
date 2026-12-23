@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0은 플레이어의 청크만 저장합니다. 렌더 거리는 전체 렌더 범위를 저장합니다.",
   "swd.screen.config.save_distance.chunk": "%s 청크",
   "swd.screen.config.save_distance.chunks": "%s 청크",
-  "swd.screen.config.save_distance.render_distance": "렌더 거리"
+  "swd.screen.config.save_distance.render_distance": "렌더 거리",
+  "swd.screen.config.label.chunk_map": "청크 지도:",
+  "swd.screen.config.chunk_map_mode.off": "끔",
+  "swd.screen.config.chunk_map_mode.while_downloading": "다운로드 중",
+  "swd.screen.config.chunk_map_mode.always": "항상",
+  "swd.tooltip.chunk_map.1": "플레이어 주변의 어떤 청크가 다운로드 폴더에 저장되어 있는지",
+  "swd.tooltip.chunk_map.2": "지도에 표시할지 설정합니다. 이전 다운로드도 포함됩니다."
 }

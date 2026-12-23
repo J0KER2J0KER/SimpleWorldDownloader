@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 speichert nur den Chunk des Spielers; Renderdistanz speichert den gesamten Sichtbereich.",
   "swd.screen.config.save_distance.chunk": "%s Chunk",
   "swd.screen.config.save_distance.chunks": "%s Chunks",
-  "swd.screen.config.save_distance.render_distance": "Renderdistanz"
+  "swd.screen.config.save_distance.render_distance": "Renderdistanz",
+  "swd.screen.config.label.chunk_map": "Chunk-Karte:",
+  "swd.screen.config.chunk_map_mode.off": "Aus",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Beim Download",
+  "swd.screen.config.chunk_map_mode.always": "Immer",
+  "swd.tooltip.chunk_map.1": "Legt fest, ob eine Karte zeigt, welche Chunks rund um den Spieler",
+  "swd.tooltip.chunk_map.2": "im Download-Ordner gespeichert sind, auch aus früheren Downloads."
 }

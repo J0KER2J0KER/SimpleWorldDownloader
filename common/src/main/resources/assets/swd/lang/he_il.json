@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 שומר רק את הצ'אנק של השחקן; מרחק רינדור שומר את כל טווח הרינדור.",
   "swd.screen.config.save_distance.chunk": "%s צ'אנק",
   "swd.screen.config.save_distance.chunks": "%s צ'אנקים",
-  "swd.screen.config.save_distance.render_distance": "מרחק רינדור"
+  "swd.screen.config.save_distance.render_distance": "מרחק רינדור",
+  "swd.screen.config.label.chunk_map": "מפת צ'אנקים:",
+  "swd.screen.config.chunk_map_mode.off": "כבוי",
+  "swd.screen.config.chunk_map_mode.while_downloading": "בזמן הורדה",
+  "swd.screen.config.chunk_map_mode.always": "תמיד",
+  "swd.tooltip.chunk_map.1": "הגדר אם מפה מציגה אילו צ'אנקים סביב השחקן",
+  "swd.tooltip.chunk_map.2": "נשמרים בתיקיית ההורדות, כולל הורדות קודמות."
 }

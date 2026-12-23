@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "˙ǝɔuɐʇsᴉp ɹǝpuǝɹ llnɟ ǝɥʇ sǝʌɐs ǝɔuɐʇsᴉᗡ ɹǝpuǝᴚ ؛ʞunɥɔ s,ɹǝʎɐld ǝɥʇ ʎluo sǝʌɐs 0",
   "swd.screen.config.save_distance.chunk": "ʞunɥɔ %s",
   "swd.screen.config.save_distance.chunks": "sʞunɥɔ %s",
-  "swd.screen.config.save_distance.render_distance": "ǝɔuɐʇsᴉᗡ ɹǝpuǝᴚ"
+  "swd.screen.config.save_distance.render_distance": "ǝɔuɐʇsᴉᗡ ɹǝpuǝᴚ",
+  "swd.screen.config.label.chunk_map": ":dɐɯ ʞunɥƆ",
+  "swd.screen.config.chunk_map_mode.off": "ɟɟO",
+  "swd.screen.config.chunk_map_mode.while_downloading": "ƃuᴉpɐoʃuʍop ǝʃᴉɥM",
+  "swd.screen.config.chunk_map_mode.always": "sʎɐʍʃ∀",
+  "swd.tooltip.chunk_map.1": "ɹǝʎɐʃd ǝɥʇ punoɹɐ sʞunɥɔ ɥɔᴉɥʍ sʍoɥs dɐɯ ɐ ɹǝɥʇǝɥʍ ʇǝS",
+  "swd.tooltip.chunk_map.2": "˙spɐoʃuʍop ɹǝᴉʃɹɐǝ ƃuᴉpnʃɔuᴉ ʻɹǝpʃoɟ pɐoʃuʍop ǝɥʇ uᴉ pǝʌɐs ǝɹɐ"
 }

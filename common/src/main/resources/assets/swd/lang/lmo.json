@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 al salva domà el chunk del giugadur; Distanza de render al salva tucc el camp.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunk",
-  "swd.screen.config.save_distance.render_distance": "Distanza de render"
+  "swd.screen.config.save_distance.render_distance": "Distanza de render",
+  "swd.screen.config.label.chunk_map": "Mappa di chunk:",
+  "swd.screen.config.chunk_map_mode.off": "Spegnud",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Durant el download",
+  "swd.screen.config.chunk_map_mode.always": "Semper",
+  "swd.tooltip.chunk_map.1": "Imposta se una mappa la mostra quai chunk intorna al giugadur",
+  "swd.tooltip.chunk_map.2": "hin salvad in la cartela di download, anca di download passad."
 }

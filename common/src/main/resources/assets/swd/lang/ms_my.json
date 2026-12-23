@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 hanya menyimpan chunk pemain; Jarak Render menyimpan keseluruhan julat render.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunk",
-  "swd.screen.config.save_distance.render_distance": "Jarak Render"
+  "swd.screen.config.save_distance.render_distance": "Jarak Render",
+  "swd.screen.config.label.chunk_map": "Peta chunk:",
+  "swd.screen.config.chunk_map_mode.off": "Tutup",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Semasa memuat turun",
+  "swd.screen.config.chunk_map_mode.always": "Sentiasa",
+  "swd.tooltip.chunk_map.1": "Tetapkan sama ada peta menunjukkan chunk yang berada di sekeliling pemain",
+  "swd.tooltip.chunk_map.2": "disimpan dalam folder muat turun, termasuk muat turun terdahulu."
 }

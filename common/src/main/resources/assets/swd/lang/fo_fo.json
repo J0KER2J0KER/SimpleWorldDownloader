@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 goymir bert chunk spælarans; Renderfrágreið goymir alt renderøkið.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunks",
-  "swd.screen.config.save_distance.render_distance": "Renderfrágreið"
+  "swd.screen.config.save_distance.render_distance": "Renderfrágreið",
+  "swd.screen.config.label.chunk_map": "Chunkkort:",
+  "swd.screen.config.chunk_map_mode.off": "Av",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Undir niðurhaling",
+  "swd.screen.config.chunk_map_mode.always": "Altíð",
+  "swd.tooltip.chunk_map.1": "Set, um eitt kort vísir hvørjir chunks kring spælaran",
+  "swd.tooltip.chunk_map.2": "eru goymdir í niðurhalingsmappuni, eisini frá fyrri niðurhalingum."
 }

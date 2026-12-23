@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 preserveth only the traveller's chunk; Render Distance preserveth the whole of the visible realm.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunks",
-  "swd.screen.config.save_distance.render_distance": "Distance of Rendering"
+  "swd.screen.config.save_distance.render_distance": "Distance of Rendering",
+  "swd.screen.config.label.chunk_map": "Chunk map:",
+  "swd.screen.config.chunk_map_mode.off": "Off",
+  "swd.screen.config.chunk_map_mode.while_downloading": "During download",
+  "swd.screen.config.chunk_map_mode.always": "Ever",
+  "swd.tooltip.chunk_map.1": "Set whether a chart showeth which chunks about the traveller",
+  "swd.tooltip.chunk_map.2": "are kept in the download folder, even from former downloads."
 }

@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 speichat nua den Chunk vom Spüla; Renderdistanz speichat de ganze Renderdistanz.",
   "swd.screen.config.save_distance.chunk": "%s Chunk",
   "swd.screen.config.save_distance.chunks": "%s Chunks",
-  "swd.screen.config.save_distance.render_distance": "Renderdistanz"
+  "swd.screen.config.save_distance.render_distance": "Renderdistanz",
+  "swd.screen.config.label.chunk_map": "Chunk-Koatn:",
+  "swd.screen.config.chunk_map_mode.off": "Aus",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Beim Download",
+  "swd.screen.config.chunk_map_mode.always": "Immer",
+  "swd.tooltip.chunk_map.1": "Stöid ei, ob a Koatn zeigt, wöiche Chunks rund um an Spüla",
+  "swd.tooltip.chunk_map.2": "im Download-Ordner gspeichat san, aa aus früachan Downloads."
 }

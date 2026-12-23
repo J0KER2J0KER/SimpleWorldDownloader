@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "Mae 0 yn cadw dim ond chunk y chwaraewr; Mae Pellter rendro yn cadw'r amrediad llawn.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunkiau",
-  "swd.screen.config.save_distance.render_distance": "Pellter rendro"
+  "swd.screen.config.save_distance.render_distance": "Pellter rendro",
+  "swd.screen.config.label.chunk_map": "Map chunk:",
+  "swd.screen.config.chunk_map_mode.off": "Diffodd",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Wrth lawrlwytho",
+  "swd.screen.config.chunk_map_mode.always": "Bob amser",
+  "swd.tooltip.chunk_map.1": "Gosod a yw map yn dangos pa chunk o gwmpas y chwaraewr",
+  "swd.tooltip.chunk_map.2": "sy'n cael eu cadw yn y ffolder lawrlwytho, gan gynnwys lawrlwythiadau blaenorol."
 }

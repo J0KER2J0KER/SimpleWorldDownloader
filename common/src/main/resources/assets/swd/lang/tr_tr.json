@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 yalnızca oyuncunun chunk'ını kaydeder; Render mesafesi tüm render aralığını kaydeder.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunk",
-  "swd.screen.config.save_distance.render_distance": "Render mesafesi"
+  "swd.screen.config.save_distance.render_distance": "Render mesafesi",
+  "swd.screen.config.label.chunk_map": "Chunk haritası:",
+  "swd.screen.config.chunk_map_mode.off": "Kapalı",
+  "swd.screen.config.chunk_map_mode.while_downloading": "İndirme sırasında",
+  "swd.screen.config.chunk_map_mode.always": "Her zaman",
+  "swd.tooltip.chunk_map.1": "Bir haritanın oyuncunun etrafındaki hangi chunk'ların",
+  "swd.tooltip.chunk_map.2": "indirme klasöründe kayıtlı olduğunu göstermesini ayarlar, önceki indirmeler dahil."
 }

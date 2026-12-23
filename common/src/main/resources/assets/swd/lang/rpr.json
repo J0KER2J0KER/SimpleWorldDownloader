@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 сохраняетъ только чанкъ игрока; Дистанція отрисовки сохраняетъ весь диапазонъ.",
   "swd.screen.config.save_distance.chunk": "%s чанкъ",
   "swd.screen.config.save_distance.chunks": "%s чанковъ",
-  "swd.screen.config.save_distance.render_distance": "Дистанція отрисовки"
+  "swd.screen.config.save_distance.render_distance": "Дистанція отрисовки",
+  "swd.screen.config.label.chunk_map": "Карта чанковъ:",
+  "swd.screen.config.chunk_map_mode.off": "Выкл.",
+  "swd.screen.config.chunk_map_mode.while_downloading": "При загрузкѣ",
+  "swd.screen.config.chunk_map_mode.always": "Всегда",
+  "swd.tooltip.chunk_map.1": "Задаётъ, показываетъ ли карта, какіе чанки вокругъ игрока",
+  "swd.tooltip.chunk_map.2": "сохранены въ папкѣ загрузокъ, въ томъ числѣ изъ прошлыхъ загрузокъ."
 }

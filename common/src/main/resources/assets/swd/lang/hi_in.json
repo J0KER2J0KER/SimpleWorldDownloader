@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 केवल खिलाड़ी का चंक सहेजता है; रेंडर दूरी पूरी रेंडर सीमा सहेजती है।",
   "swd.screen.config.save_distance.chunk": "%s चंक",
   "swd.screen.config.save_distance.chunks": "%s चंक",
-  "swd.screen.config.save_distance.render_distance": "रेंडर दूरी"
+  "swd.screen.config.save_distance.render_distance": "रेंडर दूरी",
+  "swd.screen.config.label.chunk_map": "चंक मैप:",
+  "swd.screen.config.chunk_map_mode.off": "बंद",
+  "swd.screen.config.chunk_map_mode.while_downloading": "डाउनलोड के दौरान",
+  "swd.screen.config.chunk_map_mode.always": "हमेशा",
+  "swd.tooltip.chunk_map.1": "सेट करें कि क्या मैप दिखाता है कि खिलाड़ी के आसपास कौन से चंक",
+  "swd.tooltip.chunk_map.2": "डाउनलोड फ़ोल्डर में सहेजे गए हैं, पिछले डाउनलोड सहित।"
 }

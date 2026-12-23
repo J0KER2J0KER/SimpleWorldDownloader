@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "Sábhálann 0 chunk an imreora amháin; Sábhálann Fad Rindreála an raon iomlán.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunkanna",
-  "swd.screen.config.save_distance.render_distance": "Fad Rindreála"
+  "swd.screen.config.save_distance.render_distance": "Fad Rindreála",
+  "swd.screen.config.label.chunk_map": "Léarscáil chunk:",
+  "swd.screen.config.chunk_map_mode.off": "As",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Le linn íoslódála",
+  "swd.screen.config.chunk_map_mode.always": "I gcónaí",
+  "swd.tooltip.chunk_map.1": "Socraigh an léiríonn léarscáil cé na chunk timpeall an imreora",
+  "swd.tooltip.chunk_map.2": "atá sábháilte san fhillteán íoslódála, lena n-áirítear íoslódálacha níos luaithe."
 }

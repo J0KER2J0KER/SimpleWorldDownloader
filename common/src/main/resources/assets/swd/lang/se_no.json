@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 vurká dušše spilára chunk; Čájehanmatkká vurká olles čájehanguovllu.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunk",
-  "swd.screen.config.save_distance.render_distance": "Čájehanmatkká"
+  "swd.screen.config.save_distance.render_distance": "Čájehanmatkká",
+  "swd.screen.config.label.chunk_map": "Chunk-kárta:",
+  "swd.screen.config.chunk_map_mode.off": "Cakkavut",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Viežžamillet",
+  "swd.screen.config.chunk_map_mode.always": "Daimos",
+  "swd.tooltip.chunk_map.1": "Heaitta čájehago kárta makkár chunkat spilári birra",
+  "swd.tooltip.chunk_map.2": "leat vurkejuvvon viežžanmappii, maiddái ovddit viežžamiin."
 }

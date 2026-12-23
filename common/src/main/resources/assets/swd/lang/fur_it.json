@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 al salve dome il chunk dal zuiadôr; La distance di render al salve dute la cuerture.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunks",
-  "swd.screen.config.save_distance.render_distance": "Distance di render"
+  "swd.screen.config.save_distance.render_distance": "Distance di render",
+  "swd.screen.config.label.chunk_map": "Mape dai chunk:",
+  "swd.screen.config.chunk_map_mode.off": "Distudât",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Mentri si discjame",
+  "swd.screen.config.chunk_map_mode.always": "Simpri",
+  "swd.tooltip.chunk_map.1": "Imposte se une mape e mostre cuâi chunks ator dal zuiadôr",
+  "swd.tooltip.chunk_map.2": "a son salvâts te cartele dai discjamaments, ancje di chêi precedents."
 }

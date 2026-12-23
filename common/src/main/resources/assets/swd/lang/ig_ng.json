@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 na-echekwa naanị chunk onye egwuregwu; Ebe Render dị anya na-echekwa oke niile.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunk",
-  "swd.screen.config.save_distance.render_distance": "Ebe Render dị anya"
+  "swd.screen.config.save_distance.render_distance": "Ebe Render dị anya",
+  "swd.screen.config.label.chunk_map": "Mapa chunk:",
+  "swd.screen.config.chunk_map_mode.off": "Gbanyụọ",
+  "swd.screen.config.chunk_map_mode.while_downloading": "N'oge nbudata",
+  "swd.screen.config.chunk_map_mode.always": "Mgbe niile",
+  "swd.tooltip.chunk_map.1": "Tọọ ma mapa na-egosi chunk ndị gbara onye egwuregwu gburugburu",
+  "swd.tooltip.chunk_map.2": "ka echekwara na nchekwa nbudata, tinyere nbudata mbụ."
 }

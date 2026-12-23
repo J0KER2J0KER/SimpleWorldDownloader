@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "nasin nanpa 0 li awen e ma lili pi jan taso; weka pi lukin li awen e ma lili ali pi lukin.",
   "swd.screen.config.save_distance.chunk": "ma lili %s",
   "swd.screen.config.save_distance.chunks": "ma lili %s",
-  "swd.screen.config.save_distance.render_distance": "weka pi lukin"
+  "swd.screen.config.save_distance.render_distance": "weka pi lukin",
+  "swd.screen.config.label.chunk_map": "sitelen ma lili:",
+  "swd.screen.config.chunk_map_mode.off": "pini",
+  "swd.screen.config.chunk_map_mode.while_downloading": "tenpo pali",
+  "swd.screen.config.chunk_map_mode.always": "tenpo ale",
+  "swd.tooltip.chunk_map.1": "o pana e sona pi ma lili ni: ma lili pi poka jan",
+  "swd.tooltip.chunk_map.2": "li awen lon poki pali, kin lon pali pini."
 }

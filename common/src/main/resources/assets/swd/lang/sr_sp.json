@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 чува само играчев чунк; Удаљеност рендеровања чува цео опсег.",
   "swd.screen.config.save_distance.chunk": "%s чунк",
   "swd.screen.config.save_distance.chunks": "%s чункова",
-  "swd.screen.config.save_distance.render_distance": "Удаљеност рендеровања"
+  "swd.screen.config.save_distance.render_distance": "Удаљеност рендеровања",
+  "swd.screen.config.label.chunk_map": "Мапа чункова:",
+  "swd.screen.config.chunk_map_mode.off": "Искључено",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Током преузимања",
+  "swd.screen.config.chunk_map_mode.always": "Увек",
+  "swd.tooltip.chunk_map.1": "Поставите да ли мапа приказује који су чункови око играча",
+  "swd.tooltip.chunk_map.2": "сачувани у фасцикли за преузимање, укључујући ранија преузимања."
 }

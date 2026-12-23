@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "Το 0 αποθηκεύει μόνο το τμήμα του παίκτη· Η απόσταση απόδοσης αποθηκεύει όλο το εύρος.",
   "swd.screen.config.save_distance.chunk": "%s τμήμα",
   "swd.screen.config.save_distance.chunks": "%s τμήματα",
-  "swd.screen.config.save_distance.render_distance": "Απόσταση απόδοσης"
+  "swd.screen.config.save_distance.render_distance": "Απόσταση απόδοσης",
+  "swd.screen.config.label.chunk_map": "Χάρτης chunks:",
+  "swd.screen.config.chunk_map_mode.off": "Απενεργοποιημένο",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Κατά τη λήψη",
+  "swd.screen.config.chunk_map_mode.always": "Πάντα",
+  "swd.tooltip.chunk_map.1": "Ορίστε αν ένας χάρτης δείχνει ποια chunks γύρω από τον παίκτη",
+  "swd.tooltip.chunk_map.2": "είναι αποθηκευμένα στον φάκελο λήψης, συμπεριλαμβανομένων παλαιότερων λήψεων."
 }

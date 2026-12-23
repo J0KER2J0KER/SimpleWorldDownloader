@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 konservas nur la chunko di la ludanto; Renderodisto konservas la tota rendero-distanco.",
   "swd.screen.config.save_distance.chunk": "%s chunko",
   "swd.screen.config.save_distance.chunks": "%s chunki",
-  "swd.screen.config.save_distance.render_distance": "Renderodisto"
+  "swd.screen.config.save_distance.render_distance": "Renderodisto",
+  "swd.screen.config.label.chunk_map": "Mapo di chunki:",
+  "swd.screen.config.chunk_map_mode.off": "Klozita",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Dum descharjo",
+  "swd.screen.config.chunk_map_mode.always": "Sempre",
+  "swd.tooltip.chunk_map.1": "Establisez ka mapo montras qui chunki cirkum la ludanto",
+  "swd.tooltip.chunk_map.2": "esas konservata en la descharjo-dosiero, inkluzite pli frua descharji."
 }

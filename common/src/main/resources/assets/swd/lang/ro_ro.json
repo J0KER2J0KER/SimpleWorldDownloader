@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 salvează doar chunk-ul jucătorului; Distanța de randare salvează întregul interval.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunk-uri",
-  "swd.screen.config.save_distance.render_distance": "Distanță de randare"
+  "swd.screen.config.save_distance.render_distance": "Distanță de randare",
+  "swd.screen.config.label.chunk_map": "Hartă chunk-uri:",
+  "swd.screen.config.chunk_map_mode.off": "Oprit",
+  "swd.screen.config.chunk_map_mode.while_downloading": "În timpul descărcării",
+  "swd.screen.config.chunk_map_mode.always": "Mereu",
+  "swd.tooltip.chunk_map.1": "Setează dacă o hartă arată ce chunk-uri din jurul jucătorului",
+  "swd.tooltip.chunk_map.2": "sunt salvate în folderul de descărcare, inclusiv din descărcări anterioare."
 }

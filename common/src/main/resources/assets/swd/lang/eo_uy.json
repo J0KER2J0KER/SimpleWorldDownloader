@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 konservas nur la ĉunkon de la ludanto; Desegna distanco konservas la tutan desegnan intervalon.",
   "swd.screen.config.save_distance.chunk": "%s ĉunko",
   "swd.screen.config.save_distance.chunks": "%s ĉunkoj",
-  "swd.screen.config.save_distance.render_distance": "Desegna distanco"
+  "swd.screen.config.save_distance.render_distance": "Desegna distanco",
+  "swd.screen.config.label.chunk_map": "Ĉunka mapo:",
+  "swd.screen.config.chunk_map_mode.off": "Malŝaltita",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Dum elŝuto",
+  "swd.screen.config.chunk_map_mode.always": "Ĉiam",
+  "swd.tooltip.chunk_map.1": "Agordas ĉu mapo montras kiuj ĉunkoj ĉirkaŭ la ludanto",
+  "swd.tooltip.chunk_map.2": "estas konservataj en la elŝuta dosierujo, inkluzive de antaŭaj elŝutoj."
 }

@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 нь зөвхөн тоглогчийн чанкийг хадгална; Рендр зай нь бүх рендрийн хүрээг хадгална.",
   "swd.screen.config.save_distance.chunk": "%s чанк",
   "swd.screen.config.save_distance.chunks": "%s чанк",
-  "swd.screen.config.save_distance.render_distance": "Рендр зай"
+  "swd.screen.config.save_distance.render_distance": "Рендр зай",
+  "swd.screen.config.label.chunk_map": "Чанк газрын зураг:",
+  "swd.screen.config.chunk_map_mode.off": "Унтраалттай",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Татаж байх үед",
+  "swd.screen.config.chunk_map_mode.always": "Үргэлж",
+  "swd.tooltip.chunk_map.1": "Газрын зураг тоглогчийн эргэн тойронд ямар чанк",
+  "swd.tooltip.chunk_map.2": "татах хавтаст хадгалагдсаныг харуулахыг тохируулна, өмнөх татан авалтаас ч гэсэн."
 }

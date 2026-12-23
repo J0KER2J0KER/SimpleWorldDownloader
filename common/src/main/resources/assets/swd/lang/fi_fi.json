@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 tallentaa vain pelaajan lohkon; Renderöintietäisyys tallentaa koko renderöintialueen.",
   "swd.screen.config.save_distance.chunk": "%s lohko",
   "swd.screen.config.save_distance.chunks": "%s lohkoa",
-  "swd.screen.config.save_distance.render_distance": "Renderöintietäisyys"
+  "swd.screen.config.save_distance.render_distance": "Renderöintietäisyys",
+  "swd.screen.config.label.chunk_map": "Chunkkartta:",
+  "swd.screen.config.chunk_map_mode.off": "Pois",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Latauksen aikana",
+  "swd.screen.config.chunk_map_mode.always": "Aina",
+  "swd.tooltip.chunk_map.1": "Aseta, näyttääkö kartta mitkä chunkit pelaajan ympärillä",
+  "swd.tooltip.chunk_map.2": "on tallennettu latauskansioon, myös aiemmista latauksista."
 }

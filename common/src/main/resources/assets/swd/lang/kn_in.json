@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 ಕೇವಲ ಆಟಗಾರನ ಚಂಕ್ ಅನ್ನು ಉಳಿಸುತ್ತದೆ; ರೆಂಡರ್ ದೂರವು ಸಂಪೂರ್ಣ ರೆಂಡರ್ ವ್ಯಾಪ್ತಿಯನ್ನು ಉಳಿಸುತ್ತದೆ.",
   "swd.screen.config.save_distance.chunk": "%s ಚಂಕ್",
   "swd.screen.config.save_distance.chunks": "%s ಚಂಕ್‌ಗಳು",
-  "swd.screen.config.save_distance.render_distance": "ರೆಂಡರ್ ದೂರ"
+  "swd.screen.config.save_distance.render_distance": "ರೆಂಡರ್ ದೂರ",
+  "swd.screen.config.label.chunk_map": "ಚಂಕ್ ನಕ್ಷೆ:",
+  "swd.screen.config.chunk_map_mode.off": "ಆಫ್",
+  "swd.screen.config.chunk_map_mode.while_downloading": "ಡೌನ್‌ಲೋಡ್ ಸಮಯದಲ್ಲಿ",
+  "swd.screen.config.chunk_map_mode.always": "ಯಾವಾಗಲೂ",
+  "swd.tooltip.chunk_map.1": "ಆಟಗಾರನ ಸುತ್ತ ಯಾವ ಚಂಕ್‌ಗಳು ಡೌನ್‌ಲೋಡ್ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ",
+  "swd.tooltip.chunk_map.2": "ಉಳಿಸಲಾಗಿವೆ ಎಂದು ನಕ್ಷೆ ತೋರಿಸಬೇಕೇ ಎಂದು ಹೊಂದಿಸಿ, ಹಿಂದಿನ ಡೌನ್‌ಲೋಡ್‌ಗಳನ್ನೂ ಒಳಗೊಂಡಂತೆ."
 }

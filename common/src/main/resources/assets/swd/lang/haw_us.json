@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "Hoʻomālama ʻo 0 i ka chunk o ka mea pāʻani wale nō; Mālama ka Mamao Hōʻike i ka laulā holoʻokoʻa.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s mau chunk",
-  "swd.screen.config.save_distance.render_distance": "Ka Mamao Hōʻike"
+  "swd.screen.config.save_distance.render_distance": "Ka Mamao Hōʻike",
+  "swd.screen.config.label.chunk_map": "Palapala ʻāina chunk:",
+  "swd.screen.config.chunk_map_mode.off": "Pio",
+  "swd.screen.config.chunk_map_mode.while_downloading": "I ka wā hoʻoiho",
+  "swd.screen.config.chunk_map_mode.always": "Mau",
+  "swd.tooltip.chunk_map.1": "Hoʻonoho inā hōʻike ka palapala ʻāina i nā chunk a puni ka mea pāʻani",
+  "swd.tooltip.chunk_map.2": "i mālama ʻia i loko o ka waihona hoʻoiho, me nā hoʻoiho mua."
 }

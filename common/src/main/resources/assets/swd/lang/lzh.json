@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "零則僅存玩家之區塊；渲染距離則存全渲染之域。",
   "swd.screen.config.save_distance.chunk": "%s 區塊",
   "swd.screen.config.save_distance.chunks": "%s 區塊",
-  "swd.screen.config.save_distance.render_distance": "渲染距離"
+  "swd.screen.config.save_distance.render_distance": "渲染距離",
+  "swd.screen.config.label.chunk_map": "區塊圖：",
+  "swd.screen.config.chunk_map_mode.off": "閉",
+  "swd.screen.config.chunk_map_mode.while_downloading": "下載之時",
+  "swd.screen.config.chunk_map_mode.always": "常",
+  "swd.tooltip.chunk_map.1": "設是否以圖示玩家周圍何區塊",
+  "swd.tooltip.chunk_map.2": "存於下載之夾，含前次所下。"
 }

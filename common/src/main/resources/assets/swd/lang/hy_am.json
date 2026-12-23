@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0-ն պահպանում է միայն խաղացողի չանկը؛ Ռենդերի հեռավորությունը պահպանում է ամբողջ տիրույթը։",
   "swd.screen.config.save_distance.chunk": "%s չանկ",
   "swd.screen.config.save_distance.chunks": "%s չանկ",
-  "swd.screen.config.save_distance.render_distance": "Ռենդերի հեռավորություն"
+  "swd.screen.config.save_distance.render_distance": "Ռենդերի հեռավորություն",
+  "swd.screen.config.label.chunk_map": "Չանկերի քարտեզ:",
+  "swd.screen.config.chunk_map_mode.off": "Անջատված",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Ներբեռնման ընթացքում",
+  "swd.screen.config.chunk_map_mode.always": "Միշտ",
+  "swd.tooltip.chunk_map.1": "Սահմանեք՝ արդյոք քարտեզը ցույց է տալիս, թե խաղացողի շուրջ որ չանկերը",
+  "swd.tooltip.chunk_map.2": "պահպանված են ներբեռնման պանակում, ներառյալ նախորդ ներբեռնումները։"
 }

@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 salvestab ainult mängija tüki; Renderduskaugus salvestab kogu renderdusvahemiku.",
   "swd.screen.config.save_distance.chunk": "%s tükk",
   "swd.screen.config.save_distance.chunks": "%s tükki",
-  "swd.screen.config.save_distance.render_distance": "Renderduskaugus"
+  "swd.screen.config.save_distance.render_distance": "Renderduskaugus",
+  "swd.screen.config.label.chunk_map": "Chunkide kaart:",
+  "swd.screen.config.chunk_map_mode.off": "Väljas",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Allalaadimise ajal",
+  "swd.screen.config.chunk_map_mode.always": "Alati",
+  "swd.tooltip.chunk_map.1": "Määra, kas kaart näitab, millised chunkid mängija ümber",
+  "swd.tooltip.chunk_map.2": "on allalaadimisvälisse salvestatud, ka varasematest allalaadimistest."
 }

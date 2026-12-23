@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 yalnız oyunçunun çunkunu saxlayır; Render məsafəsi tam render aralığını saxlayır.",
   "swd.screen.config.save_distance.chunk": "%s çunk",
   "swd.screen.config.save_distance.chunks": "%s çunk",
-  "swd.screen.config.save_distance.render_distance": "Render məsafəsi"
+  "swd.screen.config.save_distance.render_distance": "Render məsafəsi",
+  "swd.screen.config.label.chunk_map": "Çunk xəritəsi:",
+  "swd.screen.config.chunk_map_mode.off": "Bağlı",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Yükləmə zamanı",
+  "swd.screen.config.chunk_map_mode.always": "Həmişə",
+  "swd.tooltip.chunk_map.1": "Xəritənin oyunçunun ətrafındakı hansı çunkların",
+  "swd.tooltip.chunk_map.2": "yükləmə qovluğunda saxlandığını göstərməsini təyin edir, əvvəlki yükləmələr də daxil."
 }

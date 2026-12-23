@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 bewarret allinne de chunk fan de spiler; Renderôfstân bewarret it folsleine berik.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunks",
-  "swd.screen.config.save_distance.render_distance": "Renderôfstân"
+  "swd.screen.config.save_distance.render_distance": "Renderôfstân",
+  "swd.screen.config.label.chunk_map": "Chunkkaart:",
+  "swd.screen.config.chunk_map_mode.off": "Ut",
+  "swd.screen.config.chunk_map_mode.while_downloading": "By downloaden",
+  "swd.screen.config.chunk_map_mode.always": "Altyd",
+  "swd.tooltip.chunk_map.1": "Stel yn oft in kaart sjen lit hokker chunks om de spiler",
+  "swd.tooltip.chunk_map.2": "yn de downloadmap bewarje binne, ek fan eardere downloads."
 }

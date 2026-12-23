@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 polpu' neH chunk player; Render chuq pol Hoch.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunk",
-  "swd.screen.config.save_distance.render_distance": "Render chuq"
+  "swd.screen.config.save_distance.render_distance": "Render chuq",
+  "swd.screen.config.label.chunk_map": "chunk 'och:",
+  "swd.screen.config.chunk_map_mode.off": "Qotlh",
+  "swd.screen.config.chunk_map_mode.while_downloading": "lI' Download",
+  "swd.screen.config.chunk_map_mode.always": "reH",
+  "swd.tooltip.chunk_map.1": "yIchoH chunk 'och 'e' 'agh chunk potlh De'",
+  "swd.tooltip.chunk_map.2": "pol download pa', latlh potlh je."
 }

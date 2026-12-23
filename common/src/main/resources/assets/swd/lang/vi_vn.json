@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 chỉ lưu chunk của người chơi; Khoảng cách hiển thị lưu toàn bộ phạm vi hiển thị.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunk",
-  "swd.screen.config.save_distance.render_distance": "Khoảng cách hiển thị"
+  "swd.screen.config.save_distance.render_distance": "Khoảng cách hiển thị",
+  "swd.screen.config.label.chunk_map": "Bản đồ chunk:",
+  "swd.screen.config.chunk_map_mode.off": "Tắt",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Khi tải xuống",
+  "swd.screen.config.chunk_map_mode.always": "Luôn bật",
+  "swd.tooltip.chunk_map.1": "Đặt xem bản đồ có hiển thị những chunk nào quanh người chơi",
+  "swd.tooltip.chunk_map.2": "được lưu trong thư mục tải xuống hay không, kể cả các lần tải trước."
 }

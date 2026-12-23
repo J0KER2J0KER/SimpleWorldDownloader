@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 SAVZ ONLEE TEH PLAYER'S CHUNK; RENDER DISTANSE SAVZ TEH HOLE RANGE.",
   "swd.screen.config.save_distance.chunk": "%s CHUNK",
   "swd.screen.config.save_distance.chunks": "%s CHUNKZ",
-  "swd.screen.config.save_distance.render_distance": "RENDER DISTANSE"
+  "swd.screen.config.save_distance.render_distance": "RENDER DISTANSE",
+  "swd.screen.config.label.chunk_map": "CHUNK MAPP:",
+  "swd.screen.config.chunk_map_mode.off": "OFF",
+  "swd.screen.config.chunk_map_mode.while_downloading": "WHILE DOWNLOADIN",
+  "swd.screen.config.chunk_map_mode.always": "ALWAYZ",
+  "swd.tooltip.chunk_map.1": "CHOOS IF A MAPP SHOWZ WICH CHUNKZ AROUND TEH PLAYER",
+  "swd.tooltip.chunk_map.2": "IZ SAEVED IN TEH DOWNLOAD FOLDUR, INKLUDING OLD DOWNLOADZ."
 }

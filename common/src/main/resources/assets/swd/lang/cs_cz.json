@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 uloží jen chunk hráče; Vzdálenost vykreslování uloží celý rozsah.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunků",
-  "swd.screen.config.save_distance.render_distance": "Vzdálenost vykreslování"
+  "swd.screen.config.save_distance.render_distance": "Vzdálenost vykreslování",
+  "swd.screen.config.label.chunk_map": "Mapa chunků:",
+  "swd.screen.config.chunk_map_mode.off": "Vyp.",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Během stahování",
+  "swd.screen.config.chunk_map_mode.always": "Vždy",
+  "swd.tooltip.chunk_map.1": "Nastaví, zda mapa ukazuje, které chunky kolem hráče",
+  "swd.tooltip.chunk_map.2": "jsou uloženy ve složce stahování, i z dřívějších stahování."
 }

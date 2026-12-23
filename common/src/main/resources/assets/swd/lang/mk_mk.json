@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 зачувува само чанкот на играчот; Растојанието за рендерирање го зачувува целиот опсег.",
   "swd.screen.config.save_distance.chunk": "%s чанк",
   "swd.screen.config.save_distance.chunks": "%s чанкови",
-  "swd.screen.config.save_distance.render_distance": "Растојание за рендерирање"
+  "swd.screen.config.save_distance.render_distance": "Растојание за рендерирање",
+  "swd.screen.config.label.chunk_map": "Карта на чанкови:",
+  "swd.screen.config.chunk_map_mode.off": "Исклучено",
+  "swd.screen.config.chunk_map_mode.while_downloading": "За време преземање",
+  "swd.screen.config.chunk_map_mode.always": "Секогаш",
+  "swd.tooltip.chunk_map.1": "Поставете дали картата покажува кои чанкови околу играчот",
+  "swd.tooltip.chunk_map.2": "се зачувани во папката за преземање, вклучително претходните преземања."
 }

@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 solum fragmentum lusoris servat; Distantia reddendi totam foveam reddendi servat.",
   "swd.screen.config.save_distance.chunk": "%s fragmentum",
   "swd.screen.config.save_distance.chunks": "%s fragmenta",
-  "swd.screen.config.save_distance.render_distance": "Distantia reddendi"
+  "swd.screen.config.save_distance.render_distance": "Distantia reddendi",
+  "swd.screen.config.label.chunk_map": "Tabula chunkorum:",
+  "swd.screen.config.chunk_map_mode.off": "Clausa",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Dum descenditur",
+  "swd.screen.config.chunk_map_mode.always": "Semper",
+  "swd.tooltip.chunk_map.1": "Constitue num tabula monstret qui chunk circa lusorem",
+  "swd.tooltip.chunk_map.2": "serventur in plica descensionis, etiam ex prioribus descensionibus."
 }

@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 هاث ميڽيمڤن چوند ڤماءين سهاج؛ جورق ريندر ميڽيمڤن سلووروه جولت ريندر.",
   "swd.screen.config.save_distance.chunk": "%s چوند",
   "swd.screen.config.save_distance.chunks": "%s چوند٢",
-  "swd.screen.config.save_distance.render_distance": "جورق ريندر"
+  "swd.screen.config.save_distance.render_distance": "جورق ريندر",
+  "swd.screen.config.label.chunk_map": "ڤتا چوند:",
+  "swd.screen.config.chunk_map_mode.off": "توتوڤ",
+  "swd.screen.config.chunk_map_mode.while_downloading": "سماس مموات تورون",
+  "swd.screen.config.chunk_map_mode.always": "سنتياسا",
+  "swd.tooltip.chunk_map.1": "تتڤكن سام اد ڤتا منونجوقكن چوند مان يڠ براد د سکيليڠ ڤماءين",
+  "swd.tooltip.chunk_map.2": "دسيمڤن دالم فولدر موات تورون، ترماسوق موات تورون سبلومڽ."
 }

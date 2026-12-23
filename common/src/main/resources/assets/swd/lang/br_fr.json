@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 a enroll muioc'h eget chunk an c'hoarier; Pellder gwelout a enroll an hollad.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunkoù",
-  "swd.screen.config.save_distance.render_distance": "Pellder gwelout"
+  "swd.screen.config.save_distance.render_distance": "Pellder gwelout",
+  "swd.screen.config.label.chunk_map": "Kartenn chunk:",
+  "swd.screen.config.chunk_map_mode.off": "Arlazet",
+  "swd.screen.config.chunk_map_mode.while_downloading": "E-pad an telechargadenn",
+  "swd.screen.config.chunk_map_mode.always": "Atav",
+  "swd.tooltip.chunk_map.1": "Dibab hag ur gartenn a ziskouez pe chunk tro-dro d'an c'hoarier",
+  "swd.tooltip.chunk_map.2": "a zo enrollet en teul telechariañ, e-barzh an telechargadennoù kent ivez."
 }

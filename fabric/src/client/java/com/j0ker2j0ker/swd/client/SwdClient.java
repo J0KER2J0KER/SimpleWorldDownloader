@@ -3,6 +3,7 @@ package com.j0ker2j0ker.swd.client;
 import com.j0ker2j0ker.swd.client.screen.SwdConfigScreen;
 import com.j0ker2j0ker.swd.client.download.SaveManager;
 import com.j0ker2j0ker.swd.client.util.SwdBossBar;
+import com.j0ker2j0ker.swd.client.util.SwdChunkMap;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents;
@@ -25,6 +26,7 @@ public class SwdClient implements ClientModInitializer {
         Swd.init(FabricLoader.getInstance().getConfigDir());
         ClientPlayConnectionEvents.DISCONNECT.register((handler, client) -> {
             SaveManager.stop();
+            SwdChunkMap.clear();
         });
         ClientPlayConnectionEvents.JOIN.register((handler, sender, client) -> {
             if(SaveManager.isSaving) {
@@ -43,6 +45,7 @@ public class SwdClient implements ClientModInitializer {
 
         ClientLifecycleEvents.CLIENT_STOPPING.register(client -> {
             SaveManager.stop();
+            SwdChunkMap.clear();
             Swd.CONFIG.save();
 
             if (SaveManager.saveThread != null && SaveManager.saveThread.isAlive()) {
@@ -66,6 +69,7 @@ public class SwdClient implements ClientModInitializer {
         HudElementRegistry.addLast(Identifier.fromNamespaceAndPath(Swd.MOD_ID, "bossbar"), graphics -> {
             Minecraft client = Minecraft.getInstance();
             SwdBossBar.render(graphics, client.font, client.getWindow().getGuiScaledWidth());
+            SwdChunkMap.render(graphics, client);
         });
 
         registerCommands();

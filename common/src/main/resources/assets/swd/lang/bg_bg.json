@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 запазва само чънка на играча; Дистанция на виждане запазва целия обхват.",
   "swd.screen.config.save_distance.chunk": "%s чънк",
   "swd.screen.config.save_distance.chunks": "%s чънка",
-  "swd.screen.config.save_distance.render_distance": "Дистанция на виждане"
+  "swd.screen.config.save_distance.render_distance": "Дистанция на виждане",
+  "swd.screen.config.label.chunk_map": "Карта на чънкове:",
+  "swd.screen.config.chunk_map_mode.off": "Изкл.",
+  "swd.screen.config.chunk_map_mode.while_downloading": "При изтегляне",
+  "swd.screen.config.chunk_map_mode.always": "Винаги",
+  "swd.tooltip.chunk_map.1": "Задава дали карта показва кои чънкове около играча",
+  "swd.tooltip.chunk_map.2": "са запазени в папката за изтегляне, включително от предишни изтегляния."
 }

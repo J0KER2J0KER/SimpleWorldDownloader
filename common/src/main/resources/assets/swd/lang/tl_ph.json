@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 ay nagsise-save lamang ng chunk ng manlalaro; Ang Distansya ng Render ay nagsise-save ng buong saklaw.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunk",
-  "swd.screen.config.save_distance.render_distance": "Distansya ng Render"
+  "swd.screen.config.save_distance.render_distance": "Distansya ng Render",
+  "swd.screen.config.label.chunk_map": "Mapa ng chunk:",
+  "swd.screen.config.chunk_map_mode.off": "Naka-off",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Habang nagda-download",
+  "swd.screen.config.chunk_map_mode.always": "Palagi",
+  "swd.tooltip.chunk_map.1": "Itakda kung ang isang mapa ay nagpapakita kung aling mga chunk sa paligid ng manlalaro",
+  "swd.tooltip.chunk_map.2": "ay naka-save sa download folder, kasama ang mga naunang download."
 }

@@ -2,6 +2,7 @@ package com.j0ker2j0ker.swd.client.download;
 
 import com.google.gson.JsonObject;
 import com.j0ker2j0ker.swd.client.Swd;
+import com.j0ker2j0ker.swd.client.util.SwdChunkMap;
 import com.j0ker2j0ker.swd.client.util.SwdConfig;
 import com.mojang.serialization.DynamicOps;
 import net.minecraft.client.gui.screens.Screen;
@@ -83,6 +84,7 @@ public class SaveManager {
         ops = Objects.requireNonNull(mc.level).registryAccess().createSerializationContext(NbtOps.INSTANCE);
         isSaving = true;
         saveSessionId++;
+        SwdChunkMap.onDownloadStarted();
 
         WorldSessionFiles.determineWorldName();
         path = mc.getLevelSource().getBaseDir().resolve(name);
@@ -125,7 +127,10 @@ public class SaveManager {
     }
 
     public static void stop() {
-        if (!isSaving) return;
+        if (!isSaving) {
+            SwdChunkMap.onDownloadStopped();
+            return;
+        }
         ScoreboardWriter.stop();
         PlayerProgressTracker.flushPlayerMetaFiles(true);
         resaveLoadedChunks(getSaveRadius());
@@ -160,6 +165,7 @@ public class SaveManager {
         lastPlayerChunkDimension = null;
         lastTrackedSaveDistance = -1;
         isResumingExistingWorld = false;
+        SwdChunkMap.onDownloadStopped();
     }
 
     public static void onScreenClosed(Screen screen) {

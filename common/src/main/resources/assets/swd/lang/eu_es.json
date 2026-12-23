@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0k jokalariaren chunk-a bakarrik gordetzen du; Errendatze-distantziak errendatze-tarte osoa gordetzen du.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunk",
-  "swd.screen.config.save_distance.render_distance": "Errendatze-distantzia"
+  "swd.screen.config.save_distance.render_distance": "Errendatze-distantzia",
+  "swd.screen.config.label.chunk_map": "Chunk mapa:",
+  "swd.screen.config.chunk_map_mode.off": "Desaktibatuta",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Deskargatzen den bitartean",
+  "swd.screen.config.chunk_map_mode.always": "Beti",
+  "swd.tooltip.chunk_map.1": "Ezarri mapa batek jokalariaren inguruko zein chunk",
+  "swd.tooltip.chunk_map.2": "deskarga karpetan gordeta dauden erakutsiko duen, aurreko deskargak barne."
 }

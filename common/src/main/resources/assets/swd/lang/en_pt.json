@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 saves only yer scallywag's chunk; Render Distance saves the whole horizon.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunks",
-  "swd.screen.config.save_distance.render_distance": "Renderin' Distance"
+  "swd.screen.config.save_distance.render_distance": "Renderin' Distance",
+  "swd.screen.config.label.chunk_map": "Chunk chart:",
+  "swd.screen.config.chunk_map_mode.off": "Off",
+  "swd.screen.config.chunk_map_mode.while_downloading": "While plunderin'",
+  "swd.screen.config.chunk_map_mode.always": "Aye, always",
+  "swd.tooltip.chunk_map.1": "Set whether a chart shows which chunks 'round yer scallywag",
+  "swd.tooltip.chunk_map.2": "be saved in the download hold, even from earlier voyages."
 }

@@ -4,6 +4,7 @@ import com.j0ker2j0ker.swd.client.Swd;
 import com.j0ker2j0ker.swd.client.screen.SwdConfigScreen;
 import com.j0ker2j0ker.swd.client.download.SaveManager;
 import com.j0ker2j0ker.swd.client.util.SwdBossBar;
+import com.j0ker2j0ker.swd.client.util.SwdChunkMap;
 import net.minecraft.client.Minecraft;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
@@ -49,6 +50,7 @@ public class SwdNeoForge {
     @SubscribeEvent
     public void onLoggingOut(ClientPlayerNetworkEvent.LoggingOut event) {
         SaveManager.stop();
+        SwdChunkMap.clear();
     }
 
     @SubscribeEvent
@@ -71,6 +73,7 @@ public class SwdNeoForge {
     public void onRenderGui(RenderHudEvent.Post event) {
         Minecraft client = Minecraft.getInstance();
         SwdBossBar.render(event.getGuiGraphics(), client.font, client.getWindow().getGuiScaledWidth());
+        SwdChunkMap.render(event.getGuiGraphics(), client);
     }
 
     @SubscribeEvent
@@ -90,6 +93,7 @@ public class SwdNeoForge {
     @SubscribeEvent
     public void onShutdown(GameShuttingDownEvent event) {
         SaveManager.stop();
+        SwdChunkMap.clear();
         Swd.CONFIG.save();
 
         if (SaveManager.saveThread != null && SaveManager.saveThread.isAlive()) {

@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 stoor net die speler se chunk; Renderafstand stoor die volle renderafstand.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunks",
-  "swd.screen.config.save_distance.render_distance": "Renderafstand"
+  "swd.screen.config.save_distance.render_distance": "Renderafstand",
+  "swd.screen.config.label.chunk_map": "Chunkkaart:",
+  "swd.screen.config.chunk_map_mode.off": "Af",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Tydens aflaai",
+  "swd.screen.config.chunk_map_mode.always": "Altyd",
+  "swd.tooltip.chunk_map.1": "Stel of 'n kaart wys watter chunks rondom die speler",
+  "swd.tooltip.chunk_map.2": "in die aflaai-gids gestoor is, ook van vroeëre aflaaie."
 }

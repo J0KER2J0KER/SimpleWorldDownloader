@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 waxay kaydisaa oo kaliya chunk-ka ciyaartoyga; Masaafada Bandhigga waxay kaydisaa dhammaan baaxadda.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunk",
-  "swd.screen.config.save_distance.render_distance": "Masaafada Bandhigga"
+  "swd.screen.config.save_distance.render_distance": "Masaafada Bandhigga",
+  "swd.screen.config.label.chunk_map": "Khariidad chunk:",
+  "swd.screen.config.chunk_map_mode.off": "Dami",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Inta la dejinayo",
+  "swd.screen.config.chunk_map_mode.always": "Had iyo jeer",
+  "swd.tooltip.chunk_map.1": "Deji haddii khariidad sheegto chunk-yada ku wareegsan ciyaartoyga",
+  "swd.tooltip.chunk_map.2": "oo lagu kaydiyay folderka dejinta, oo ay ku jiraan dejimaha hore."
 }

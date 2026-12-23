@@ -52,5 +52,11 @@
   "swd.tooltip.save_distance.2": "0 slaat alleen de chunk van de speler op; Renderafstand slaat het volledige bereik op.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunks",
-  "swd.screen.config.save_distance.render_distance": "Renderafstand"
+  "swd.screen.config.save_distance.render_distance": "Renderafstand",
+  "swd.screen.config.label.chunk_map": "Chunkkaart:",
+  "swd.screen.config.chunk_map_mode.off": "Uit",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Tijdens downloaden",
+  "swd.screen.config.chunk_map_mode.always": "Altijd",
+  "swd.tooltip.chunk_map.1": "Stel in of een kaart laat zien welke chunks rond de speler",
+  "swd.tooltip.chunk_map.2": "in de downloadmap zijn opgeslagen, ook van eerdere downloads."
 }

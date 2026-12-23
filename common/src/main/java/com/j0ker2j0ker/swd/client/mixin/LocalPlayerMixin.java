@@ -2,6 +2,7 @@ package com.j0ker2j0ker.swd.client.mixin;
 
 import com.j0ker2j0ker.swd.client.download.SaveManager;
 import com.j0ker2j0ker.swd.client.Swd;
+import com.j0ker2j0ker.swd.client.util.SwdChunkMap;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
 import org.spongepowered.asm.mixin.Mixin;
@@ -16,6 +17,7 @@ public class LocalPlayerMixin {
     private void stopSavingOnDeath(CallbackInfo ci) {
         SaveManager.tickScoreboard();
         SaveManager.tickChunkTracking();
+        SwdChunkMap.tick(Minecraft.getInstance());
         LocalPlayer player = (LocalPlayer) (Object) this;
         if (Swd.CONFIG != null && Swd.CONFIG.stopSavingOnDeath
                 && SaveManager.isSaving && player.isDeadOrDying()) {

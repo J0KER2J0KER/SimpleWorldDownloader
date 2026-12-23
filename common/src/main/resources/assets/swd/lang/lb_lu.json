@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 späichert nëmmen de Chunk vum Spiller; Renderdistanz späichert de ganze Renderberäich.",
   "swd.screen.config.save_distance.chunk": "%s Chunk",
   "swd.screen.config.save_distance.chunks": "%s Chunks",
-  "swd.screen.config.save_distance.render_distance": "Renderdistanz"
+  "swd.screen.config.save_distance.render_distance": "Renderdistanz",
+  "swd.screen.config.label.chunk_map": "Chunkkaart:",
+  "swd.screen.config.chunk_map_mode.off": "Aus",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Beim Eroflueden",
+  "swd.screen.config.chunk_map_mode.always": "Ëmmer",
+  "swd.tooltip.chunk_map.1": "Stëll an, ob eng Kaart weist, wéi eng Chunks ronderëm de Spiller",
+  "swd.tooltip.chunk_map.2": "am Download-Ordner gespäichert sinn, och aus fréiere Downloads."
 }

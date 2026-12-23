@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 slaat allein de chunk van de speuler op; Renderafstand slaat 't gans bereik op.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunks",
-  "swd.screen.config.save_distance.render_distance": "Renderafstand"
+  "swd.screen.config.save_distance.render_distance": "Renderafstand",
+  "swd.screen.config.label.chunk_map": "Chunkkaart:",
+  "swd.screen.config.chunk_map_mode.off": "Oet",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Tiejens download",
+  "swd.screen.config.chunk_map_mode.always": "Altijd",
+  "swd.tooltip.chunk_map.1": "Stèl in of 'n kaart tuint welke chunks rónksum de speuler",
+  "swd.tooltip.chunk_map.2": "in de downloadmap bewaard waere, ouch van vreuger downloads."
 }

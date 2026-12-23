@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "0 shrani samo igralčev chunk; Razdalja upodabljanja shrani celotno območje.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunkov",
-  "swd.screen.config.save_distance.render_distance": "Razdalja upodabljanja"
+  "swd.screen.config.save_distance.render_distance": "Razdalja upodabljanja",
+  "swd.screen.config.label.chunk_map": "Zemljevid chunkov:",
+  "swd.screen.config.chunk_map_mode.off": "Izklop",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Med prenašanjem",
+  "swd.screen.config.chunk_map_mode.always": "Vedno",
+  "swd.tooltip.chunk_map.1": "Nastavi, ali zemljevid prikazuje, kateri chunki okoli igralca",
+  "swd.tooltip.chunk_map.2": "so shranjeni v mapi prenosov, tudi iz prejšnjih prenosov."
 }

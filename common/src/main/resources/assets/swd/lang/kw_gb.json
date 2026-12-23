@@ -53,5 +53,11 @@
   "swd.tooltip.save_distance.2": "Gwith 0 unn chunk an gwarier hepken; Gwith Hirder Rendera an mysi rendera koll.",
   "swd.screen.config.save_distance.chunk": "%s chunk",
   "swd.screen.config.save_distance.chunks": "%s chunkys",
-  "swd.screen.config.save_distance.render_distance": "Hirder Rendera"
+  "swd.screen.config.save_distance.render_distance": "Hirder Rendera",
+  "swd.screen.config.label.chunk_map": "Mappa chunk:",
+  "swd.screen.config.chunk_map_mode.off": "Eun",
+  "swd.screen.config.chunk_map_mode.while_downloading": "Dres iskarga",
+  "swd.screen.config.chunk_map_mode.always": "Pub termyn",
+  "swd.tooltip.chunk_map.1": "Settyowgh mars yw mappa ow tiskwedhes py chunk a-dro dhe'n gwarier",
+  "swd.tooltip.chunk_map.2": "yw gwithys y'n plegar iskarga, y'wedh iskargadow kyns."
 }
