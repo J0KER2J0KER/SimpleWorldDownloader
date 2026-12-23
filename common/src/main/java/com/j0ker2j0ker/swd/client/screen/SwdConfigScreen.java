@@ -237,13 +237,15 @@ public class SwdConfigScreen extends Screen {
         private final Component label;
         private final List<Component> tooltip;
         private final int labelX;
+        private final int controlX;
         private final int baseLabelY;
 
         protected SettingEntry(
-                Component label, List<Component> tooltip, int labelX, int labelY) {
+                Component label, List<Component> tooltip, int labelX, int labelY, int controlX) {
             this.label = label;
             this.tooltip = tooltip;
             this.labelX = labelX;
+            this.controlX = controlX;
             this.baseLabelY = labelY;
         }
 
@@ -256,8 +258,14 @@ public class SwdConfigScreen extends Screen {
             int y = panelY + baseLabelY - (int) SwdConfigScreen.this.scrollPanel.scrollAmount();
             graphics.text(font, label, labelX, y, 0xFFFFFFFF);
 
-            if (SwdConfigScreen.this.scrollPanel.isMouseOver(mouseX, mouseY)
-                    && mouseY >= y - 5 && mouseY < y + 15) {
+            int maxWidth = Math.min(font.width(label), controlX - labelX);
+            int panelTop = SwdConfigScreen.this.scrollPanel.getY();
+            int panelBottom = SwdConfigScreen.this.scrollPanel.getBottom();
+            if (!tooltip.isEmpty()
+                    && SwdConfigScreen.this.scrollPanel.isMouseOver(mouseX, mouseY)
+                    && y + font.lineHeight > panelTop && y < panelBottom
+                    && mouseX >= labelX && mouseX < labelX + maxWidth
+                    && mouseY >= y && mouseY < y + font.lineHeight) {
                 graphics.setComponentTooltipForNextFrame(font, tooltip, mouseX, mouseY);
             }
         }
@@ -284,7 +292,7 @@ public class SwdConfigScreen extends Screen {
         private Button resetButton;
 
         private StringSettingEntry(Component label, List<Component> tooltip, int labelX, int labelY, int fieldX, int fieldY, int fieldW, int fieldH, Supplier<String> getter, Consumer<String> setter) {
-            super(label, tooltip, labelX, labelY);
+            super(label, tooltip, labelX, labelY, fieldX);
             this.fieldX = fieldX;
             this.baseFieldY = fieldY;
             this.fieldW = fieldW;
@@ -355,7 +363,7 @@ public class SwdConfigScreen extends Screen {
                 int labelX, int labelY,
                 int checkboxX, int checkboxY,
                 BooleanSupplier getter, Consumer<Boolean> setter) {
-            super(label, tooltip, labelX, labelY);
+            super(label, tooltip, labelX, labelY, checkboxX);
             this.checkboxX = checkboxX;
             this.baseCheckboxY = checkboxY;
             this.getter = getter;
@@ -402,7 +410,7 @@ public class SwdConfigScreen extends Screen {
                                  java.util.function.Function<T, Component> valueName,
                                  java.util.function.Supplier<T> getter,
                                  java.util.function.Consumer<T> setter) {
-            super(label, tooltip, labelX, labelY);
+            super(label, tooltip, labelX, labelY, buttonX);
             this.buttonX = buttonX;
             this.baseButtonY = buttonY;
             this.buttonW = buttonW;
@@ -450,7 +458,7 @@ public class SwdConfigScreen extends Screen {
                                                int labelX, int labelY, int sliderX, int sliderY, int sliderW,
                                                java.util.function.IntSupplier getter,
                                                java.util.function.IntConsumer setter) {
-            super(label, tooltip, labelX, labelY);
+            super(label, tooltip, labelX, labelY, sliderX);
             this.sliderX = sliderX;
             this.baseSliderY = sliderY;
             this.sliderW = sliderW;
@@ -525,7 +533,7 @@ public class SwdConfigScreen extends Screen {
                                            int labelX, int labelY, int sliderX, int sliderY, int sliderW,
                                            java.util.function.IntSupplier getter,
                                            java.util.function.IntConsumer setter) {
-            super(label, tooltip, labelX, labelY);
+            super(label, tooltip, labelX, labelY, sliderX);
             this.sliderX = sliderX;
             this.baseSliderY = sliderY;
             this.sliderW = sliderW;
