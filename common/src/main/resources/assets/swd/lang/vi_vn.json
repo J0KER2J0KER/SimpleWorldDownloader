@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "giao dịch khi thế giới đã lưu được tải lên.",
   "swd.screen.config.label.stop_saving_on_death": "Dừng lưu khi chết:",
   "swd.tooltip.stop_saving_on_death.1": "Tự động dừng lưu thế giới",
-  "swd.tooltip.stop_saving_on_death.2": "khi nhân vật của bạn chết."
+  "swd.tooltip.stop_saving_on_death.2": "khi nhân vật của bạn chết.",
+  "swd.screen.config.label.save_distance": "Khoảng cách lưu:",
+  "swd.tooltip.save_distance.1": "Đặt số chunk xung quanh người chơi được lưu.",
+  "swd.tooltip.save_distance.2": "0 chỉ lưu chunk của người chơi; Khoảng cách hiển thị lưu toàn bộ phạm vi hiển thị.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunk",
+  "swd.screen.config.save_distance.render_distance": "Khoảng cách hiển thị"
 }

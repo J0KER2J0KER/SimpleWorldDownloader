@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "pan vo kargys an bys gwithys.",
   "swd.screen.config.label.stop_saving_on_death": "Hedhi gorra pan vedh:",
   "swd.tooltip.stop_saving_on_death.1": "Hedhi gorra an vor an ober,",
-  "swd.tooltip.stop_saving_on_death.2": "pan vedh dha gwarior."
+  "swd.tooltip.stop_saving_on_death.2": "pan vedh dha gwarior.",
+  "swd.screen.config.label.save_distance": "Hirder gwitha:",
+  "swd.tooltip.save_distance.1": "Settyowgh pygemmys chunk a-dro dhe'n gwarier a vydh gwithys.",
+  "swd.tooltip.save_distance.2": "Gwith 0 unn chunk an gwarier hepken; Gwith Hirder Rendera an mysi rendera koll.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunkys",
+  "swd.screen.config.save_distance.render_distance": "Hirder Rendera"
 }

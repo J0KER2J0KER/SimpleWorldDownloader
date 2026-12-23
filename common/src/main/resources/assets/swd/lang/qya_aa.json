@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "yé martya arda.",
   "swd.screen.config.label.stop_saving_on_death": "Pusta i hemen sina qualme:",
   "swd.tooltip.stop_saving_on_death.1": "Pusta i nér quetë i Ambar",
-  "swd.tooltip.stop_saving_on_death.2": "ilqua yéva i tyaliéva qualme."
+  "swd.tooltip.stop_saving_on_death.2": "ilqua yéva i tyaliéva qualme.",
+  "swd.screen.config.label.save_distance": "Hapa distancia:",
+  "swd.tooltip.save_distance.1": "Pé cé rumba rundar yé kelder hapier.",
+  "swd.tooltip.save_distance.2": "0 hapa ri runda i keldo; Renda distancia hapa i runda-ranga.",
+  "swd.screen.config.save_distance.chunk": "%s runda",
+  "swd.screen.config.save_distance.chunks": "%s rundar",
+  "swd.screen.config.save_distance.render_distance": "Renda distancia"
 }

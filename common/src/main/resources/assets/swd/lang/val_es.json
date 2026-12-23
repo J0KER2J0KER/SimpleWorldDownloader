@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "els seus intercanvis quan es carregue el món.",
   "swd.screen.config.label.stop_saving_on_death": "Atura el guardat en morir:",
   "swd.tooltip.stop_saving_on_death.1": "Atura automàticament el guardat del món",
-  "swd.tooltip.stop_saving_on_death.2": "quan muiga el teu personatge."
+  "swd.tooltip.stop_saving_on_death.2": "quan muiga el teu personatge.",
+  "swd.screen.config.label.save_distance": "Distància de guardat:",
+  "swd.tooltip.save_distance.1": "Establix quants chunks al voltant del jugador es guarden.",
+  "swd.tooltip.save_distance.2": "0 guarda només el chunk del jugador; Distància de renderitzat guarda tot el rang.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunks",
+  "swd.screen.config.save_distance.render_distance": "Distància de renderitzat"
 }

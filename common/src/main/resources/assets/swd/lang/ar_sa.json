@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "تداولاتهم عند تحميل العالم المحفوظ.",
   "swd.screen.config.label.stop_saving_on_death": "أوقف الحفظ عند الموت:",
   "swd.tooltip.stop_saving_on_death.1": "أوقف حفظ العالم تلقائيًا",
-  "swd.tooltip.stop_saving_on_death.2": "عندما تموت شخصيتك."
+  "swd.tooltip.stop_saving_on_death.2": "عندما تموت شخصيتك.",
+  "swd.screen.config.label.save_distance": "مسافة الحفظ:",
+  "swd.tooltip.save_distance.1": "حدد عدد القطع المحيطة باللاعب التي سيتم حفظها.",
+  "swd.tooltip.save_distance.2": "0 يحفظ قطعة اللاعب فقط؛ مسافة العرض تحفظ كامل نطاق العرض.",
+  "swd.screen.config.save_distance.chunk": "%s قطعة",
+  "swd.screen.config.save_distance.chunks": "%s قطع",
+  "swd.screen.config.save_distance.render_distance": "مسافة العرض"
 }

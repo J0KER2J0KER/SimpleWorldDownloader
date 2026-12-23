@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "kanilang mga kalakal pag na-load na ang mundo.",
   "swd.screen.config.label.stop_saving_on_death": "Ihinto ang pag-save kapag namatay:",
   "swd.tooltip.stop_saving_on_death.1": "Awtomatikong ihinto ang pag-save ng mundo",
-  "swd.tooltip.stop_saving_on_death.2": "kapag namatay ang karakter mo."
+  "swd.tooltip.stop_saving_on_death.2": "kapag namatay ang karakter mo.",
+  "swd.screen.config.label.save_distance": "Distansya ng pag-save:",
+  "swd.tooltip.save_distance.1": "Itakda kung ilang chunk sa paligid ng manlalaro ang ise-save.",
+  "swd.tooltip.save_distance.2": "0 ay nagse-save lamang ng chunk ng manlalaro; Ang Distansya ng Render ay nagse-save ng buong saklaw.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunks",
+  "swd.screen.config.save_distance.render_distance": "Distansya ng Render"
 }

@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "deres handler, når den gemte verden indlæses.",
   "swd.screen.config.label.stop_saving_on_death": "Stop med at gemme ved død:",
   "swd.tooltip.stop_saving_on_death.1": "Stop automatisk med at gemme verden,",
-  "swd.tooltip.stop_saving_on_death.2": "når din spiller dør."
+  "swd.tooltip.stop_saving_on_death.2": "når din spiller dør.",
+  "swd.screen.config.label.save_distance": "Gemmeafstand:",
+  "swd.tooltip.save_distance.1": "Indstil hvor mange chunks omkring spilleren der gemmes.",
+  "swd.tooltip.save_distance.2": "0 gemmer kun spillerens chunk; Renderafstand gemmer hele renderingsafstanden.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunks",
+  "swd.screen.config.save_distance.render_distance": "Renderafstand"
 }

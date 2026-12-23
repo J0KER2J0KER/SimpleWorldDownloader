@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "mantengan sus intercambios al cargar el mundo.",
   "swd.screen.config.label.stop_saving_on_death": "Dejar de guardar al morir:",
   "swd.tooltip.stop_saving_on_death.1": "Deja de guardar el mundo automáticamente",
-  "swd.tooltip.stop_saving_on_death.2": "cuando muera tu personaje."
+  "swd.tooltip.stop_saving_on_death.2": "cuando muera tu personaje.",
+  "swd.screen.config.label.save_distance": "Distancia de guardado:",
+  "swd.tooltip.save_distance.1": "Establece cuántos chunks alrededor del jugador se guardan.",
+  "swd.tooltip.save_distance.2": "0 guarda solo el chunk del jugador; Distancia de renderizado guarda todo el rango de renderizado.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunks",
+  "swd.screen.config.save_distance.render_distance": "Distancia de renderizado"
 }

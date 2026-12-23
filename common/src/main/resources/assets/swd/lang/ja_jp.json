@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "読み込まれた時に取引を保持できるようにします。",
   "swd.screen.config.label.stop_saving_on_death": "死亡時に保存を停止:",
   "swd.tooltip.stop_saving_on_death.1": "プレイヤーが死亡したとき、ワールドの保存を",
-  "swd.tooltip.stop_saving_on_death.2": "自動的に停止します。"
+  "swd.tooltip.stop_saving_on_death.2": "自動的に停止します。",
+  "swd.screen.config.label.save_distance": "保存距離：",
+  "swd.tooltip.save_distance.1": "プレイヤー周囲のチャンクをいくつ保存するか設定します。",
+  "swd.tooltip.save_distance.2": "0はプレイヤーのチャンクのみ保存します。描画距離は描画範囲全体を保存します。",
+  "swd.screen.config.save_distance.chunk": "%s チャンク",
+  "swd.screen.config.save_distance.chunks": "%s チャンク",
+  "swd.screen.config.save_distance.render_distance": "描画距離"
 }

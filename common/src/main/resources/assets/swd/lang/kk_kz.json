@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "жүктелгенде саудаларын сақтап қалуы үшін.",
   "swd.screen.config.label.stop_saving_on_death": "Өлгенде сақтауды тоқтату:",
   "swd.tooltip.stop_saving_on_death.1": "Ойыншы өлгенде әлемді сақтауды",
-  "swd.tooltip.stop_saving_on_death.2": "автоматты түрде тоқтату."
+  "swd.tooltip.stop_saving_on_death.2": "автоматты түрде тоқтату.",
+  "swd.screen.config.label.save_distance": "Сақтау қашықтығы:",
+  "swd.tooltip.save_distance.1": "Ойыншының айналасында қанша чанк сақталатынын орнатыңыз.",
+  "swd.tooltip.save_distance.2": "0 тек ойыншының чанкін сақтайды; Рендер қашықтығы бүкіл рендер ауқымын сақтайды.",
+  "swd.screen.config.save_distance.chunk": "%s чанк",
+  "swd.screen.config.save_distance.chunks": "%s чанк",
+  "swd.screen.config.save_distance.render_distance": "Рендер қашықтығы"
 }

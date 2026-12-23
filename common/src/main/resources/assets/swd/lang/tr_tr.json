@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "yüklendiğinde takaslarını korumalarını sağla.",
   "swd.screen.config.label.stop_saving_on_death": "Ölünce kaydetmeyi durdur:",
   "swd.tooltip.stop_saving_on_death.1": "Oyuncun öldüğünde dünyayı kaydetmeyi",
-  "swd.tooltip.stop_saving_on_death.2": "otomatik olarak durdur."
+  "swd.tooltip.stop_saving_on_death.2": "otomatik olarak durdur.",
+  "swd.screen.config.label.save_distance": "Kaydetme mesafesi:",
+  "swd.tooltip.save_distance.1": "Oyuncunun etrafındaki kaç chunk'ın kaydedileceğini ayarlar.",
+  "swd.tooltip.save_distance.2": "0 yalnızca oyuncunun chunk'ını kaydeder; Render mesafesi tüm render aralığını kaydeder.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunk",
+  "swd.screen.config.save_distance.render_distance": "Render mesafesi"
 }

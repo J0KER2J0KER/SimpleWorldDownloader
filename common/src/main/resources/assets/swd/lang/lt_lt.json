@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "savo prekybą, kai užkraunamas išsaugotas pasaulis.",
   "swd.screen.config.label.stop_saving_on_death": "Stabdyti išsaugojimą mirus:",
   "swd.tooltip.stop_saving_on_death.1": "Automatiškai sustabdyti pasaulio išsaugojimą,",
-  "swd.tooltip.stop_saving_on_death.2": "kai tavo žaidėjas miršta."
+  "swd.tooltip.stop_saving_on_death.2": "kai tavo žaidėjas miršta.",
+  "swd.screen.config.label.save_distance": "Išsaugojimo atstumas:",
+  "swd.tooltip.save_distance.1": "Nustatykite, kiek čankų aplink žaidėją bus išsaugota.",
+  "swd.tooltip.save_distance.2": "0 išsaugo tik žaidėjo čanką; Atvaizdavimo atstumas išsaugo visą atvaizdavimo diapazoną.",
+  "swd.screen.config.save_distance.chunk": "%s čankas",
+  "swd.screen.config.save_distance.chunks": "%s čankų",
+  "swd.screen.config.save_distance.render_distance": "Atvaizdavimo atstumas"
 }

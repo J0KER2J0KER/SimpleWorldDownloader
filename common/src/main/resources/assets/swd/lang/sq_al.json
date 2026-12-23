@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "kur të ngarkohet bota e ruajtur.",
   "swd.screen.config.label.stop_saving_on_death": "Ndalo ruajtjen pas vdekjes:",
   "swd.tooltip.stop_saving_on_death.1": "Ndalo automatikisht ruajtjen e botës",
-  "swd.tooltip.stop_saving_on_death.2": "kur personazhi yt vdes."
+  "swd.tooltip.stop_saving_on_death.2": "kur personazhi yt vdes.",
+  "swd.screen.config.label.save_distance": "Distanca e ruajtjes:",
+  "swd.tooltip.save_distance.1": "Cakton sa chunks rreth lojtarit ruhen.",
+  "swd.tooltip.save_distance.2": "0 ruan vetëm chunk-un e lojtarit; Distanca e renderimit ruan të gjithë gamën.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunks",
+  "swd.screen.config.save_distance.render_distance": "Distanca e renderimit"
 }

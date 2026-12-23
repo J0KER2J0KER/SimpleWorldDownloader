@@ -29,6 +29,7 @@ public abstract class ClientPacketListenerMixin {
         if(mc.isLocalServer() || mc.getCurrentServer() == null) return;
         int chunkX = packet.x();
         int chunkZ = packet.z();
+        if (!SaveManager.isWithinSaveDistance(chunkX, chunkZ)) return;
         LevelChunk wc = this.level.getChunkSource().getChunk(chunkX, chunkZ, false);
         if (wc == null || wc.isEmpty() || mc.level == null) return;
 
@@ -43,6 +44,7 @@ public abstract class ClientPacketListenerMixin {
 
         Minecraft mc = Minecraft.getInstance();
         if(mc.isLocalServer() || mc.getCurrentServer() == null) return;
+        if (!SaveManager.isWithinSaveDistance(packet.pos())) return;
 
         SaveManager.saveChunkNow(packet.pos().getWorldPosition());
     }

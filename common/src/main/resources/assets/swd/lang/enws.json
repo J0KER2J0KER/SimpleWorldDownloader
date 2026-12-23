@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "trades when thy saved world is loaded.",
   "swd.screen.config.label.stop_saving_on_death": "Forsooth, cease saving upon death:",
   "swd.tooltip.stop_saving_on_death.1": "The world shall be saved no longer",
-  "swd.tooltip.stop_saving_on_death.2": "when thy player perisheth."
+  "swd.tooltip.stop_saving_on_death.2": "when thy player perisheth.",
+  "swd.screen.config.label.save_distance": "Distance of preservation:",
+  "swd.tooltip.save_distance.1": "Set forth how many chunks about the traveller shall be preserved.",
+  "swd.tooltip.save_distance.2": "0 preserveth only the traveller's chunk; Render Distance preserveth the whole of the visible realm.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunks",
+  "swd.screen.config.save_distance.render_distance": "Distance of Rendering"
 }

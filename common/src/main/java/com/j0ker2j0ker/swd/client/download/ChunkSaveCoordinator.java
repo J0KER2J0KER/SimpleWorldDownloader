@@ -22,6 +22,10 @@ final class ChunkSaveCoordinator {
 
         if (world == null || SaveManager.mc.player == null) return;
 
+        if (SaveManager.isSaveDistanceLimited()) {
+            radius = Math.min(radius, SaveManager.getSaveDistance());
+        }
+
         int playerChunkX = SaveManager.mc.player.chunkPosition().x();
         int playerChunkZ = SaveManager.mc.player.chunkPosition().z();
 
@@ -69,7 +73,8 @@ final class ChunkSaveCoordinator {
         SaveManager.lastSavedDimension = dimension;
 
         if (previousDim != null && dimension != null && previousDim != dimension) {
-            saveChunksAround(6);
+            int dimensionRadius = SaveManager.isSaveDistanceLimited() ? SaveManager.getSaveDistance() : 6;
+            saveChunksAround(dimensionRadius);
         }
 
         if (SaveManager.saveThread == null || !SaveManager.saveThread.isAlive()) {
@@ -86,6 +91,7 @@ final class ChunkSaveCoordinator {
             net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level> dimension) {
         int delaySeconds = Math.max(0, Math.min(5, Swd.CONFIG.chunkResaveDelaySeconds));
         if (!SaveManager.isSaving || delaySeconds == 0 || SaveManager.mc.level == null || SaveManager.mc.isLocalServer() || SaveManager.mc.getCurrentServer() == null) return;
+        if (!SaveManager.isWithinSaveDistance(chunkX, chunkZ)) return;
 
         ChunkPos pos = new ChunkPos(chunkX, chunkZ);
         String key = packChunkDimKey(pos, dimension);
@@ -98,6 +104,7 @@ final class ChunkSaveCoordinator {
             SaveManager.pendingDelayedResaves.remove(key);
             if (!SaveManager.isSaving || session != SaveManager.saveSessionId || SaveManager.mc.level != expectedLevel || SaveManager.path != expectedPath
                     || SaveManager.mc.level == null || !dimension.equals(SaveManager.mc.level.dimension())) return;
+            if (!SaveManager.isWithinSaveDistance(chunkX, chunkZ)) return;
             LevelChunk current = SaveManager.mc.level.getChunkSource().getChunkNow(chunkX, chunkZ);
             if (current != null && !current.isEmpty()) {
                 SaveManager.queuedChunks.remove(key);

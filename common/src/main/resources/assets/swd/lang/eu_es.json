@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "kargatzean haien trukeak mantendu ditzaten.",
   "swd.screen.config.label.stop_saving_on_death": "Gelditu gordetzea hiltzean:",
   "swd.tooltip.stop_saving_on_death.1": "Gelditu mundua automatikoki gordetzea",
-  "swd.tooltip.stop_saving_on_death.2": "zure jokalaria hiltzen denean."
+  "swd.tooltip.stop_saving_on_death.2": "zure jokalaria hiltzen denean.",
+  "swd.screen.config.label.save_distance": "Gordetze-distantzia:",
+  "swd.tooltip.save_distance.1": "Ezarri jokalariaren inguruan zenbat chunk gordetzen diren.",
+  "swd.tooltip.save_distance.2": "0k jokalariaren chunk-a bakarrik gordetzen du; Errendatze-distantziak errendatze-tarte osoa gordetzen du.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunk",
+  "swd.screen.config.save_distance.render_distance": "Errendatze-distantzia"
 }

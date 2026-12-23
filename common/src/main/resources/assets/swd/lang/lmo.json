@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "i sò scambi quant l'è caregad el mond salvad.",
   "swd.screen.config.label.stop_saving_on_death": "Fermà el salvà quand se moeur:",
   "swd.tooltip.stop_saving_on_death.1": "Fermà in automatic el salvà del mond",
-  "swd.tooltip.stop_saving_on_death.2": "quand el tò personagg el moeur."
+  "swd.tooltip.stop_saving_on_death.2": "quand el tò personagg el moeur.",
+  "swd.screen.config.label.save_distance": "Distanza de salvament:",
+  "swd.tooltip.save_distance.1": "Imposta quanti chunk attorna al giugadur vegnen salvads.",
+  "swd.tooltip.save_distance.2": "0 al salva domà el chunk del giugadur; Distanza de render al salva tucc el camp.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunk",
+  "swd.screen.config.save_distance.render_distance": "Distanza de render"
 }

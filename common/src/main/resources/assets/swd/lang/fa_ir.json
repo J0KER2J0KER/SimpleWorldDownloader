@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "دنیای ذخیره‌شده، معاملات خود را حفظ کنند.",
   "swd.screen.config.label.stop_saving_on_death": "توقف ذخیره هنگام مرگ:",
   "swd.tooltip.stop_saving_on_death.1": "ذخیرهٔ جهان را به‌طور خودکار متوقف کن",
-  "swd.tooltip.stop_saving_on_death.2": "وقتی بازیکنت می‌میرد."
+  "swd.tooltip.stop_saving_on_death.2": "وقتی بازیکنت می‌میرد.",
+  "swd.screen.config.label.save_distance": "فاصله ذخیره:",
+  "swd.tooltip.save_distance.1": "تعیین کنید چند چانک اطراف بازیکن ذخیره شود.",
+  "swd.tooltip.save_distance.2": "۰ فقط چانک بازیکن را ذخیره می‌کند؛ فاصله رندر کل محدوده رندر را ذخیره می‌کند.",
+  "swd.screen.config.save_distance.chunk": "%s چانک",
+  "swd.screen.config.save_distance.chunks": "%s چانک",
+  "swd.screen.config.save_distance.render_distance": "فاصله رندر"
 }

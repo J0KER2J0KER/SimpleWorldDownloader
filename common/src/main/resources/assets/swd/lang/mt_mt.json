@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "tagħhom meta tgħabbi d-dinja ffrankata.",
   "swd.screen.config.label.stop_saving_on_death": "Waqqaf l-iffrankar mal-mewt:",
   "swd.tooltip.stop_saving_on_death.1": "Waqqaf awtomatikament l-iffrankar tad-dinja",
-  "swd.tooltip.stop_saving_on_death.2": "meta jmut il-plejer tiegħek."
+  "swd.tooltip.stop_saving_on_death.2": "meta jmut il-plejer tiegħek.",
+  "swd.screen.config.label.save_distance": "Distanza ta' ħażna:",
+  "swd.tooltip.save_distance.1": "Issettja kemm chunk madwar il-plejer jiġu salvati.",
+  "swd.tooltip.save_distance.2": "0 isalva biss il-chunk tal-plejer; Id-Distanza tar-Render issalva firxa sħiħa.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunks",
+  "swd.screen.config.save_distance.render_distance": "Distanza tar-Render"
 }

@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "เพื่อรักษาการแลกเปลี่ยนไว้เมื่อโหลดโลกที่บันทึกไว้",
   "swd.screen.config.label.stop_saving_on_death": "หยุดบันทึกเมื่อตาย:",
   "swd.tooltip.stop_saving_on_death.1": "หยุดบันทึกโลกโดยอัตโนมัติ",
-  "swd.tooltip.stop_saving_on_death.2": "เมื่อผู้เล่นของคุณตาย"
+  "swd.tooltip.stop_saving_on_death.2": "เมื่อผู้เล่นของคุณตาย",
+  "swd.screen.config.label.save_distance": "ระยะบันทึก:",
+  "swd.tooltip.save_distance.1": "กำหนดจำนวนชังก์รอบผู้เล่นที่จะบันทึก",
+  "swd.tooltip.save_distance.2": "0 บันทึกเฉพาะชังก์ของผู้เล่นเท่านั้น; ระยะเรนเดอร์บันทึกช่วงเรนเดอร์ทั้งหมด",
+  "swd.screen.config.save_distance.chunk": "%s ชังก์",
+  "swd.screen.config.save_distance.chunks": "%s ชังก์",
+  "swd.screen.config.save_distance.render_distance": "ระยะเรนเดอร์"
 }

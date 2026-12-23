@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "ихъ торги при загрузкѣ сохраненнаго міра.",
   "swd.screen.config.label.stop_saving_on_death": "Остановить сохраненіе при смерти:",
   "swd.tooltip.stop_saving_on_death.1": "Автоматически остановить сохраненіе міра,",
-  "swd.tooltip.stop_saving_on_death.2": "когда вашъ игрокъ умираетъ."
+  "swd.tooltip.stop_saving_on_death.2": "когда вашъ игрокъ умираетъ.",
+  "swd.screen.config.label.save_distance": "Разстояніе сохраненія:",
+  "swd.tooltip.save_distance.1": "Задайте, сколько чанковъ вокругъ игрока сохраняется.",
+  "swd.tooltip.save_distance.2": "0 сохраняетъ только чанкъ игрока; Дистанція отрисовки сохраняетъ весь диапазонъ.",
+  "swd.screen.config.save_distance.chunk": "%s чанкъ",
+  "swd.screen.config.save_distance.chunks": "%s чанковъ",
+  "swd.screen.config.save_distance.render_distance": "Дистанція отрисовки"
 }

@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "свой гандаль пры загрузцы захаванага свету.",
   "swd.screen.config.label.stop_saving_on_death": "Спыняць захаванне пасля смерці:",
   "swd.tooltip.stop_saving_on_death.1": "Аўтаматычна спыняць захаванне свету,",
-  "swd.tooltip.stop_saving_on_death.2": "калі гіне ваш гулец."
+  "swd.tooltip.stop_saving_on_death.2": "калі гіне ваш гулец.",
+  "swd.screen.config.label.save_distance": "Адлегласць захавання:",
+  "swd.tooltip.save_distance.1": "Задайце, колькі чанкаў вакол гульца будзе захоўвацца.",
+  "swd.tooltip.save_distance.2": "0 захоўвае толькі чанк гульца; Адлегласць адмалёўкі захоўвае ўсю дыяпазон адмалёўкі.",
+  "swd.screen.config.save_distance.chunk": "%s чанк",
+  "swd.screen.config.save_distance.chunks": "%s чанкаў",
+  "swd.screen.config.save_distance.render_distance": "Адлегласць адмалёўкі"
 }

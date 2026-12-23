@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "o eskemmoù pa vez karget ar bed enrollat.",
   "swd.screen.config.label.stop_saving_on_death": "Paouez da enrollañ pa verv:",
   "swd.tooltip.stop_saving_on_death.1": "Paouez ent emgefre da enrollañ ar bed",
-  "swd.tooltip.stop_saving_on_death.2": "pa varv ho c'hoarier."
+  "swd.tooltip.stop_saving_on_death.2": "pa varv ho c'hoarier.",
+  "swd.screen.config.label.save_distance": "Pellder enrollañ:",
+  "swd.tooltip.save_distance.1": "Dibab pegement a chunkoù tro-dro d'an c'hoarier a vo enrollet.",
+  "swd.tooltip.save_distance.2": "0 a enroll muioc'h eget chunk an c'hoarier; Pellder gwelout a enroll an hollad.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunkoù",
+  "swd.screen.config.save_distance.render_distance": "Pellder gwelout"
 }

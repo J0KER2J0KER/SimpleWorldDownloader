@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "trgovine, ko se shranjen svet znova naloži.",
   "swd.screen.config.label.stop_saving_on_death": "Ustavi shranjevanje ob smrti:",
   "swd.tooltip.stop_saving_on_death.1": "Samodejno ustavi shranjevanje sveta,",
-  "swd.tooltip.stop_saving_on_death.2": "ko tvoj lik umre."
+  "swd.tooltip.stop_saving_on_death.2": "ko tvoj lik umre.",
+  "swd.screen.config.label.save_distance": "Razdalja shranjevanja:",
+  "swd.tooltip.save_distance.1": "Nastavite, koliko chunkov okoli igralca se shrani.",
+  "swd.tooltip.save_distance.2": "0 shrani samo igralčev chunk; Razdalja upodabljanja shrani celotno območje.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunkov",
+  "swd.screen.config.save_distance.render_distance": "Razdalja upodabljanja"
 }

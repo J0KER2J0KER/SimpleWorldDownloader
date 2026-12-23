@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "ಉಳಿಸಿದ ಪ್ರಪಂಚವನ್ನು ಲೋಡ್ ಮಾಡಿದಾಗ ವ್ಯಾಪಾರವನ್ನು ಇರಿಸಿಕೊಳ್ಳುತ್ತಾರೆ.",
   "swd.screen.config.label.stop_saving_on_death": "ಸಾವಿನ ಸಂದರ್ಭದಲ್ಲಿ ಉಳಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಿ:",
   "swd.tooltip.stop_saving_on_death.1": "ನಿಮ್ಮ ಆಟಗಾರ ಸತ್ತಾಗ ಜಗತ್ತನ್ನು ಉಳಿಸುವುದನ್ನು",
-  "swd.tooltip.stop_saving_on_death.2": "ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನಿಲ್ಲಿಸಿ."
+  "swd.tooltip.stop_saving_on_death.2": "ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನಿಲ್ಲಿಸಿ.",
+  "swd.screen.config.label.save_distance": "ಉಳಿಸುವ ದೂರ:",
+  "swd.tooltip.save_distance.1": "ಆಟಗಾರನ ಸುತ್ತ ಎಷ್ಟು ಚಂಕ್‌ಗಳನ್ನು ಉಳಿಸಲಾಗುತ್ತದೆ ಎಂದು ಹೊಂದಿಸಿ.",
+  "swd.tooltip.save_distance.2": "0 ಕೇವಲ ಆಟಗಾರನ ಚಂಕ್ ಅನ್ನು ಉಳಿಸುತ್ತದೆ; ರೆಂಡರ್ ದೂರವು ಸಂಪೂರ್ಣ ರೆಂಡರ್ ವ್ಯಾಪ್ತಿಯನ್ನು ಉಳಿಸುತ್ತದೆ.",
+  "swd.screen.config.save_distance.chunk": "%s ಚಂಕ್",
+  "swd.screen.config.save_distance.chunks": "%s ಚಂಕ್‌ಗಳು",
+  "swd.screen.config.save_distance.render_distance": "ರೆಂಡರ್ ದೂರ"
 }

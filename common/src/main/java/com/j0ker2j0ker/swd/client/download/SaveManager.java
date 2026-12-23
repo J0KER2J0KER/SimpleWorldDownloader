@@ -2,6 +2,7 @@ package com.j0ker2j0ker.swd.client.download;
 
 import com.google.gson.JsonObject;
 import com.j0ker2j0ker.swd.client.Swd;
+import com.j0ker2j0ker.swd.client.util.SwdConfig;
 import com.mojang.serialization.DynamicOps;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.core.BlockPos;
@@ -44,6 +45,9 @@ public class SaveManager {
 
     public static volatile boolean isSaving = false;
     static volatile net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level> lastSavedDimension = null;
+    static volatile ChunkPos lastPlayerChunkPos = null;
+    static volatile net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level> lastPlayerChunkDimension = null;
+    static volatile int lastTrackedSaveDistance = -1;
     static boolean isResumingExistingWorld = false;
     public static String name;
     public static Path path;
@@ -104,15 +108,19 @@ public class SaveManager {
         advancementsDirty = false;
         lastMetaFlushTimeMs = 0L;
         lastSavedDimension = mc.level != null ? mc.level.dimension() : null;
+        lastPlayerChunkPos = mc.player != null ? mc.player.chunkPosition() : null;
+        lastPlayerChunkDimension = mc.level != null ? mc.level.dimension() : null;
+        lastTrackedSaveDistance = isSaveDistanceLimited() ? getSaveDistance() : -1;
 
         PlayerProgressTracker.bootstrapAdvancementsFromClientCache();
 
+        int saveRadius = getSaveRadius();
         if (isResumingExistingWorld) {
             printStatus(Component.translatable("swd.status.resume_saving").withStyle(ChatFormatting.GREEN));
-            ChunkSaveCoordinator.saveChunksAround(mc.options.renderDistance().get() + 3, true);
+            ChunkSaveCoordinator.saveChunksAround(saveRadius, true);
         } else {
             printStatus(Component.translatable("swd.status.started_saving").withStyle(ChatFormatting.GREEN));
-            saveChunksAround(mc.options.renderDistance().get() + 3);
+            saveChunksAround(saveRadius);
         }
     }
 
@@ -120,7 +128,7 @@ public class SaveManager {
         if (!isSaving) return;
         ScoreboardWriter.stop();
         PlayerProgressTracker.flushPlayerMetaFiles(true);
-        resaveLoadedChunks(mc.options.renderDistance().get() + 3);
+        resaveLoadedChunks(getSaveRadius());
         isSaving = false;
 
         if (Swd.CONFIG.includePlayerData) {
@@ -148,6 +156,9 @@ public class SaveManager {
         advancementsDirty = false;
         lastMetaFlushTimeMs = 0L;
         lastSavedDimension = null;
+        lastPlayerChunkPos = null;
+        lastPlayerChunkDimension = null;
+        lastTrackedSaveDistance = -1;
         isResumingExistingWorld = false;
     }
 
@@ -176,6 +187,89 @@ public class SaveManager {
         saveChunkNow(entity.blockPosition());
     }
 
+    public static int getSaveDistance() {
+        if (Swd.CONFIG == null) return SwdConfig.RENDER_DISTANCE_SAVE_DISTANCE;
+        return Math.max(0, Math.min(SwdConfig.RENDER_DISTANCE_SAVE_DISTANCE, Swd.CONFIG.saveDistance));
+    }
+
+    public static boolean isSaveDistanceLimited() {
+        return getSaveDistance() <= SwdConfig.MAX_CHUNK_SAVE_DISTANCE;
+    }
+
+    public static int getSaveRadius() {
+        if (isSaveDistanceLimited()) return getSaveDistance();
+        return mc.options.renderDistance().get() + 3;
+    }
+
+    public static boolean isWithinSaveDistance(int chunkX, int chunkZ) {
+        if (!isSaveDistanceLimited()) return true;
+        if (mc.player == null) return false;
+        ChunkPos center = mc.player.chunkPosition();
+        int dx = Math.abs(chunkX - center.x());
+        int dz = Math.abs(chunkZ - center.z());
+        return Math.max(dx, dz) <= getSaveDistance();
+    }
+
+    public static boolean isWithinSaveDistance(ChunkPos pos) {
+        return pos != null && isWithinSaveDistance(pos.x(), pos.z());
+    }
+
+    public static void tickChunkTracking() {
+        if (!isSaving || mc.player == null || mc.level == null) return;
+
+        ChunkPos current = mc.player.chunkPosition();
+        net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level> dimension = mc.level.dimension();
+        ChunkPos previous = lastPlayerChunkPos;
+        net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level> previousDimension = lastPlayerChunkDimension;
+        boolean sameChunk = current.equals(previous);
+        boolean sameDimension = dimension.equals(previousDimension);
+
+        lastPlayerChunkPos = current;
+        lastPlayerChunkDimension = dimension;
+
+        if (!isSaveDistanceLimited() || path == null) {
+            lastTrackedSaveDistance = -1;
+            return;
+        }
+
+        int radius = getSaveDistance();
+        int previousRadius = lastTrackedSaveDistance;
+        lastTrackedSaveDistance = radius;
+
+        boolean radiusChanged = previousRadius >= 0 && previousRadius != radius;
+        if (sameChunk && sameDimension && !radiusChanged) return;
+
+        boolean dimensionChanged = previous == null || !sameDimension;
+        boolean hasPreviousRegion = !dimensionChanged && previous != null && previousRadius >= 0;
+
+        // Save chunks leaving the radius once more while they are still loaded.
+        if (hasPreviousRegion) {
+            for (int x = previous.x() - previousRadius; x <= previous.x() + previousRadius; x++) {
+                for (int z = previous.z() - previousRadius; z <= previous.z() + previousRadius; z++) {
+                    if (Math.max(Math.abs(x - current.x()), Math.abs(z - current.z())) <= radius) continue;
+                    saveChunkNow(new ChunkPos(x, z).getWorldPosition(), true);
+                }
+            }
+        }
+
+        for (int dx = -radius; dx <= radius; dx++) {
+            for (int dz = -radius; dz <= radius; dz++) {
+                int chunkX = current.x() + dx;
+                int chunkZ = current.z() + dz;
+                if (hasPreviousRegion) {
+                    int oldDx = Math.abs(chunkX - previous.x());
+                    int oldDz = Math.abs(chunkZ - previous.z());
+                    if (Math.max(oldDx, oldDz) <= previousRadius) continue;
+                }
+                LevelChunk chunk = mc.level.getChunkSource().getChunkNow(chunkX, chunkZ);
+                if (chunk != null && !chunk.isEmpty()) {
+                    ChunkSaveCoordinator.touchChunk(chunk.getPos(), dimension);
+                    saveChunkToRegion(path, chunk, true, dimension);
+                }
+            }
+        }
+    }
+
     private static void resaveLoadedChunks(int radius) {
         if (mc.level == null || mc.player == null) return;
 
@@ -188,6 +282,10 @@ public class SaveManager {
     }
 
     public static void saveChunkNow(BlockPos pos) {
+        saveChunkNow(pos, false);
+    }
+
+    public static void saveChunkNow(BlockPos pos, boolean showMessage) {
         if (mc.level == null) return;
         LevelChunk wc = mc.level.getChunkSource().getChunkNow(pos.getX() >> 4, pos.getZ() >> 4);
         if (wc != null) {
@@ -196,7 +294,7 @@ public class SaveManager {
             // cache data (from onScreenClosed → cacheVillagerMerchantData,
             // handleBlockContainer, etc.) are not silently dropped.
             queuedChunks.remove(ChunkSaveCoordinator.packChunkDimKey(wc.getPos(), mc.level.dimension()));
-            saveChunkToRegion(path, wc, false, mc.level.dimension());
+            saveChunkToRegion(path, wc, showMessage, mc.level.dimension());
         }
     }
 

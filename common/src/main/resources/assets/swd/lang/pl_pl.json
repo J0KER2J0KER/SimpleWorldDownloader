@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "swoje oferty po załadowaniu zapisanego świata.",
   "swd.screen.config.label.stop_saving_on_death": "Zatrzymaj zapisywanie po śmierci:",
   "swd.tooltip.stop_saving_on_death.1": "Automatycznie zatrzymaj zapisywanie świata,",
-  "swd.tooltip.stop_saving_on_death.2": "gdy twoja postać zginie."
+  "swd.tooltip.stop_saving_on_death.2": "gdy twoja postać zginie.",
+  "swd.screen.config.label.save_distance": "Odległość zapisywania:",
+  "swd.tooltip.save_distance.1": "Ustaw, ile chunków wokół gracza ma być zapisywanych.",
+  "swd.tooltip.save_distance.2": "0 zapisuje tylko chunk gracza; Odległość renderowania zapisuje cały zasięg renderowania.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunków",
+  "swd.screen.config.save_distance.render_distance": "Odległość renderowania"
 }

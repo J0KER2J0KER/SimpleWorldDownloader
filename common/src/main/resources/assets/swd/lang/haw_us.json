@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "lākou kalepa i ka wehe ʻana o ka honua.",
   "swd.screen.config.label.stop_saving_on_death": "Kāohi i ka mālama ʻana i ka make:",
   "swd.tooltip.stop_saving_on_death.1": "E kāohi ʻakomi i ka mālama ʻana i ka honua",
-  "swd.tooltip.stop_saving_on_death.2": "ke make kāu mea pāʻani."
+  "swd.tooltip.stop_saving_on_death.2": "ke make kāu mea pāʻani.",
+  "swd.screen.config.label.save_distance": "Ka mamao mālama:",
+  "swd.tooltip.save_distance.1": "Hoʻonoho i ka nui o nā chunk a puni ka mea pāʻani e mālama ʻia.",
+  "swd.tooltip.save_distance.2": "Hoʻomālama ʻo 0 i ka chunk o ka mea pāʻani wale nō; Mālama ka Mamao Hōʻike i ka laulā holoʻokoʻa.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s mau chunk",
+  "swd.screen.config.save_distance.render_distance": "Ka Mamao Hōʻike"
 }

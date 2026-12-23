@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "保留他们的交易内容。",
   "swd.screen.config.label.stop_saving_on_death": "死亡时停止保存：",
   "swd.tooltip.stop_saving_on_death.1": "玩家死亡时自动停止",
-  "swd.tooltip.stop_saving_on_death.2": "保存世界。"
+  "swd.tooltip.stop_saving_on_death.2": "保存世界。",
+  "swd.screen.config.label.save_distance": "保存距离：",
+  "swd.tooltip.save_distance.1": "设置保存玩家周围多少个区块。",
+  "swd.tooltip.save_distance.2": "0 只保存玩家所在区块；渲染距离保存整个渲染范围。",
+  "swd.screen.config.save_distance.chunk": "%s 个区块",
+  "swd.screen.config.save_distance.chunks": "%s 个区块",
+  "swd.screen.config.save_distance.render_distance": "渲染距离"
 }

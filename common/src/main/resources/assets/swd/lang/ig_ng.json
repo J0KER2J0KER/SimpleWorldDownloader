@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "azụmahịa ha mgbe ụwa malitere.",
   "swd.screen.config.label.stop_saving_on_death": "Kwụsị ịchekwa mgbe ọnwụ:",
   "swd.tooltip.stop_saving_on_death.1": "Kwụsị ichekwa ụwa na-akpaghị aka",
-  "swd.tooltip.stop_saving_on_death.2": "mgbe agwa gị nwụrụ."
+  "swd.tooltip.stop_saving_on_death.2": "mgbe agwa gị nwụrụ.",
+  "swd.screen.config.label.save_distance": "Ebe nchekwa dị anya:",
+  "swd.tooltip.save_distance.1": "Tọọ ole chunk gburugburu onye egwuregwu ka a na-echekwa.",
+  "swd.tooltip.save_distance.2": "0 na-echekwa naanị chunk onye egwuregwu; Ebe Render dị anya na-echekwa oke niile.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunk",
+  "swd.screen.config.save_distance.render_distance": "Ebe Render dị anya"
 }

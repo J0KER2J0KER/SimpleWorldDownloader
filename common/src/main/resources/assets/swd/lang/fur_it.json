@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "scambis cuant che al ven cjamât il mont.",
   "swd.screen.config.label.stop_saving_on_death": "Fer di salvâ cuant che tu mûrs:",
   "swd.tooltip.stop_saving_on_death.1": "Fer di salvâ in automatic la tô partide",
-  "swd.tooltip.stop_saving_on_death.2": "cuant che il to personâl al mûr."
+  "swd.tooltip.stop_saving_on_death.2": "cuant che il to personâl al mûr.",
+  "swd.screen.config.label.save_distance": "Distance di salvament:",
+  "swd.tooltip.save_distance.1": "Imposte cuants chunks ator dal zuiadôr a vegnin salvâts.",
+  "swd.tooltip.save_distance.2": "0 al salve dome il chunk dal zuiadôr; La distance di render al salve dute la cuerture.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunks",
+  "swd.screen.config.save_distance.render_distance": "Distance di render"
 }

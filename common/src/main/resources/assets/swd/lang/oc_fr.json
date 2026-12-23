@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "lors escambis al cargament del mond.",
   "swd.screen.config.label.stop_saving_on_death": "Arrestar l’enregistrament a la mòrt:",
   "swd.tooltip.stop_saving_on_death.1": "Arrestar automaticament l’enregistrament del mond",
-  "swd.tooltip.stop_saving_on_death.2": "quand morís vòstre personatge."
+  "swd.tooltip.stop_saving_on_death.2": "quand morís vòstre personatge.",
+  "swd.screen.config.label.save_distance": "Distància d'enregistrament:",
+  "swd.tooltip.save_distance.1": "Fixatz quant de chunks a l'entorn del jogaire son enregistrats.",
+  "swd.tooltip.save_distance.2": "0 enregistra pas que lo chunk del jogaire; Distància de rendicion enregistra tota la portada.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunks",
+  "swd.screen.config.save_distance.render_distance": "Distància de rendicion"
 }

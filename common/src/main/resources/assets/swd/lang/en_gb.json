@@ -47,5 +47,11 @@
   "swd.tooltip.notification_mode.2": "are shown: action bar, boss bar, or not at all.",
   "swd.screen.config.label.stop_saving_on_death": "Stop saving on death:",
   "swd.tooltip.stop_saving_on_death.1": "Automatically stop saving the world",
-  "swd.tooltip.stop_saving_on_death.2": "when your player dies."
+  "swd.tooltip.stop_saving_on_death.2": "when your player dies.",
+  "swd.screen.config.label.save_distance": "Save distance:",
+  "swd.tooltip.save_distance.1": "Set how many chunks around the player are saved.",
+  "swd.tooltip.save_distance.2": "0 saves only the player's chunk; Render Distance saves the full render distance.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunks",
+  "swd.screen.config.save_distance.render_distance": "Render Distance"
 }

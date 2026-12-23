@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "Angebote behaltn, wenn de gspeicherte Welt gladn wird.",
   "swd.screen.config.label.stop_saving_on_death": "Beim Sterbn nimma speichan:",
   "swd.tooltip.stop_saving_on_death.1": "S Speichan vo da Wöd automatisch aufhean,",
-  "swd.tooltip.stop_saving_on_death.2": "wenn dei Spiara stirbt."
+  "swd.tooltip.stop_saving_on_death.2": "wenn dei Spiara stirbt.",
+  "swd.screen.config.label.save_distance": "Speicherdistanz:",
+  "swd.tooltip.save_distance.1": "Stöid ei, wia vü Chunks rund um an Spüla gspeichat wern.",
+  "swd.tooltip.save_distance.2": "0 speichat nua den Chunk vom Spüla; Renderdistanz speichat de ganze Renderdistanz.",
+  "swd.screen.config.save_distance.chunk": "%s Chunk",
+  "swd.screen.config.save_distance.chunks": "%s Chunks",
+  "swd.screen.config.save_distance.render_distance": "Renderdistanz"
 }

@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "ticarətlərini qoruya bilsinlər.",
   "swd.screen.config.label.stop_saving_on_death": "Ölüm zamanı yadda saxlamağı dayandır:",
   "swd.tooltip.stop_saving_on_death.1": "Oyunçu öləndə dünyanı yadda saxlamağı",
-  "swd.tooltip.stop_saving_on_death.2": "avtomatik dayandır."
+  "swd.tooltip.stop_saving_on_death.2": "avtomatik dayandır.",
+  "swd.screen.config.label.save_distance": "Saxlama məsafəsi:",
+  "swd.tooltip.save_distance.1": "Oyunçunun ətrafındakı neçə çunkun saxlanacağını təyin edir.",
+  "swd.tooltip.save_distance.2": "0 yalnız oyunçunun çunkunu saxlayır; Render məsafəsi tam render aralığını saxlayır.",
+  "swd.screen.config.save_distance.chunk": "%s çunk",
+  "swd.screen.config.save_distance.chunks": "%s çunk",
+  "swd.screen.config.save_distance.render_distance": "Render məsafəsi"
 }

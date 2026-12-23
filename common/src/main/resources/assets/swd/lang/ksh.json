@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "ihre Angebote behalde, wenn de Welt jelade weed.",
   "swd.screen.config.label.stop_saving_on_death": "Beim Dood op_speichere ophüre:",
   "swd.tooltip.stop_saving_on_death.1": "Et Speichere vun dä Welt automatesch aanhalde,",
-  "swd.tooltip.stop_saving_on_death.2": "wann Ding Spiiler stirv."
+  "swd.tooltip.stop_saving_on_death.2": "wann Ding Spiiler stirv.",
+  "swd.screen.config.label.save_distance": "Speicherdistanz:",
+  "swd.tooltip.save_distance.1": "Stell en, wi vill Chunks öm dä Spiller eröm jespeichert wäde.",
+  "swd.tooltip.save_distance.2": "0 speichert nor dä Chunk vum Spiller; Renderdistanz speichert de janze Rendereichweit.",
+  "swd.screen.config.save_distance.chunk": "%s Chunk",
+  "swd.screen.config.save_distance.chunks": "%s Chunks",
+  "swd.screen.config.save_distance.render_distance": "Renderdistanz"
 }

@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "svoje obchody po načítaní uloženého sveta.",
   "swd.screen.config.label.stop_saving_on_death": "Zastaviť ukladanie pri smrti:",
   "swd.tooltip.stop_saving_on_death.1": "Automaticky zastaviť ukladanie sveta,",
-  "swd.tooltip.stop_saving_on_death.2": "keď tvoja postava zomrie."
+  "swd.tooltip.stop_saving_on_death.2": "keď tvoja postava zomrie.",
+  "swd.screen.config.label.save_distance": "Vzdialenosť ukladania:",
+  "swd.tooltip.save_distance.1": "Nastaví, koľko chunkov okolo hráča sa uloží.",
+  "swd.tooltip.save_distance.2": "0 uloží iba chunk hráča; Vzdialenosť vykresľovania uloží celý rozsah vykresľovania.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunkov",
+  "swd.screen.config.save_distance.render_distance": "Vzdialenosť vykresľovania"
 }

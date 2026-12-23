@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "handlar när wärldn laddas upp.",
   "swd.screen.config.label.stop_saving_on_death": "Stoppä sparä när du dör:",
   "swd.tooltip.stop_saving_on_death.1": "Stoppä sparningen a världn automatiskt",
-  "swd.tooltip.stop_saving_on_death.2": "när din spelär dör."
+  "swd.tooltip.stop_saving_on_death.2": "när din spelär dör.",
+  "swd.screen.config.label.save_distance": "Savningsavstånd:",
+  "swd.tooltip.save_distance.1": "Ställ in hur många chunkar runt spelerin sum sparas.",
+  "swd.tooltip.save_distance.2": "0 sparar bara chunkin åt spelerin; Renderavstånd sparar hela renderområdet.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunkar",
+  "swd.screen.config.save_distance.render_distance": "Renderavstånd"
 }

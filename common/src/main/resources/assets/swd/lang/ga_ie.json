@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "a gcuid trádálacha nuair a lódáiltear an domhan.",
   "swd.screen.config.label.stop_saving_on_death": "Stop den sábháil ar bhás:",
   "swd.tooltip.stop_saving_on_death.1": "Stop sábháil an domhain go huathoibríoch",
-  "swd.tooltip.stop_saving_on_death.2": "nuair a fhaigheann do charachtar bás."
+  "swd.tooltip.stop_saving_on_death.2": "nuair a fhaigheann do charachtar bás.",
+  "swd.screen.config.label.save_distance": "Fad sábhála:",
+  "swd.tooltip.save_distance.1": "Socraigh cé mhéad chunk timpeall an imreora a shábhálfar.",
+  "swd.tooltip.save_distance.2": "Sábhálann 0 chunk an imreora amháin; Sábhálann Fad Rindreála an raon iomlán.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunkanna",
+  "swd.screen.config.save_distance.render_distance": "Fad Rindreála"
 }

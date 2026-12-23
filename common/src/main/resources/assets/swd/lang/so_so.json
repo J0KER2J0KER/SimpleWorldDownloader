@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "marka adduunka la keydiyay la shido.",
   "swd.screen.config.label.stop_saving_on_death": "Jooji kaydinta marka la dhinto:",
   "swd.tooltip.stop_saving_on_death.1": "Si toos ah u jooji kaydinta adduunka",
-  "swd.tooltip.stop_saving_on_death.2": "marka ciyaaryahankaagu dhinto."
+  "swd.tooltip.stop_saving_on_death.2": "marka ciyaaryahankaagu dhinto.",
+  "swd.screen.config.label.save_distance": "Masaafada kaydinta:",
+  "swd.tooltip.save_distance.1": "Deji inta chunk ee ku wareegsan ciyaartoyga la kaydiyo.",
+  "swd.tooltip.save_distance.2": "0 waxay kaydisaa oo kaliya chunk-ka ciyaartoyga; Masaafada Bandhigga waxay kaydisaa dhammaan baaxadda.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunk",
+  "swd.screen.config.save_distance.render_distance": "Masaafada Bandhigga"
 }

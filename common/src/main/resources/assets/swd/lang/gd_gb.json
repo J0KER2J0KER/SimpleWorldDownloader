@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "malairtean aca nuair a lùchdar an saoghal.",
   "swd.screen.config.label.stop_saving_on_death": "Cuir stad air an sàbhaladh nuair a gheibh thu bàs:",
   "swd.tooltip.stop_saving_on_death.1": "Cuir stad gu fèin-obrachail air sàbhaladh an t-saoghail",
-  "swd.tooltip.stop_saving_on_death.2": "nuair a gheibh an cluicheadair agad bàs."
+  "swd.tooltip.stop_saving_on_death.2": "nuair a gheibh an cluicheadair agad bàs.",
+  "swd.screen.config.label.save_distance": "Astar sàbhalaidh:",
+  "swd.tooltip.save_distance.1": "Suidhich cia mheud chunk timcheall a' chluicheadair a thèid a shàbhaladh.",
+  "swd.tooltip.save_distance.2": "Chan eil 0 a' sàbhaladh ach chunk a' chluicheadair; Bidh Astar Reandar a' sàbhaladh an raon gu lèir.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunkan",
+  "swd.screen.config.save_distance.render_distance": "Astar Reandar"
 }

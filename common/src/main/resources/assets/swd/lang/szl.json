@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "swoje ôferty po załadowaniu zaszrajbowanego świata.",
   "swd.screen.config.label.stop_saving_on_death": "Zastawić zapisywanie przi śmierci:",
   "swd.tooltip.stop_saving_on_death.1": "Autōmatycznie zastawić zapisywanie świata,",
-  "swd.tooltip.stop_saving_on_death.2": "kej twoja postać umrze."
+  "swd.tooltip.stop_saving_on_death.2": "kej twoja postać umrze.",
+  "swd.screen.config.label.save_distance": "Dystans zapisu:",
+  "swd.tooltip.save_distance.1": "Ustaw, ile chunkōw dookoła gracza se zapisuje.",
+  "swd.tooltip.save_distance.2": "0 zapisuje ino chunk gracza; Dystans renderowanio zapisuje cały zakrys.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunkōw",
+  "swd.screen.config.save_distance.render_distance": "Dystans renderowanio"
 }

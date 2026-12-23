@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "caltener los intercambios al cargar el mundu.",
   "swd.screen.config.label.stop_saving_on_death": "Dexar de guardar al morrer:",
   "swd.tooltip.stop_saving_on_death.1": "Dexa de guardar el mundu automáticamente",
-  "swd.tooltip.stop_saving_on_death.2": "cuando muerra’l personaxe."
+  "swd.tooltip.stop_saving_on_death.2": "cuando muerra’l personaxe.",
+  "swd.screen.config.label.save_distance": "Distancia de guardáu:",
+  "swd.tooltip.save_distance.1": "Configura cuántos chunks alredor del xugador se guarden.",
+  "swd.tooltip.save_distance.2": "0 guarda solo'l chunk del xugador; Distancia de render guarda tol rangu de render.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunks",
+  "swd.screen.config.save_distance.render_distance": "Distancia de render"
 }

@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "ההצעות שלהם בעת טעינת העולם השמור.",
   "swd.screen.config.label.stop_saving_on_death": "עצירת השמירה במוות:",
   "swd.tooltip.stop_saving_on_death.1": "להפסיק אוטומטית את שמירת העולם",
-  "swd.tooltip.stop_saving_on_death.2": "כשהדמות שלך מתה."
+  "swd.tooltip.stop_saving_on_death.2": "כשהדמות שלך מתה.",
+  "swd.screen.config.label.save_distance": "מרחק שמירה:",
+  "swd.tooltip.save_distance.1": "הגדר כמה צ'אנקים סביב השחקן יישמרו.",
+  "swd.tooltip.save_distance.2": "0 שומר רק את הצ'אנק של השחקן; מרחק רינדור שומר את כל טווח הרינדור.",
+  "swd.screen.config.save_distance.chunk": "%s צ'אנק",
+  "swd.screen.config.save_distance.chunks": "%s צ'אנקים",
+  "swd.screen.config.save_distance.render_distance": "מרחק רינדור"
 }

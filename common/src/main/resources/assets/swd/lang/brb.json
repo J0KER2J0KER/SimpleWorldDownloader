@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "handel houwe as de wereld word gelaje.",
   "swd.screen.config.label.stop_saving_on_death": "Stoppe mè opsloan as geej doot gaot:",
   "swd.tooltip.stop_saving_on_death.1": "Stop vanzelf mè het opsloan van de wereld",
-  "swd.tooltip.stop_saving_on_death.2": "as aawe speuler doot gaot."
+  "swd.tooltip.stop_saving_on_death.2": "as aawe speuler doot gaot.",
+  "swd.screen.config.label.save_distance": "Opslagafstand:",
+  "swd.tooltip.save_distance.1": "Stel in hoeveel chunks rond de speler worden opgeslagen.",
+  "swd.tooltip.save_distance.2": "0 slaat alleen de chunk van de speler op; Renderafstand slaat het volledige bereik op.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunks",
+  "swd.screen.config.save_distance.render_distance": "Renderafstand"
 }

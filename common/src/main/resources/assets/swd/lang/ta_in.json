@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "உலகம் ஏற்றப்படும்போது அவர்களின் வர்த்தகம் காக்கப்படும்.",
   "swd.screen.config.label.stop_saving_on_death": "இறக்கும்போது சேமிப்பதை நிறுத்து:",
   "swd.tooltip.stop_saving_on_death.1": "உங்கள் வீரர் இறந்ததும் உலகைச் சேமிப்பதை",
-  "swd.tooltip.stop_saving_on_death.2": "தானாக நிறுத்து."
+  "swd.tooltip.stop_saving_on_death.2": "தானாக நிறுத்து.",
+  "swd.screen.config.label.save_distance": "சேமிப்பு தூரம்:",
+  "swd.tooltip.save_distance.1": "வீரரைச் சுற்றி எத்தனை சங்க்குகள் சேமிக்கப்படும் என்பதை அமைக்கவும்.",
+  "swd.tooltip.save_distance.2": "0 வீரரின் சங்க்கை மட்டும் சேமிக்கும்; ரெண்டர் தூரம் முழு ரெண்டர் வரம்பையும் சேமிக்கும்.",
+  "swd.screen.config.save_distance.chunk": "%s சங்க்",
+  "swd.screen.config.save_distance.chunks": "%s சங்க்குகள்",
+  "swd.screen.config.save_distance.render_distance": "ரெண்டர் தூரம்"
 }

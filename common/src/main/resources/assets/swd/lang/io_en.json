@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "retenas sua komerci kande la savita mondo kargesas.",
   "swd.screen.config.label.stop_saving_on_death": "Stopar konservado ye morti:",
   "swd.tooltip.stop_saving_on_death.1": "Automate stopar la konservado dil mondo",
-  "swd.tooltip.stop_saving_on_death.2": "ube tua ludanto mortas."
+  "swd.tooltip.stop_saving_on_death.2": "ube tua ludanto mortas.",
+  "swd.screen.config.label.save_distance": "Konservodisto:",
+  "swd.tooltip.save_distance.1": "Establisez quanta chunki cirkum la ludanto esas konservata.",
+  "swd.tooltip.save_distance.2": "0 konservas nur la chunko di la ludanto; Renderodisto konservas la tota rendero-distanco.",
+  "swd.screen.config.save_distance.chunk": "%s chunko",
+  "swd.screen.config.save_distance.chunks": "%s chunki",
+  "swd.screen.config.save_distance.render_distance": "Renderodisto"
 }

@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "თავისი ვაჭრობა მსოფლიოს ჩატვირთვისას.",
   "swd.screen.config.label.stop_saving_on_death": "სიკვდილისას შენახვის შეწყვეტა:",
   "swd.tooltip.stop_saving_on_death.1": "ავტომატურად შეწყვიტე სამყაროს შენახვა,",
-  "swd.tooltip.stop_saving_on_death.2": "როცა შენი მოთამაშე მოკვდება."
+  "swd.tooltip.stop_saving_on_death.2": "როცა შენი მოთამაშე მოკვდება.",
+  "swd.screen.config.label.save_distance": "შენახვის მანძილი:",
+  "swd.tooltip.save_distance.1": "დააყენეთ რამდენი ჩანკი მოთამაშის გარშემო შეინახება.",
+  "swd.tooltip.save_distance.2": "0 მხოლოდ მოთამაშის ჩანკს ინახავს; რენდერის მანძილი მთელ რენდერის დიაპაზონს ინახავს.",
+  "swd.screen.config.save_distance.chunk": "%s ჩანკი",
+  "swd.screen.config.save_distance.chunks": "%s ჩანკი",
+  "swd.screen.config.save_distance.render_distance": "რენდერის მანძილი"
 }

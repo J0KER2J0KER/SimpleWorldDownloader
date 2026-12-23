@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "свои торги при загрузке сохраненного мира.",
   "swd.screen.config.label.stop_saving_on_death": "Остановить сохранение при смерти:",
   "swd.tooltip.stop_saving_on_death.1": "Автоматически остановить сохранение мира,",
-  "swd.tooltip.stop_saving_on_death.2": "когда ваш персонаж умирает."
+  "swd.tooltip.stop_saving_on_death.2": "когда ваш персонаж умирает.",
+  "swd.screen.config.label.save_distance": "Дистанция сохранения:",
+  "swd.tooltip.save_distance.1": "Задаёт, сколько чанков вокруг игрока сохраняется.",
+  "swd.tooltip.save_distance.2": "0 сохраняет только чанк игрока; Дистанция прорисовки сохраняет всю область прорисовки.",
+  "swd.screen.config.save_distance.chunk": "%s чанк",
+  "swd.screen.config.save_distance.chunks": "%s чанков",
+  "swd.screen.config.save_distance.render_distance": "Дистанция прорисовки"
 }

@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "svoje trgovine kada se učita spremljeni svijet.",
   "swd.screen.config.label.stop_saving_on_death": "Zaustavi spremanje pri smrti:",
   "swd.tooltip.stop_saving_on_death.1": "Automatski zaustavi spremanje svijeta",
-  "swd.tooltip.stop_saving_on_death.2": "kada tvoj lik umre."
+  "swd.tooltip.stop_saving_on_death.2": "kada tvoj lik umre.",
+  "swd.screen.config.label.save_distance": "Udaljenost spremanja:",
+  "swd.tooltip.save_distance.1": "Postavite koliko se chunkova oko igrača sprema.",
+  "swd.tooltip.save_distance.2": "0 sprema samo igračev chunk; Udaljenost renderiranja sprema cijeli raspon renderiranja.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunkova",
+  "swd.screen.config.save_distance.render_distance": "Udaljenost renderiranja"
 }

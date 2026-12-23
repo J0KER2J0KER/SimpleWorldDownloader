@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "handlum tá goymdi heimurin verður innlisin.",
   "swd.screen.config.label.stop_saving_on_death": "Steðga goymslu við deyða:",
   "swd.tooltip.stop_saving_on_death.1": "Steðga sjálvvirkandi goymsluni av heiminum,",
-  "swd.tooltip.stop_saving_on_death.2": "tá ið spælarin hjá tær doyr."
+  "swd.tooltip.stop_saving_on_death.2": "tá ið spælarin hjá tær doyr.",
+  "swd.screen.config.label.save_distance": "Goymslufrágreið:",
+  "swd.tooltip.save_distance.1": "Set, hvussu nógvar chunks kring spælaran verða goymdar.",
+  "swd.tooltip.save_distance.2": "0 goymir bert chunk spælarans; Renderfrágreið goymir alt renderøkið.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunks",
+  "swd.screen.config.save_distance.render_distance": "Renderfrágreið"
 }

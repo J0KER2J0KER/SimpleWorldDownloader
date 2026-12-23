@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "TRADZ WEN UR WURLD IZ LOADED.",
   "swd.screen.config.label.stop_saving_on_death": "STOPPZ SAVIN WEN U DYE!!",
   "swd.tooltip.stop_saving_on_death.1": "STOPPZ SAVIN DA WURLD AUTO-MAGIK-LY",
-  "swd.tooltip.stop_saving_on_death.2": "WEN UR PLAYR DYEZ!!"
+  "swd.tooltip.stop_saving_on_death.2": "WEN UR PLAYR DYEZ!!",
+  "swd.screen.config.label.save_distance": "SAEV DISTANSE:",
+  "swd.tooltip.save_distance.1": "SET HOW MANY CHUNKZ AROUND TEH PLAYER GETS SAVD.",
+  "swd.tooltip.save_distance.2": "0 SAVZ ONLEE TEH PLAYER'S CHUNK; RENDER DISTANSE SAVZ TEH HOLE RANGE.",
+  "swd.screen.config.save_distance.chunk": "%s CHUNK",
+  "swd.screen.config.save_distance.chunks": "%s CHUNKZ",
+  "swd.screen.config.save_distance.render_distance": "RENDER DISTANSE"
 }

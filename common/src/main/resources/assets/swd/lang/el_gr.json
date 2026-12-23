@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "τις συναλλαγές τους όταν φορτώνεται ο κόσμος.",
   "swd.screen.config.label.stop_saving_on_death": "Διακοπή αποθήκευσης στον θάνατο:",
   "swd.tooltip.stop_saving_on_death.1": "Αυτόματη διακοπή αποθήκευσης του κόσμου",
-  "swd.tooltip.stop_saving_on_death.2": "όταν πεθάνει ο παίκτης σου."
+  "swd.tooltip.stop_saving_on_death.2": "όταν πεθάνει ο παίκτης σου.",
+  "swd.screen.config.label.save_distance": "Απόσταση αποθήκευσης:",
+  "swd.tooltip.save_distance.1": "Ορίστε πόσα τμήματα γύρω από τον παίκτη αποθηκεύονται.",
+  "swd.tooltip.save_distance.2": "Το 0 αποθηκεύει μόνο το τμήμα του παίκτη· Η απόσταση απόδοσης αποθηκεύει όλο το εύρος.",
+  "swd.screen.config.save_distance.chunk": "%s τμήμα",
+  "swd.screen.config.save_distance.chunks": "%s τμήματα",
+  "swd.screen.config.save_distance.render_distance": "Απόσταση απόδοσης"
 }

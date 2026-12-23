@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "leurs échanges lors du chargement de la partie.",
   "swd.screen.config.label.stop_saving_on_death": "Arrêter la sauvegarde à la mort :",
   "swd.tooltip.stop_saving_on_death.1": "Arrêter automatiquement la sauvegarde du monde",
-  "swd.tooltip.stop_saving_on_death.2": "à la mort de votre personnage."
+  "swd.tooltip.stop_saving_on_death.2": "à la mort de votre personnage.",
+  "swd.screen.config.label.save_distance": "Distance de sauvegarde :",
+  "swd.tooltip.save_distance.1": "Définit le nombre de chunks autour du joueur qui sont sauvegardés.",
+  "swd.tooltip.save_distance.2": "0 sauvegarde uniquement le chunk du joueur ; La distance de rendu sauvegarde toute la portée de rendu.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunks",
+  "swd.screen.config.save_distance.render_distance": "Distance de rendu"
 }

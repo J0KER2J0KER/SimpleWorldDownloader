@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "Angebote behalten, wenn die Welt geladen wird.",
   "swd.screen.config.label.stop_saving_on_death": "Speichern bei Tod stoppen:",
   "swd.tooltip.stop_saving_on_death.1": "Das Speichern der Welt automatisch beenden,",
-  "swd.tooltip.stop_saving_on_death.2": "wenn dein Spieler stirbt."
+  "swd.tooltip.stop_saving_on_death.2": "wenn dein Spieler stirbt.",
+  "swd.screen.config.label.save_distance": "Speicherdistanz:",
+  "swd.tooltip.save_distance.1": "Legt fest, wie viele Chunks rund um den Spieler gespeichert werden.",
+  "swd.tooltip.save_distance.2": "0 speichert nur den Chunk des Spielers; Renderdistanz speichert den gesamten Sichtbereich.",
+  "swd.screen.config.save_distance.chunk": "%s Chunk",
+  "swd.screen.config.save_distance.chunks": "%s Chunks",
+  "swd.screen.config.save_distance.render_distance": "Renderdistanz"
 }

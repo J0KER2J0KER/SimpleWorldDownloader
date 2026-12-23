@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "atunci când este încărcată lumea salvată.",
   "swd.screen.config.label.stop_saving_on_death": "Oprește salvarea la moarte:",
   "swd.tooltip.stop_saving_on_death.1": "Oprește automat salvarea lumii",
-  "swd.tooltip.stop_saving_on_death.2": "când moare personajul tău."
+  "swd.tooltip.stop_saving_on_death.2": "când moare personajul tău.",
+  "swd.screen.config.label.save_distance": "Distanță de salvare:",
+  "swd.tooltip.save_distance.1": "Setează câte chunk-uri din jurul jucătorului sunt salvate.",
+  "swd.tooltip.save_distance.2": "0 salvează doar chunk-ul jucătorului; Distanța de randare salvează întregul interval.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunk-uri",
+  "swd.screen.config.save_distance.render_distance": "Distanță de randare"
 }

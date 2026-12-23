@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "kauppansa, kun tallennettu maailma ladataan.",
   "swd.screen.config.label.stop_saving_on_death": "Lopeta tallennus kuollessa:",
   "swd.tooltip.stop_saving_on_death.1": "Lopeta maailman tallentaminen automaattisesti,",
-  "swd.tooltip.stop_saving_on_death.2": "kun pelaajasi kuolee."
+  "swd.tooltip.stop_saving_on_death.2": "kun pelaajasi kuolee.",
+  "swd.screen.config.label.save_distance": "Tallennusetäisyys:",
+  "swd.tooltip.save_distance.1": "Aseta, kuinka monta lohkoa pelaajan ympäriltä tallennetaan.",
+  "swd.tooltip.save_distance.2": "0 tallentaa vain pelaajan lohkon; Renderöintietäisyys tallentaa koko renderöintialueen.",
+  "swd.screen.config.save_distance.chunk": "%s lohko",
+  "swd.screen.config.save_distance.chunks": "%s lohkoa",
+  "swd.screen.config.save_distance.render_distance": "Renderöintietäisyys"
 }

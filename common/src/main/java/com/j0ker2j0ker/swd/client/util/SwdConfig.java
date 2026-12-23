@@ -12,6 +12,9 @@ import java.nio.file.StandardCopyOption;
 
 public class SwdConfig {
 
+    public static final int RENDER_DISTANCE_SAVE_DISTANCE = 33;
+    public static final int MAX_CHUNK_SAVE_DISTANCE = 32;
+
     public enum NotificationMode {
         ACTIONBAR,
         BOSSBAR,
@@ -29,6 +32,7 @@ public class SwdConfig {
     public boolean includeResourcePacks = true;
     public boolean lockUntradedVillagers = false;
     public int chunkResaveDelaySeconds = 0;
+    public int saveDistance = RENDER_DISTANCE_SAVE_DISTANCE;
 
     private static final Gson GSON =
             new GsonBuilder().setPrettyPrinting().create();
@@ -62,6 +66,8 @@ public class SwdConfig {
     private void normalize() {
         if (notificationMode == null) notificationMode = NotificationMode.ACTIONBAR;
         if (saveWorldTo == null) saveWorldTo = "";
+        if (saveDistance < 0) saveDistance = 0;
+        if (saveDistance > RENDER_DISTANCE_SAVE_DISTANCE) saveDistance = RENDER_DISTANCE_SAVE_DISTANCE;
     }
 
     private static void backupBrokenConfig() {

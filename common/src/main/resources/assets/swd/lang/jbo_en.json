@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "nunca'a ca lo nu se snuti lo se cmaxau.",
   "swd.screen.config.label.stop_saving_on_death": "sistemi lo sorcu lo munje ca lo morsi:",
   "swd.tooltip.stop_saving_on_death.1": "sistemi lo sorcu lo munje",
-  "swd.tooltip.stop_saving_on_death.2": "ca lo do kelci cu morsi."
+  "swd.tooltip.stop_saving_on_death.2": "ca lo do kelci cu morsi.",
+  "swd.screen.config.label.save_distance": "klani pe lo vreji:",
+  "swd.tooltip.save_distance.1": "ko cuxna lo xo tcila poi sruri lo kelci ku'o poi ba vreji",
+  "swd.tooltip.save_distance.2": "lo 0 cu vreji lo tcila pe lo kelci po'o; lo klani pe lo jarco cu vreji lo dukni jarco",
+  "swd.screen.config.save_distance.chunk": "%s tcila",
+  "swd.screen.config.save_distance.chunks": "%s tcila",
+  "swd.screen.config.save_distance.render_distance": "klani pe lo jarco"
 }

@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "˙pǝpɐol sᴉ plɹoʍ pǝʌɐs ǝɥʇ uǝɥʍ sǝpɐɹʇ",
   "swd.screen.config.label.stop_saving_on_death": "˙ɥʇɐǝp uo ƃuᴉʌɐs doʇS",
   "swd.tooltip.stop_saving_on_death.1": "pןɹoʍ ǝɥʇ ƃuᴉʌɐs doʇs ʎllɐɔᴉʇɐɯoʇn∀",
-  "swd.tooltip.stop_saving_on_death.2": "˙sǝᴉp ɹǝʎɐןd ɹnoʎ uǝɥʍ"
+  "swd.tooltip.stop_saving_on_death.2": "˙sǝᴉp ɹǝʎɐןd ɹnoʎ uǝɥʍ",
+  "swd.screen.config.label.save_distance": ":ǝɔuɐʇsᴉp ǝʌɐS",
+  "swd.tooltip.save_distance.1": "˙pǝʌɐs ǝɹɐ ɹǝʎɐld ǝɥʇ punoɹɐ sʞunɥɔ ʎuɐɯ ʍoɥ ʇǝS",
+  "swd.tooltip.save_distance.2": "˙ǝɔuɐʇsᴉp ɹǝpuǝɹ llnɟ ǝɥʇ sǝʌɐs ǝɔuɐʇsᴉᗡ ɹǝpuǝᴚ ؛ʞunɥɔ s,ɹǝʎɐld ǝɥʇ ʎluo sǝʌɐs 0",
+  "swd.screen.config.save_distance.chunk": "ʞunɥɔ %s",
+  "swd.screen.config.save_distance.chunks": "sʞunɥɔ %s",
+  "swd.screen.config.save_distance.render_distance": "ǝɔuɐʇsᴉᗡ ɹǝpuǝᴚ"
 }

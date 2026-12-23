@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "Angevote beholen, wenn de Welt laadt ward.",
   "swd.screen.config.label.stop_saving_on_death": "Bi’n Dood dat Spiekern anhollen:",
   "swd.tooltip.stop_saving_on_death.1": "Dat Spiekern vun de Welt automaatsch anhollen,",
-  "swd.tooltip.stop_saving_on_death.2": "wenn dien Speeler starvt."
+  "swd.tooltip.stop_saving_on_death.2": "wenn dien Speeler starvt.",
+  "swd.screen.config.label.save_distance": "Spiekerdistanz:",
+  "swd.tooltip.save_distance.1": "Stell in, woveel Chunks üm den Speler rüm spiekert warrt.",
+  "swd.tooltip.save_distance.2": "0 spiekert blots den Chunk vun den Speler; Renderdistanz spiekert dat ganze Renderspektrum.",
+  "swd.screen.config.save_distance.chunk": "%s Chunk",
+  "swd.screen.config.save_distance.chunks": "%s Chunks",
+  "swd.screen.config.save_distance.render_distance": "Renderdistanz"
 }

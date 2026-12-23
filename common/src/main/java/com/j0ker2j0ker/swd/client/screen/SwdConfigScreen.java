@@ -77,6 +77,11 @@ public class SwdConfigScreen extends Screen {
             Component.translatable("swd.tooltip.lock_untraded_villagers.2")
     );
 
+    private static final List<Component> SAVE_DISTANCE_DESC = List.of(
+            Component.translatable("swd.tooltip.save_distance.1"),
+            Component.translatable("swd.tooltip.save_distance.2")
+    );
+
     public SwdConfigScreen(Screen parent) {
         super(Component.translatable("swd.screen.config.title"));
         this.parent = parent;
@@ -170,9 +175,16 @@ public class SwdConfigScreen extends Screen {
                 value -> Swd.CONFIG.lockUntradedVillagers = value
         ));
 
+        this.settings.add(new SaveDistanceSliderSettingEntry(
+                Component.translatable("swd.screen.config.label.save_distance"), SAVE_DISTANCE_DESC,
+                labelX, 270, controlX, 265, 150,
+                () -> Swd.CONFIG.saveDistance,
+                value -> Swd.CONFIG.saveDistance = value
+        ));
+
         this.settings.add(new IntegerSliderSettingEntry(
                 Component.translatable("swd.screen.config.label.chunk_resave_delay"), List.of(),
-                labelX, 270, controlX, 265, 150,
+                labelX, 295, controlX, 290, 150,
                 () -> Swd.CONFIG.chunkResaveDelaySeconds,
                 value -> Swd.CONFIG.chunkResaveDelaySeconds = value
         ));
@@ -420,6 +432,81 @@ public class SwdConfigScreen extends Screen {
         public void applyToConfig() {
             if (this.button != null) {
                 setter.accept(this.button.getValue());
+            }
+        }
+    }
+
+    private final class SaveDistanceSliderSettingEntry extends SettingEntry {
+        private final int sliderX;
+        private final int baseSliderY;
+        private final int sliderW;
+        private final java.util.function.IntSupplier getter;
+        private final java.util.function.IntConsumer setter;
+        private AbstractSliderButton slider;
+        private int selectedValue;
+        private Runnable refreshSliderMessage = () -> {};
+
+        private SaveDistanceSliderSettingEntry(Component label, List<Component> tooltip,
+                                               int labelX, int labelY, int sliderX, int sliderY, int sliderW,
+                                               java.util.function.IntSupplier getter,
+                                               java.util.function.IntConsumer setter) {
+            super(label, tooltip, labelX, labelY);
+            this.sliderX = sliderX;
+            this.baseSliderY = sliderY;
+            this.sliderW = sliderW;
+            this.getter = getter;
+            this.setter = setter;
+        }
+
+        @Override
+        public void addWidgets(ConfigScrollPanel panel) {
+            int maxDistance = SwdConfig.RENDER_DISTANCE_SAVE_DISTANCE;
+            int initialValue = Math.max(0, Math.min(maxDistance, getter.getAsInt()));
+            this.selectedValue = initialValue;
+            this.slider = new AbstractSliderButton(sliderX, panel.getY() + baseSliderY,
+                    sliderW, 20, Component.empty(), initialValue / (double) maxDistance) {
+                {
+                    SaveDistanceSliderSettingEntry.this.refreshSliderMessage = this::updateMessage;
+                }
+
+                private int selectedDistance() {
+                    return (int) Math.round(this.value * maxDistance);
+                }
+
+                @Override
+                protected void updateMessage() {
+                    int distance = selectedDistance();
+                    this.value = distance / (double) maxDistance;
+                    if (distance >= maxDistance) {
+                        this.setMessage(Component.translatable("swd.screen.config.save_distance.render_distance"));
+                    } else {
+                        this.setMessage(Component.translatable(
+                                distance == 1 ? "swd.screen.config.save_distance.chunk"
+                                        : "swd.screen.config.save_distance.chunks",
+                                distance));
+                    }
+                }
+
+                @Override
+                protected void applyValue() {
+                    SaveDistanceSliderSettingEntry.this.selectedValue = selectedDistance();
+                }
+            };
+            this.refreshSliderMessage.run();
+            panel.addWidget(this.slider);
+        }
+
+        @Override
+        public void updateWidgetPosition(int panelY, int scrollOffset) {
+            if (this.slider != null) {
+                this.slider.setY(panelY + this.baseSliderY - scrollOffset);
+            }
+        }
+
+        @Override
+        public void applyToConfig() {
+            if (this.slider != null) {
+                setter.accept(this.selectedValue);
             }
         }
     }

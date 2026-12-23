@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "savus piedāvājumus, kad tiek ielādēta pasaule.",
   "swd.screen.config.label.stop_saving_on_death": "Pārtraukt saglabāšanu pēc nāves:",
   "swd.tooltip.stop_saving_on_death.1": "Automātiski pārtraukt pasaules saglabāšanu,",
-  "swd.tooltip.stop_saving_on_death.2": "kad tavs spēlētājs nomirst."
+  "swd.tooltip.stop_saving_on_death.2": "kad tavs spēlētājs nomirst.",
+  "swd.screen.config.label.save_distance": "Saglabāšanas attālums:",
+  "swd.tooltip.save_distance.1": "Iestatiet, cik čanku ap spēlētāju tiek saglabāts.",
+  "swd.tooltip.save_distance.2": "0 saglabā tikai spēlētāja čanku; Renderēšanas attālums saglabā visu renderēšanas diapazonu.",
+  "swd.screen.config.save_distance.chunk": "%s čanks",
+  "swd.screen.config.save_distance.chunks": "%s čanku",
+  "swd.screen.config.save_distance.render_distance": "Renderēšanas attālums"
 }

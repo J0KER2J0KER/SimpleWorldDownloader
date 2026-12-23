@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "Offere behalen, wann d'gespäichert Welt geluede gëtt.",
   "swd.screen.config.label.stop_saving_on_death": "Späicheren beim Doud stoppen:",
   "swd.tooltip.stop_saving_on_death.1": "D’Späichere vun der Welt automatesch stoppen,",
-  "swd.tooltip.stop_saving_on_death.2": "wann däi Spiller stierft."
+  "swd.tooltip.stop_saving_on_death.2": "wann däi Spiller stierft.",
+  "swd.screen.config.label.save_distance": "Späicherdistanz:",
+  "swd.tooltip.save_distance.1": "Stell an, wéi vill Chunks ronderëm de Spiller gespäichert ginn.",
+  "swd.tooltip.save_distance.2": "0 späichert nëmmen de Chunk vum Spiller; Renderdistanz späichert de ganze Renderberäich.",
+  "swd.screen.config.save_distance.chunk": "%s Chunk",
+  "swd.screen.config.save_distance.chunks": "%s Chunks",
+  "swd.screen.config.save_distance.render_distance": "Renderdistanz"
 }

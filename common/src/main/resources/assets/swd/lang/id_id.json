@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "perdagangan mereka saat dunia yang disimpan dimuat.",
   "swd.screen.config.label.stop_saving_on_death": "Hentikan penyimpanan saat mati:",
   "swd.tooltip.stop_saving_on_death.1": "Otomatis hentikan penyimpanan dunia",
-  "swd.tooltip.stop_saving_on_death.2": "ketika karaktermu mati."
+  "swd.tooltip.stop_saving_on_death.2": "ketika karaktermu mati.",
+  "swd.screen.config.label.save_distance": "Jarak simpan:",
+  "swd.tooltip.save_distance.1": "Atur berapa banyak chunk di sekitar pemain yang disimpan.",
+  "swd.tooltip.save_distance.2": "0 hanya menyimpan chunk pemain; Jarak Render menyimpan seluruh jangkauan render.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunk",
+  "swd.screen.config.save_distance.render_distance": "Jarak Render"
 }

@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "svoje trgovine kada se učita sačuvani svet.",
   "swd.screen.config.label.stop_saving_on_death": "Заустави чување при смрти:",
   "swd.tooltip.stop_saving_on_death.1": "Аутоматски заустави чување света",
-  "swd.tooltip.stop_saving_on_death.2": "када твој лик умре."
+  "swd.tooltip.stop_saving_on_death.2": "када твој лик умре.",
+  "swd.screen.config.label.save_distance": "Удаљеност чувања:",
+  "swd.tooltip.save_distance.1": "Поставите колико се чункова око играча чува.",
+  "swd.tooltip.save_distance.2": "0 чува само играчев чунк; Удаљеност рендеровања чува цео опсег.",
+  "swd.screen.config.save_distance.chunk": "%s чунк",
+  "swd.screen.config.save_distance.chunks": "%s чункова",
+  "swd.screen.config.save_distance.render_distance": "Удаљеност рендеровања"
 }

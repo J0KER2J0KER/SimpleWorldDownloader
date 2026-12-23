@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "megtartsák ajánlataikat a világ betöltésekor.",
   "swd.screen.config.label.stop_saving_on_death": "Mentés leállítása halálkor:",
   "swd.tooltip.stop_saving_on_death.1": "A világ mentésének automatikus leállítása,",
-  "swd.tooltip.stop_saving_on_death.2": "ha meghal a karaktered."
+  "swd.tooltip.stop_saving_on_death.2": "ha meghal a karaktered.",
+  "swd.screen.config.label.save_distance": "Mentési távolság:",
+  "swd.tooltip.save_distance.1": "Beállítja, hány chunk kerüljön mentésre a játékos körül.",
+  "swd.tooltip.save_distance.2": "A 0 csak a játékos chunkját menti; A renderelési távolság a teljes renderelési tartományt menti.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunk",
+  "swd.screen.config.save_distance.render_distance": "Renderelési távolság"
 }

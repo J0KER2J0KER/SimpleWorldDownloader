@@ -47,5 +47,11 @@
   "swd.screen.config.label.lock_untraded_villagers": "Lock untraded villagers:",
   "swd.screen.config.label.chunk_resave_delay": "Chunk re-save delay",
   "swd.tooltip.lock_untraded_villagers.1": "Give untraded villagers 1 XP so they keep their",
-  "swd.tooltip.lock_untraded_villagers.2": "trades when the saved world is loaded."
+  "swd.tooltip.lock_untraded_villagers.2": "trades when the saved world is loaded.",
+  "swd.screen.config.label.save_distance": "Save distance:",
+  "swd.tooltip.save_distance.1": "Set how many chunks around the player are saved.",
+  "swd.tooltip.save_distance.2": "0 saves only the player's chunk; Render Distance saves the full render distance.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunks",
+  "swd.screen.config.save_distance.render_distance": "Render Distance"
 }

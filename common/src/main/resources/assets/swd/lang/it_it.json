@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "scambi quando viene caricato il mondo salvato.",
   "swd.screen.config.label.stop_saving_on_death": "Interrompi il salvataggio alla morte:",
   "swd.tooltip.stop_saving_on_death.1": "Interrompi automaticamente il salvataggio del mondo",
-  "swd.tooltip.stop_saving_on_death.2": "quando il tuo personaggio muore."
+  "swd.tooltip.stop_saving_on_death.2": "quando il tuo personaggio muore.",
+  "swd.screen.config.label.save_distance": "Distanza di salvataggio:",
+  "swd.tooltip.save_distance.1": "Imposta quanti chunk attorno al giocatore vengono salvati.",
+  "swd.tooltip.save_distance.2": "0 salva solo il chunk del giocatore; Distanza di rendering salva l'intera portata.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunk",
+  "swd.screen.config.save_distance.render_distance": "Distanza di rendering"
 }

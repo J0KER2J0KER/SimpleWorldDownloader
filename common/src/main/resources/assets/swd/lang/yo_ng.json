@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "òwò wọn mọ́ nígbàtí ayé bá ṣíṣẹ.",
   "swd.screen.config.label.stop_saving_on_death": "Dá ìfipamọ́ dúró nígbà ikú:",
   "swd.tooltip.stop_saving_on_death.1": "Dá ìfipamọ́ ayé dúró láìfọwọ́sí",
-  "swd.tooltip.stop_saving_on_death.2": "nígbà tí ohun kikọ rẹ bá kú."
+  "swd.tooltip.stop_saving_on_death.2": "nígbà tí ohun kikọ rẹ bá kú.",
+  "swd.screen.config.label.save_distance": "Ijinna Fipamọ:",
+  "swd.tooltip.save_distance.1": "Ṣeto iye chunk ni ayika ẹrọ orin ti a fipamọ.",
+  "swd.tooltip.save_distance.2": "0 fipamọ chunk ẹrọ orin nikan; Ijinna Ìfarahàn fipamọ gbogbo ipinlẹ.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunk",
+  "swd.screen.config.save_distance.render_distance": "Ijinna Ìfarahàn"
 }

@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "viðskiptum sínum þegar vistaður heimur er hlaðinn.",
   "swd.screen.config.label.stop_saving_on_death": "Stöðva vistun við dauða:",
   "swd.tooltip.stop_saving_on_death.1": "Stöðva vistun heimsins sjálfkrafa",
-  "swd.tooltip.stop_saving_on_death.2": "þegar spilarinn þinn deyr."
+  "swd.tooltip.stop_saving_on_death.2": "þegar spilarinn þinn deyr.",
+  "swd.screen.config.label.save_distance": "Vistunarfjarlægð:",
+  "swd.tooltip.save_distance.1": "Stilltu hversu margir bútar í kringum spilarann eru vistaðir.",
+  "swd.tooltip.save_distance.2": "0 vistar aðeins bút spilarans; Teiknifjarlægð vistar allt teiknisviðið.",
+  "swd.screen.config.save_distance.chunk": "%s bútur",
+  "swd.screen.config.save_distance.chunks": "%s bútar",
+  "swd.screen.config.save_distance.render_distance": "Teiknifjarlægð"
 }

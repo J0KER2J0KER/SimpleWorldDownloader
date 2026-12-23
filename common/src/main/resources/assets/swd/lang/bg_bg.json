@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "търговията си при зареждане на запазения свят.",
   "swd.screen.config.label.stop_saving_on_death": "Спиране на запазването при смърт:",
   "swd.tooltip.stop_saving_on_death.1": "Автоматично спиране на запазването на света,",
-  "swd.tooltip.stop_saving_on_death.2": "когато героят ви умре."
+  "swd.tooltip.stop_saving_on_death.2": "когато героят ви умре.",
+  "swd.screen.config.label.save_distance": "Дистанция на запазване:",
+  "swd.tooltip.save_distance.1": "Задава колко чънка около играча да се запазват.",
+  "swd.tooltip.save_distance.2": "0 запазва само чънка на играча; Дистанция на виждане запазва целия обхват.",
+  "swd.screen.config.save_distance.chunk": "%s чънк",
+  "swd.screen.config.save_distance.chunks": "%s чънка",
+  "swd.screen.config.save_distance.render_distance": "Дистанция на виждане"
 }

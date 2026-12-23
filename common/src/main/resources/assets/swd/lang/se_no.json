@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "gávppašemiid go vurkejuvvon máilbmi vižžojuvvo.",
   "swd.screen.config.label.stop_saving_on_death": "Heaittit vurkemis jápmima dihte:",
   "swd.tooltip.stop_saving_on_death.1": "Heaittit máilmmi vurkemis automáhtalaččat,",
-  "swd.tooltip.stop_saving_on_death.2": "go du spealli jápmá."
+  "swd.tooltip.stop_saving_on_death.2": "go du spealli jápmá.",
+  "swd.screen.config.label.save_distance": "Vurkenmatkká:",
+  "swd.tooltip.save_distance.1": "Heaitta galle chunk ovtta spilári birra vurkejuvvo.",
+  "swd.tooltip.save_distance.2": "0 vurká dušše spilára chunk; Čájehanmatkká vurká olles čájehanguovllu.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunk",
+  "swd.screen.config.save_distance.render_distance": "Čájehanmatkká"
 }

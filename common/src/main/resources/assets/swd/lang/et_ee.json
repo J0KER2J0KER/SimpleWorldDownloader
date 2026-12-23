@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "oma tehingud, kui salvestatud maailm laetakse.",
   "swd.screen.config.label.stop_saving_on_death": "Peata salvestamine surma korral:",
   "swd.tooltip.stop_saving_on_death.1": "Peata maailma salvestamine automaatselt,",
-  "swd.tooltip.stop_saving_on_death.2": "kui su mängija sureb."
+  "swd.tooltip.stop_saving_on_death.2": "kui su mängija sureb.",
+  "swd.screen.config.label.save_distance": "Salvestuskaugus:",
+  "swd.tooltip.save_distance.1": "Määra, mitu tükki mängija ümber salvestatakse.",
+  "swd.tooltip.save_distance.2": "0 salvestab ainult mängija tüki; Renderduskaugus salvestab kogu renderdusvahemiku.",
+  "swd.screen.config.save_distance.chunk": "%s tükk",
+  "swd.screen.config.save_distance.chunks": "%s tükki",
+  "swd.screen.config.save_distance.render_distance": "Renderduskaugus"
 }

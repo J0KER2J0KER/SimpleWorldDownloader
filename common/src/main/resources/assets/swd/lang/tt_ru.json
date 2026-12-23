@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "сәүдә итмәгән авылдашларга 1 XP бирегез.",
   "swd.screen.config.label.stop_saving_on_death": "Үлгәндә саклауны туктат:",
   "swd.tooltip.stop_saving_on_death.1": "Уенчың үлгәч, дөньяны саклауны",
-  "swd.tooltip.stop_saving_on_death.2": "автоматик рәвештә туктат."
+  "swd.tooltip.stop_saving_on_death.2": "автоматик рәвештә туктат.",
+  "swd.screen.config.label.save_distance": "Саклау ерагы:",
+  "swd.tooltip.save_distance.1": "Уйнаучы тирәсендә ничә чанк сакланачагын билгеләгез.",
+  "swd.tooltip.save_distance.2": "0 бары тик уйнаучы чанкын саклый; Рендер ерагы бөтен рендер диапазонын саклый.",
+  "swd.screen.config.save_distance.chunk": "%s чанк",
+  "swd.screen.config.save_distance.chunks": "%s чанк",
+  "swd.screen.config.save_distance.render_distance": "Рендер ерагы"
 }

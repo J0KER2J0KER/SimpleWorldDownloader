@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "худалдаа хийгээгүй тосгоны иргэдэд 1 XP өг.",
   "swd.screen.config.label.stop_saving_on_death": "Үхэхэд хадгалахыг зогсоох:",
   "swd.tooltip.stop_saving_on_death.1": "Тоглогч үхэхэд ертөнцийг хадгалахыг",
-  "swd.tooltip.stop_saving_on_death.2": "автоматаар зогсооно."
+  "swd.tooltip.stop_saving_on_death.2": "автоматаар зогсооно.",
+  "swd.screen.config.label.save_distance": "Хадгалах зай:",
+  "swd.tooltip.save_distance.1": "Тоглогчийн эргэн тойронд хэдэн чанк хадгалагдахыг тохируулна.",
+  "swd.tooltip.save_distance.2": "0 нь зөвхөн тоглогчийн чанкийг хадгална; Рендр зай нь бүх рендрийн хүрээг хадгална.",
+  "swd.screen.config.save_distance.chunk": "%s чанк",
+  "swd.screen.config.save_distance.chunks": "%s чанк",
+  "swd.screen.config.save_distance.render_distance": "Рендр зай"
 }

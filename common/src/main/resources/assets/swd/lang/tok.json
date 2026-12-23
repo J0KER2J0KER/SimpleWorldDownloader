@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "ona li awen e esun ona lon tenpo kama open.",
   "swd.screen.config.label.stop_saving_on_death": "o pini e awen ma lon moli:",
   "swd.tooltip.stop_saving_on_death.1": "o pini e awen pi ma ni lon tenpo",
-  "swd.tooltip.stop_saving_on_death.2": "la jan pali sina li moli."
+  "swd.tooltip.stop_saving_on_death.2": "la jan pali sina li moli.",
+  "swd.screen.config.label.save_distance": "weka pi ma awen:",
+  "swd.tooltip.save_distance.1": "o pana e sona pi ma lili mute ni: ma lili pi poka jan li awen.",
+  "swd.tooltip.save_distance.2": "nasin nanpa 0 li awen e ma lili pi jan taso; weka pi lukin li awen e ma lili ali pi lukin.",
+  "swd.screen.config.save_distance.chunk": "ma lili %s",
+  "swd.screen.config.save_distance.chunks": "ma lili %s",
+  "swd.screen.config.save_distance.render_distance": "weka pi lukin"
 }

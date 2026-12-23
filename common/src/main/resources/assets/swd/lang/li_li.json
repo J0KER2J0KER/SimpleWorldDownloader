@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "hanjel behawwe es de opgeslage wereld weurt gelaje.",
   "swd.screen.config.label.stop_saving_on_death": "Slaop mit opsjlaon bie deej:",
   "swd.tooltip.stop_saving_on_death.1": "Slaop mit ’t opsjlaon van de welt automatisch,",
-  "swd.tooltip.stop_saving_on_death.2": "as dien speuler sterft."
+  "swd.tooltip.stop_saving_on_death.2": "as dien speuler sterft.",
+  "swd.screen.config.label.save_distance": "Opslaagafstand:",
+  "swd.tooltip.save_distance.1": "Stèl in hoeveel chunks rónksum de speuler waere opgeslage.",
+  "swd.tooltip.save_distance.2": "0 slaat allein de chunk van de speuler op; Renderafstand slaat 't gans bereik op.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunks",
+  "swd.screen.config.save_distance.render_distance": "Renderafstand"
 }

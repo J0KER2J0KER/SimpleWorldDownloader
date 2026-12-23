@@ -47,5 +47,11 @@
   "swd.tooltip.lock_untraded_villagers.2": "svoje trgovanja pri zagraždenju s'hranjenogo světa.",
   "swd.screen.config.label.stop_saving_on_death": "Zastaviti hranjenje pri smrti:",
   "swd.tooltip.stop_saving_on_death.1": "Avtomatično zastaviti hranjenje sveta,",
-  "swd.tooltip.stop_saving_on_death.2": "když tvoj igralec umre."
+  "swd.tooltip.stop_saving_on_death.2": "když tvoj igralec umre.",
+  "swd.screen.config.label.save_distance": "Distancija shranjivanja:",
+  "swd.tooltip.save_distance.1": "Nastavte, koliko chunkov okolo igrača se shranjuje.",
+  "swd.tooltip.save_distance.2": "0 shranjuje samo igračev chunk; Distancija vyrisovanja shranjuje cěly zakres.",
+  "swd.screen.config.save_distance.chunk": "%s chunk",
+  "swd.screen.config.save_distance.chunks": "%s chunkov",
+  "swd.screen.config.save_distance.render_distance": "Distancija vyrisovanja"
 }
