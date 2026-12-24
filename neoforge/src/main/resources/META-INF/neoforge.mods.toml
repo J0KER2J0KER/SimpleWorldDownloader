@@ -20,7 +20,7 @@ config = "swd.client.mixins.json"
 [[dependencies.swd]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.4,26.5)"
+versionRange = "[26.4.0.0-beta,26.5)"
 ordering = "NONE"
 side = "CLIENT"
 

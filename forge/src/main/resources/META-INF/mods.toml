@@ -16,7 +16,7 @@ description='''Allows you to download worlds from servers.'''
 [[dependencies.swd]]
 modId="forge"
 mandatory=true
-versionRange="[67,68)"
+versionRange="[67,69)"
 ordering="NONE"
 side="CLIENT"
 
