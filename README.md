@@ -1,43 +1,93 @@
+# Simple World Downloader
+
 The saved world will be in the same folder as your singleplayer worlds.
 
-This Mod adds a button to the Escape-Menu which allows you to download a copy of the Server you are on to Singleplayer.
+This mod adds a button to the Escape menu which allows you to download a copy of the server you are on to singleplayer.
 
-The Mod downloads:
-- Blocks
-- BlockEntities
-- Resourcepacks
-- Player Inventory
-- Entities
-- Enderchest Inventory
-- Containers (Chests, Barrels, ...)
-- Villagers
+## Download
+
+[Modrinth](https://modrinth.com/mod/simple-world-downloader) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/simple-world-downloader) · [GitHub Releases](https://github.com/J0KER2J0KER/SimpleWorldDownloader/releases/latest)
+
+- **Loaders:** Fabric, Quilt, NeoForge, Forge
+- **Fabric and Quilt** require the [Fabric API](https://modrinth.com/mod/fabric-api).
+
+## Quick start
+
+1. Join a server.
+2. Open the pause menu (Escape).
+3. Click the start button in the bottom left corner.
+4. Explore, and open the containers you want to keep.
+5. Click the stop button.
+
+The world appears in your singleplayer list. It opens in Creative mode with cheats enabled.
+
+The button next to start/stop opens the settings. You can also use `/swd config`.
+
+## What is downloaded
+
+### World
+
+- Blocks and block entities
+- Entities, including item frames and their items
+- Scoreboard and teams
+- Server resource pack (if you accepted it)
+- Server icon as world icon
+
+### Containers and villagers
+
+- Chests, barrels, shulker boxes and other containers
+- Ender Chest
+- Books in lecterns
+- Entity inventories (chest boats, horses, ...)
+- Villager trades
+
+### Player
+
+- Inventory
 - Advancements
 - Statistics
 
-Download on [Modrinth](https://modrinth.com/mod/simple-world-downloader), [CurseForge](https://www.curseforge.com/minecraft/mc-mods/simple-world-downloader) or [Github](https://github.com/J0KER2J0KER/SimpleWorldDownloader/releases/latest).
+## While downloading
 
-# Containers
-Container inventories (Enderchest, Chests, Barrels, ...) can only be saved if you open the inventory at least once while the world download is running. This is also true for Entitiy Inventories (like Villagers, Chestboats, Horses, ...).
+- **Chunk map:** a minimap that shows which chunks are already saved
+- **Resume:** continue an earlier download in the same world
+- **Notifications:** action bar, boss bar or off
+- **Low disk space warning:** shown when less than 1 GB is free
 
-# Advancements & Statistics
-Advancements and Statistics can only be saved if the corresponding UI's are opened at least once while the download is running.
+## What you need to know
 
-# Fabric API
-The Fabric API is required when using the Fabric JAR on Fabric or Quilt. It can be downloaded [here](https://modrinth.com/mod/fabric-api).
-# Config
-Use "/swd config" to access the config.
+- Containers and entity inventories are only saved if you open them while the download is running.
+- Villager trades are only saved if you open the trading screen while the download is running.
+- Statistics are only saved if you open the statistics screen while the download is running.
+- Only data that the server sends to your client can be saved.
+- Random ticks are turned off in the saved world, so crops do not grow. To restore the vanilla behavior, run `/gamerule random_tick_speed 3`.
 
-### Auto Downloading
-Set whether worlds should be downloaded automatically on server joining.
+## Settings
 
-### Save world to
-Set the name of the saved world. If a world with this name already exists, the new chunks overwrite parts of that world.
+| Setting | Description | Default |
+|---|---|---|
+| Save world to | Name of the saved world. Empty uses the server address. Existing chunks in a world with this name are overwritten. | empty |
+| Automatically download | Start downloading when you join a server. | Off |
+| Resume saving | Continue an earlier download of the same world. | On |
+| Stop saving on death | Stop the download when you die. | Off |
+| Notifications | Action Bar, Boss Bar or Off. | Action Bar |
+| Include entities | Save entities and their inventories. | On |
+| Include scoreboard | Save scoreboard and teams. | On |
+| Include player data | Save your player data. | On |
+| Include resource packs | Save the server resource pack. | On |
+| Lock untraded villagers | Give untraded villagers 1 XP so they keep their trades. | Off |
+| Chunk re-save delay | Delay before a changed chunk is saved again (up to 5 s). | Off |
+| Save distance | How many chunks around you are saved (0 = only your chunk). | Render Distance |
+| Chunk map | Off, While downloading or Always. | While downloading |
 
-# Flashback
-You can download the world from a [Flashback](https://github.com/Moulberry/Flashback) recording. Just open the Flashback Replay Viewer in-game and press escape. There will be a download button in the bottom left.
+## Replays
 
-# Replay Mod
-You can download the world from a [Replay Mod](https://github.com/ReplayMod/ReplayMod) recording. Just open the Replay Mod Replay Viewer in-game and press escape. There will be a download button in the bottom left.
+You can also download a world from a [Flashback](https://github.com/Moulberry/Flashback) or [Replay Mod](https://github.com/ReplayMod/ReplayMod) recording. Open the recording in the replay viewer, press Escape and click the download button in the bottom left corner.
 
-# Images
+## License
+
+[GPL-3.0](LICENSE.txt)
+
+## Images
+
 <img width="2560" height="1440" alt="screenshot" src="https://github.com/user-attachments/assets/1a0f8344-ac26-4c8d-918b-1615f5816d4e" />
