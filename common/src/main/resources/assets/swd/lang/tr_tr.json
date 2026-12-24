@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "İndirme sırasında",
   "swd.screen.config.chunk_map_mode.always": "Her zaman",
   "swd.tooltip.chunk_map.1": "Bir haritanın oyuncunun etrafındaki hangi chunk'ların",
-  "swd.tooltip.chunk_map.2": "indirme klasöründe kayıtlı olduğunu göstermesini ayarlar, önceki indirmeler dahil."
+  "swd.tooltip.chunk_map.2": "indirme klasöründe kayıtlı olduğunu göstermesini ayarlar, önceki indirmeler dahil.",
+  "swd.status.low_disk_space": "Disk alanı az: yalnızca %s MB boş"
 }

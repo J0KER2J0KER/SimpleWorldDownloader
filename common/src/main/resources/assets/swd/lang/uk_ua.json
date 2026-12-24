@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Під час завантаження",
   "swd.screen.config.chunk_map_mode.always": "Завжди",
   "swd.tooltip.chunk_map.1": "Задає, чи показує карта, які чанки навколо гравця",
-  "swd.tooltip.chunk_map.2": "збережені в папці завантажень, зокрема з попередніх завантажень."
+  "swd.tooltip.chunk_map.2": "збережені в папці завантажень, зокрема з попередніх завантажень.",
+  "swd.status.low_disk_space": "Мало місця на диску: залишилося лише %s МБ"
 }

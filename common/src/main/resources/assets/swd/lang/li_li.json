@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Tiejens download",
   "swd.screen.config.chunk_map_mode.always": "Altijd",
   "swd.tooltip.chunk_map.1": "Stèl in of 'n kaart tuint welke chunks rónksum de speuler",
-  "swd.tooltip.chunk_map.2": "in de downloadmap bewaard waere, ouch van vreuger downloads."
+  "swd.tooltip.chunk_map.2": "in de downloadmap bewaard waere, ouch van vreuger downloads.",
+  "swd.status.low_disk_space": "Weinig sjiefruumde: nog mer %s MB vrie"
 }

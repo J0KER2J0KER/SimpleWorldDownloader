@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Saat mengunduh",
   "swd.screen.config.chunk_map_mode.always": "Selalu",
   "swd.tooltip.chunk_map.1": "Atur apakah peta menampilkan chunk mana di sekitar pemain",
-  "swd.tooltip.chunk_map.2": "yang tersimpan di folder unduhan, termasuk dari unduhan sebelumnya."
+  "swd.tooltip.chunk_map.2": "yang tersimpan di folder unduhan, termasuk dari unduhan sebelumnya.",
+  "swd.status.low_disk_space": "Ruang disk hampir penuh: hanya %s MB tersisa"
 }

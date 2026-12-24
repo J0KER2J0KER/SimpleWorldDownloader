@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Under nedladdning",
   "swd.screen.config.chunk_map_mode.always": "Alltid",
   "swd.tooltip.chunk_map.1": "Ställ in um e kart visar wilka chunks runt spelerin",
-  "swd.tooltip.chunk_map.2": "sum ir sparad i nedladdningsmappun, og från tidigare nedladdningar."
+  "swd.tooltip.chunk_map.2": "sum ir sparad i nedladdningsmappun, og från tidigare nedladdningar.",
+  "swd.status.low_disk_space": "Lite ledug diskplass: bara %s MB kvar"
 }

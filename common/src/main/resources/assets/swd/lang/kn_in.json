@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "ಡೌನ್‌ಲೋಡ್ ಸಮಯದಲ್ಲಿ",
   "swd.screen.config.chunk_map_mode.always": "ಯಾವಾಗಲೂ",
   "swd.tooltip.chunk_map.1": "ಆಟಗಾರನ ಸುತ್ತ ಯಾವ ಚಂಕ್‌ಗಳು ಡೌನ್‌ಲೋಡ್ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ",
-  "swd.tooltip.chunk_map.2": "ಉಳಿಸಲಾಗಿವೆ ಎಂದು ನಕ್ಷೆ ತೋರಿಸಬೇಕೇ ಎಂದು ಹೊಂದಿಸಿ, ಹಿಂದಿನ ಡೌನ್‌ಲೋಡ್‌ಗಳನ್ನೂ ಒಳಗೊಂಡಂತೆ."
+  "swd.tooltip.chunk_map.2": "ಉಳಿಸಲಾಗಿವೆ ಎಂದು ನಕ್ಷೆ ತೋರಿಸಬೇಕೇ ಎಂದು ಹೊಂದಿಸಿ, ಹಿಂದಿನ ಡೌನ್‌ಲೋಡ್‌ಗಳನ್ನೂ ಒಳಗೊಂಡಂತೆ.",
+  "swd.status.low_disk_space": "ಡಿಸ್ಕ್ ಸ್ಥಳ ಕಡಿಮೆಯಾಗಿದೆ: ಕೇವಲ %s MB ಉಳಿದಿದೆ"
 }

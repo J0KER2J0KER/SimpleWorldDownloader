@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Wrth lawrlwytho",
   "swd.screen.config.chunk_map_mode.always": "Bob amser",
   "swd.tooltip.chunk_map.1": "Gosod a yw map yn dangos pa chunk o gwmpas y chwaraewr",
-  "swd.tooltip.chunk_map.2": "sy'n cael eu cadw yn y ffolder lawrlwytho, gan gynnwys lawrlwythiadau blaenorol."
+  "swd.tooltip.chunk_map.2": "sy'n cael eu cadw yn y ffolder lawrlwytho, gan gynnwys lawrlwythiadau blaenorol.",
+  "swd.status.low_disk_space": "Ychydig o le ar y disg: dim ond %s MB ar ôl"
 }

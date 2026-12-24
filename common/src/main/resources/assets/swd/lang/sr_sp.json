@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Током преузимања",
   "swd.screen.config.chunk_map_mode.always": "Увек",
   "swd.tooltip.chunk_map.1": "Поставите да ли мапа приказује који су чункови око играча",
-  "swd.tooltip.chunk_map.2": "сачувани у фасцикли за преузимање, укључујући ранија преузимања."
+  "swd.tooltip.chunk_map.2": "сачувани у фасцикли за преузимање, укључујући ранија преузимања.",
+  "swd.status.low_disk_space": "Мало слободног простора на диску: преостало је само %s МБ"
 }

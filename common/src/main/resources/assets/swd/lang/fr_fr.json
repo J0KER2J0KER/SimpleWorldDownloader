@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Pendant le téléchargement",
   "swd.screen.config.chunk_map_mode.always": "Toujours",
   "swd.tooltip.chunk_map.1": "Définit si une carte montre quels chunks autour du joueur",
-  "swd.tooltip.chunk_map.2": "sont enregistrés dans le dossier de téléchargement, y compris les téléchargements précédents."
+  "swd.tooltip.chunk_map.2": "sont enregistrés dans le dossier de téléchargement, y compris les téléchargements précédents.",
+  "swd.status.low_disk_space": "Espace disque faible : il ne reste que %s Mo de libre"
 }

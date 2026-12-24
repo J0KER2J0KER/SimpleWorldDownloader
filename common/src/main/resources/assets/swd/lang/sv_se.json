@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Vid nedladdning",
   "swd.screen.config.chunk_map_mode.always": "Alltid",
   "swd.tooltip.chunk_map.1": "Ställ in om en karta visar vilka chunks runt spelaren",
-  "swd.tooltip.chunk_map.2": "som är sparade i nedladdningsmappen, även från tidigare nedladdningar."
+  "swd.tooltip.chunk_map.2": "som är sparade i nedladdningsmappen, även från tidigare nedladdningar.",
+  "swd.status.low_disk_space": "Lite ledigt diskutrymme: bara %s MB kvar"
 }

@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Fhad 's a' luchdadh a-nuas",
   "swd.screen.config.chunk_map_mode.always": "An-còmhnaidh",
   "swd.tooltip.chunk_map.1": "Suidhich am bi mapa a' sealltainn dè na chunk timcheall air a' chluicheadair",
-  "swd.tooltip.chunk_map.2": "a tha air an sàbhaladh san fhilltean luchdaidh, a' gabhail a-steach luchdaidhean roimhe."
+  "swd.tooltip.chunk_map.2": "a tha air an sàbhaladh san fhilltean luchdaidh, a' gabhail a-steach luchdaidhean roimhe.",
+  "swd.status.low_disk_space": "Beagan àite air an diosg: chan eil ach %s MB an-asgaidh"
 }

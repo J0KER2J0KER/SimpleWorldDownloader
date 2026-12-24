@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Lejupielādes laikā",
   "swd.screen.config.chunk_map_mode.always": "Vienmēr",
   "swd.tooltip.chunk_map.1": "Iestata, vai karte rāda, kuri čanki ap spēlētāju",
-  "swd.tooltip.chunk_map.2": "ir saglabāti lejupielādes mapē, arī no iepriekšējām lejupielādēm."
+  "swd.tooltip.chunk_map.2": "ir saglabāti lejupielādes mapē, arī no iepriekšējām lejupielādēm.",
+  "swd.status.low_disk_space": "Maz vietas diskā: atlicis tikai %s MB"
 }

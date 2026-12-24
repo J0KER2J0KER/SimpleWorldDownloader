@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Atsiunčiant",
   "swd.screen.config.chunk_map_mode.always": "Visada",
   "swd.tooltip.chunk_map.1": "Nustato, ar žemėlapis rodo, kurie chunkai aplink žaidėją",
-  "swd.tooltip.chunk_map.2": "yra išsaugoti atsisiuntimų aplanke, įskaitant ankstesnius atsisiuntimus."
+  "swd.tooltip.chunk_map.2": "yra išsaugoti atsisiuntimų aplanke, įskaitant ankstesnius atsisiuntimus.",
+  "swd.status.low_disk_space": "Mažai vietos diske: liko tik %s MB"
 }

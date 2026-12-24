@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Beim Download",
   "swd.screen.config.chunk_map_mode.always": "Immer",
   "swd.tooltip.chunk_map.1": "Stell ei, ob a Kaddn zoigt, wölche Chunks um de Schbieler rum",
-  "swd.tooltip.chunk_map.2": "im Download-Ordna g'speichert sinn, a aus friara Downloads."
+  "swd.tooltip.chunk_map.2": "im Download-Ordna g'speichert sinn, a aus friara Downloads.",
+  "swd.status.low_disk_space": "Wenig Speicherplatz: blouß no %s MB frei"
 }

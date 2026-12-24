@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "WHILE DOWNLOADIN",
   "swd.screen.config.chunk_map_mode.always": "ALWAYZ",
   "swd.tooltip.chunk_map.1": "CHOOS IF A MAPP SHOWZ WICH CHUNKZ AROUND TEH PLAYER",
-  "swd.tooltip.chunk_map.2": "IZ SAEVED IN TEH DOWNLOAD FOLDUR, INKLUDING OLD DOWNLOADZ."
+  "swd.tooltip.chunk_map.2": "IZ SAEVED IN TEH DOWNLOAD FOLDUR, INKLUDING OLD DOWNLOADZ.",
+  "swd.status.low_disk_space": "LOW DISK SPACE: ONLEE %s MB FRREE"
 }

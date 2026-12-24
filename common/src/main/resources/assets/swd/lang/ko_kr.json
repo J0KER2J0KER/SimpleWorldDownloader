@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "다운로드 중",
   "swd.screen.config.chunk_map_mode.always": "항상",
   "swd.tooltip.chunk_map.1": "플레이어 주변의 어떤 청크가 다운로드 폴더에 저장되어 있는지",
-  "swd.tooltip.chunk_map.2": "지도에 표시할지 설정합니다. 이전 다운로드도 포함됩니다."
+  "swd.tooltip.chunk_map.2": "지도에 표시할지 설정합니다. 이전 다운로드도 포함됩니다.",
+  "swd.status.low_disk_space": "디스크 공간이 부족합니다: %s MB만 남음"
 }

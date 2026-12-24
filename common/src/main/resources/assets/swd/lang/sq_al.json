@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Gjatë shkarkimit",
   "swd.screen.config.chunk_map_mode.always": "Gjithmonë",
   "swd.tooltip.chunk_map.1": "Cakton nëse një hartë tregon cilat chunk-e rreth lojtarit",
-  "swd.tooltip.chunk_map.2": "janë ruajtur në dosjen e shkarkimit, përfshirë shkarkimet e mëparshme."
+  "swd.tooltip.chunk_map.2": "janë ruajtur në dosjen e shkarkimit, përfshirë shkarkimet e mëparshme.",
+  "swd.status.low_disk_space": "Pak hapësirë në disk: kanë mbetur vetëm %s MB"
 }

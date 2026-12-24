@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Durant la descàrrega",
   "swd.screen.config.chunk_map_mode.always": "Sempre",
   "swd.tooltip.chunk_map.1": "Configura si un mapa mostra quins chunks al voltant del jugador",
-  "swd.tooltip.chunk_map.2": "estan desats a la carpeta de descàrregues, també de descàrregues anteriors."
+  "swd.tooltip.chunk_map.2": "estan desats a la carpeta de descàrregues, també de descàrregues anteriors.",
+  "swd.status.low_disk_space": "Poc espai al disc: només queden %s MB lliures"
 }

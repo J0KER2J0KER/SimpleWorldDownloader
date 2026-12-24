@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "ダウンロード中",
   "swd.screen.config.chunk_map_mode.always": "常に",
   "swd.tooltip.chunk_map.1": "プレイヤー周囲のどのチャンクがダウンロードフォルダに",
-  "swd.tooltip.chunk_map.2": "保存されているかを地図に表示するか設定します（以前のダウンロードも含む）。"
+  "swd.tooltip.chunk_map.2": "保存されているかを地図に表示するか設定します（以前のダウンロードも含む）。",
+  "swd.status.low_disk_space": "ディスクの空き容量が少なくなっています: 残り %s MB"
 }

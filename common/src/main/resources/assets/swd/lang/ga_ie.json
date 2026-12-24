@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Le linn íoslódála",
   "swd.screen.config.chunk_map_mode.always": "I gcónaí",
   "swd.tooltip.chunk_map.1": "Socraigh an léiríonn léarscáil cé na chunk timpeall an imreora",
-  "swd.tooltip.chunk_map.2": "atá sábháilte san fhillteán íoslódála, lena n-áirítear íoslódálacha níos luaithe."
+  "swd.tooltip.chunk_map.2": "atá sábháilte san fhillteán íoslódála, lena n-áirítear íoslódálacha níos luaithe.",
+  "swd.status.low_disk_space": "Beagán spáis diosca: níl ach %s MB saor"
 }

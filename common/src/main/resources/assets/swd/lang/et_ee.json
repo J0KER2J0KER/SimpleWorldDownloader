@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Allalaadimise ajal",
   "swd.screen.config.chunk_map_mode.always": "Alati",
   "swd.tooltip.chunk_map.1": "Määra, kas kaart näitab, millised chunkid mängija ümber",
-  "swd.tooltip.chunk_map.2": "on allalaadimisvälisse salvestatud, ka varasematest allalaadimistest."
+  "swd.tooltip.chunk_map.2": "on allalaadimisvälisse salvestatud, ka varasematest allalaadimistest.",
+  "swd.status.low_disk_space": "Vähe kettaruumi: vaba on ainult %s MB"
 }

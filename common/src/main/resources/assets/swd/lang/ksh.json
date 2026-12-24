@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Beim Download",
   "swd.screen.config.chunk_map_mode.always": "Immer",
   "swd.tooltip.chunk_map.1": "Stell en, ov en Kaat zeisch, wölshe Chunks öm dä Spiller eröm",
-  "swd.tooltip.chunk_map.2": "em Download-Ordnor jespeichert sin, och us frühere Downloads."
+  "swd.tooltip.chunk_map.2": "em Download-Ordnor jespeichert sin, och us frühere Downloads.",
+  "swd.status.low_disk_space": "Winnisch Plaz op de Plaat: blohs noch %s MB frei"
 }

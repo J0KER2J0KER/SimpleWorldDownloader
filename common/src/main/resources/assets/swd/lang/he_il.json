@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "בזמן הורדה",
   "swd.screen.config.chunk_map_mode.always": "תמיד",
   "swd.tooltip.chunk_map.1": "הגדר אם מפה מציגה אילו צ'אנקים סביב השחקן",
-  "swd.tooltip.chunk_map.2": "נשמרים בתיקיית ההורדות, כולל הורדות קודמות."
+  "swd.tooltip.chunk_map.2": "נשמרים בתיקיית ההורדות, כולל הורדות קודמות.",
+  "swd.status.low_disk_space": "מעט מקום בדיסק: נותרו רק %s MB פנויים"
 }

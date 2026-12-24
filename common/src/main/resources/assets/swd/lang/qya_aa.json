@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Ecareldo",
   "swd.screen.config.chunk_map_mode.always": "Illumë",
   "swd.tooltip.chunk_map.1": "Pé cé rumba rundar yé kelder hapier",
-  "swd.tooltip.chunk_map.2": "yé thandor download, asaré i fúmë."
+  "swd.tooltip.chunk_map.2": "yé thandor download, asaré i fúmë.",
+  "swd.status.low_disk_space": "Nóre úva: er %s MB lávar"
 }

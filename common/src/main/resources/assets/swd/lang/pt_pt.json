@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Durante a transferência",
   "swd.screen.config.chunk_map_mode.always": "Sempre",
   "swd.tooltip.chunk_map.1": "Define se um mapa mostra que chunks à volta do jogador",
-  "swd.tooltip.chunk_map.2": "estão guardados na pasta de transferências, incluindo transferências anteriores."
+  "swd.tooltip.chunk_map.2": "estão guardados na pasta de transferências, incluindo transferências anteriores.",
+  "swd.status.low_disk_space": "Pouco espaço em disco: restam apenas %s MB livres"
 }

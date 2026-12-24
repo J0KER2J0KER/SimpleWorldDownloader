@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Beim Download",
   "swd.screen.config.chunk_map_mode.always": "Immer",
   "swd.tooltip.chunk_map.1": "Stöid ei, ob a Koatn zeigt, wöiche Chunks rund um an Spüla",
-  "swd.tooltip.chunk_map.2": "im Download-Ordner gspeichat san, aa aus früachan Downloads."
+  "swd.tooltip.chunk_map.2": "im Download-Ordner gspeichat san, aa aus früachan Downloads.",
+  "swd.status.low_disk_space": "Wenig Speicherplatz: nur no %s MB frei"
 }

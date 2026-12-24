@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Deskargatzen den bitartean",
   "swd.screen.config.chunk_map_mode.always": "Beti",
   "swd.tooltip.chunk_map.1": "Ezarri mapa batek jokalariaren inguruko zein chunk",
-  "swd.tooltip.chunk_map.2": "deskarga karpetan gordeta dauden erakutsiko duen, aurreko deskargak barne."
+  "swd.tooltip.chunk_map.2": "deskarga karpetan gordeta dauden erakutsiko duen, aurreko deskargak barne.",
+  "swd.status.low_disk_space": "Leku gutxi diskoan: %s MB libre baino ez dira geratzen"
 }

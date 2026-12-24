@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Tijekom preuzimanja",
   "swd.screen.config.chunk_map_mode.always": "Uvijek",
   "swd.tooltip.chunk_map.1": "Postavite prikazuje li karta koji su chunkovi oko igrača",
-  "swd.tooltip.chunk_map.2": "spremljeni u mapi za preuzimanje, uključujući ranija preuzimanja."
+  "swd.tooltip.chunk_map.2": "spremljeni u mapi za preuzimanje, uključujući ranija preuzimanja.",
+  "swd.status.low_disk_space": "Malo slobodnog prostora na disku: preostalo je samo %s MB"
 }

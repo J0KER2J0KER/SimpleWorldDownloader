@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Beim Eroflueden",
   "swd.screen.config.chunk_map_mode.always": "Ëmmer",
   "swd.tooltip.chunk_map.1": "Stëll an, ob eng Kaart weist, wéi eng Chunks ronderëm de Spiller",
-  "swd.tooltip.chunk_map.2": "am Download-Ordner gespäichert sinn, och aus fréiere Downloads."
+  "swd.tooltip.chunk_map.2": "am Download-Ordner gespäichert sinn, och aus fréiere Downloads.",
+  "swd.status.low_disk_space": "Wéineg Plaz op der Disk: just nach %s MB fräi"
 }

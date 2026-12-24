@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "下載時",
   "swd.screen.config.chunk_map_mode.always": "總是",
   "swd.tooltip.chunk_map.1": "設定係咪用此地圖顯示玩家周圍邊啲區塊",
-  "swd.tooltip.chunk_map.2": "已經儲存喺下載資料夾入面，包括之前嘅下載。"
+  "swd.tooltip.chunk_map.2": "已經儲存喺下載資料夾入面，包括之前嘅下載。",
+  "swd.status.low_disk_space": "磁碟空間不足：僅剩 %s MB 可用"
 }

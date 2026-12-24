@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Durant lo telecargament",
   "swd.screen.config.chunk_map_mode.always": "Totjorn",
   "swd.tooltip.chunk_map.1": "Regla se una mapa mòstra quins chunks a l'entorn del jogaire",
-  "swd.tooltip.chunk_map.2": "son enregistrats dins lo dossièr de telecargament, tanben dels telecargaments anteriors."
+  "swd.tooltip.chunk_map.2": "son enregistrats dins lo dossièr de telecargament, tanben dels telecargaments anteriors.",
+  "swd.status.low_disk_space": "Pauc d'espaci sul disc: solament %s MB liures"
 }

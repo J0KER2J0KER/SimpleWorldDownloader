@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "During download",
   "swd.screen.config.chunk_map_mode.always": "Ever",
   "swd.tooltip.chunk_map.1": "Set whether a chart showeth which chunks about the traveller",
-  "swd.tooltip.chunk_map.2": "are kept in the download folder, even from former downloads."
+  "swd.tooltip.chunk_map.2": "are kept in the download folder, even from former downloads.",
+  "swd.status.low_disk_space": "Alack, scant disk space: only %s MB remain free"
 }

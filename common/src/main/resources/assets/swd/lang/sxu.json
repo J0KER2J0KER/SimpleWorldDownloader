@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Beim Download",
   "swd.screen.config.chunk_map_mode.always": "Immer",
   "swd.tooltip.chunk_map.1": "Stell ei, ob e Karte zoigt, wölche Chunks rings um de Schbieler",
-  "swd.tooltip.chunk_map.2": "im Download-Ordnor jespeichert sind, ooch aus frühern Downloads."
+  "swd.tooltip.chunk_map.2": "im Download-Ordnor jespeichert sind, ooch aus frühern Downloads.",
+  "swd.status.low_disk_space": "Wenig Speicherplatz: nur noch %s MB frei"
 }

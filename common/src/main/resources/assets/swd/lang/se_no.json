@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Viežžamillet",
   "swd.screen.config.chunk_map_mode.always": "Daimos",
   "swd.tooltip.chunk_map.1": "Heaitta čájehago kárta makkár chunkat spilári birra",
-  "swd.tooltip.chunk_map.2": "leat vurkejuvvon viežžanmappii, maiddái ovddit viežžamiin."
+  "swd.tooltip.chunk_map.2": "leat vurkejuvvon viežžanmappii, maiddái ovddit viežžamiin.",
+  "swd.status.low_disk_space": "Unna báiki diskas: dušše %s MB báhcá"
 }

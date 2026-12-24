@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Durante a descarga",
   "swd.screen.config.chunk_map_mode.always": "Sempre",
   "swd.tooltip.chunk_map.1": "Establece se un mapa mostra que chunks arredor do xogador",
-  "swd.tooltip.chunk_map.2": "están gardados no cartafol de descargas, tamén de descargas anteriores."
+  "swd.tooltip.chunk_map.2": "están gardados no cartafol de descargas, tamén de descargas anteriores.",
+  "swd.status.low_disk_space": "Pouco espazo no disco: só quedan %s MB libres"
 }

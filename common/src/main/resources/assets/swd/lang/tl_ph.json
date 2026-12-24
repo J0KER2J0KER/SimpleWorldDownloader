@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Habang nagda-download",
   "swd.screen.config.chunk_map_mode.always": "Palagi",
   "swd.tooltip.chunk_map.1": "Itakda kung ang isang mapa ay nagpapakita kung aling mga chunk sa paligid ng manlalaro",
-  "swd.tooltip.chunk_map.2": "ay naka-save sa download folder, kasama ang mga naunang download."
+  "swd.tooltip.chunk_map.2": "ay naka-save sa download folder, kasama ang mga naunang download.",
+  "swd.status.low_disk_space": "Mababa ang espasyo sa disk: %s MB na lang ang libre"
 }

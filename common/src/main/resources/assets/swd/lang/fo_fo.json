@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Undir niðurhaling",
   "swd.screen.config.chunk_map_mode.always": "Altíð",
   "swd.tooltip.chunk_map.1": "Set, um eitt kort vísir hvørjir chunks kring spælaran",
-  "swd.tooltip.chunk_map.2": "eru goymdir í niðurhalingsmappuni, eisini frá fyrri niðurhalingum."
+  "swd.tooltip.chunk_map.2": "eru goymdir í niðurhalingsmappuni, eisini frá fyrri niðurhalingum.",
+  "swd.status.low_disk_space": "Lítið pláss á diski: bert %s MB eftir"
 }

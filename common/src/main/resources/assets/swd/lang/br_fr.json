@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "E-pad an telechargadenn",
   "swd.screen.config.chunk_map_mode.always": "Atav",
   "swd.tooltip.chunk_map.1": "Dibab hag ur gartenn a ziskouez pe chunk tro-dro d'an c'hoarier",
-  "swd.tooltip.chunk_map.2": "a zo enrollet en teul telechariañ, e-barzh an telechargadennoù kent ivez."
+  "swd.tooltip.chunk_map.2": "a zo enrollet en teul telechariañ, e-barzh an telechargadennoù kent ivez.",
+  "swd.status.low_disk_space": "Nebez egor war ar gantenn: n'eus ket nemet %s MB digor"
 }

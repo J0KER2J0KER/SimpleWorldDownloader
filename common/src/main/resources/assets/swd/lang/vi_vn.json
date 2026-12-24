@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Khi tải xuống",
   "swd.screen.config.chunk_map_mode.always": "Luôn bật",
   "swd.tooltip.chunk_map.1": "Đặt xem bản đồ có hiển thị những chunk nào quanh người chơi",
-  "swd.tooltip.chunk_map.2": "được lưu trong thư mục tải xuống hay không, kể cả các lần tải trước."
+  "swd.tooltip.chunk_map.2": "được lưu trong thư mục tải xuống hay không, kể cả các lần tải trước.",
+  "swd.status.low_disk_space": "Dung lượng đĩa thấp: chỉ còn %s MB trống"
 }

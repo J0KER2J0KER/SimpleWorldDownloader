@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Semasa memuat turun",
   "swd.screen.config.chunk_map_mode.always": "Sentiasa",
   "swd.tooltip.chunk_map.1": "Tetapkan sama ada peta menunjukkan chunk yang berada di sekeliling pemain",
-  "swd.tooltip.chunk_map.2": "disimpan dalam folder muat turun, termasuk muat turun terdahulu."
+  "swd.tooltip.chunk_map.2": "disimpan dalam folder muat turun, termasuk muat turun terdahulu.",
+  "swd.status.low_disk_space": "Ruang cakera rendah: hanya %s MB tinggal"
 }

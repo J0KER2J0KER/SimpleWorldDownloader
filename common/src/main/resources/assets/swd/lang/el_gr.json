@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Κατά τη λήψη",
   "swd.screen.config.chunk_map_mode.always": "Πάντα",
   "swd.tooltip.chunk_map.1": "Ορίστε αν ένας χάρτης δείχνει ποια chunks γύρω από τον παίκτη",
-  "swd.tooltip.chunk_map.2": "είναι αποθηκευμένα στον φάκελο λήψης, συμπεριλαμβανομένων παλαιότερων λήψεων."
+  "swd.tooltip.chunk_map.2": "είναι αποθηκευμένα στον φάκελο λήψης, συμπεριλαμβανομένων παλαιότερων λήψεων.",
+  "swd.status.low_disk_space": "Λίγος χώρος στον δίσκο: απομένουν μόνο %s MB"
 }

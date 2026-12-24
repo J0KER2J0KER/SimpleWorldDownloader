@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Dum descharjo",
   "swd.screen.config.chunk_map_mode.always": "Sempre",
   "swd.tooltip.chunk_map.1": "Establisez ka mapo montras qui chunki cirkum la ludanto",
-  "swd.tooltip.chunk_map.2": "esas konservata en la descharjo-dosiero, inkluzite pli frua descharji."
+  "swd.tooltip.chunk_map.2": "esas konservata en la descharjo-dosiero, inkluzite pli frua descharji.",
+  "swd.status.low_disk_space": "Mika diskospaco: nur %s MB restas"
 }

@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "При изтегляне",
   "swd.screen.config.chunk_map_mode.always": "Винаги",
   "swd.tooltip.chunk_map.1": "Задава дали карта показва кои чънкове около играча",
-  "swd.tooltip.chunk_map.2": "са запазени в папката за изтегляне, включително от предишни изтегляния."
+  "swd.tooltip.chunk_map.2": "са запазени в папката за изтегляне, включително от предишни изтегляния.",
+  "swd.status.low_disk_space": "Малко свободно място на диска: остават само %s МБ"
 }

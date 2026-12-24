@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Under nedlasting",
   "swd.screen.config.chunk_map_mode.always": "Alltid",
   "swd.tooltip.chunk_map.1": "Angi om et kart viser hvilke chunks rundt spilleren",
-  "swd.tooltip.chunk_map.2": "som er lagret i nedlastingsmappen, også fra tidligere nedlastinger."
+  "swd.tooltip.chunk_map.2": "som er lagret i nedlastingsmappen, også fra tidligere nedlastinger.",
+  "swd.status.low_disk_space": "Lite ledig diskplass: bare %s MB igjen"
 }

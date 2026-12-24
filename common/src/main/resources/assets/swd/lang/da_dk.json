@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Under download",
   "swd.screen.config.chunk_map_mode.always": "Altid",
   "swd.tooltip.chunk_map.1": "Indstil om et kort viser, hvilke chunks omkring spilleren",
-  "swd.tooltip.chunk_map.2": "der er gemt i downloadmappen, også fra tidligere downloads."
+  "swd.tooltip.chunk_map.2": "der er gemt i downloadmappen, også fra tidligere downloads.",
+  "swd.status.low_disk_space": "Lidt ledig diskplads: kun %s MB tilbage"
 }

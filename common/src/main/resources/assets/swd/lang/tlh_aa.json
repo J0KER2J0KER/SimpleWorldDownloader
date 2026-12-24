@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "lI' Download",
   "swd.screen.config.chunk_map_mode.always": "reH",
   "swd.tooltip.chunk_map.1": "yIchoH chunk 'och 'e' 'agh chunk potlh De'",
-  "swd.tooltip.chunk_map.2": "pol download pa', latlh potlh je."
+  "swd.tooltip.chunk_map.2": "pol download pa', latlh potlh je.",
+  "swd.status.low_disk_space": "'ay' loS: %s MB neH tu'lu'"
 }

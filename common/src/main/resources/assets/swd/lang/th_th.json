@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "ระหว่างดาวน์โหลด",
   "swd.screen.config.chunk_map_mode.always": "เสมอ",
   "swd.tooltip.chunk_map.1": "กำหนดว่าแผนที่จะแสดงชังก์ใดบ้างรอบผู้เล่น",
-  "swd.tooltip.chunk_map.2": "ที่บันทึกอยู่ในโฟลเดอร์ดาวน์โหลด รวมถึงการดาวน์โหลดก่อนหน้า"
+  "swd.tooltip.chunk_map.2": "ที่บันทึกอยู่ในโฟลเดอร์ดาวน์โหลด รวมถึงการดาวน์โหลดก่อนหน้า",
+  "swd.status.low_disk_space": "พื้นที่ดิสก์เหลือน้อย: เหลือเพียง %s MB"
 }

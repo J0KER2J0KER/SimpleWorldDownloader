@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Lakoko igbasilẹ",
   "swd.screen.config.chunk_map_mode.always": "Nigbagbogbo",
   "swd.tooltip.chunk_map.1": "Ṣeto boya maapu fi hàn iru chunk ni ayika ẹrọ orin",
-  "swd.tooltip.chunk_map.2": "ti a fipamọ sinu folda igbasilẹ, pẹlu igbasilẹ iṣaaju."
+  "swd.tooltip.chunk_map.2": "ti a fipamọ sinu folda igbasilẹ, pẹlu igbasilẹ iṣaaju.",
+  "swd.status.low_disk_space": "Aaye disiki kere: %s MB nikan ni o ku"
 }

@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Mientres la descarga",
   "swd.screen.config.chunk_map_mode.always": "Siempres",
   "swd.tooltip.chunk_map.1": "Configura si un mapa amuesa qué chunks alredor del xugador",
-  "swd.tooltip.chunk_map.2": "tán guardaos na carpeta de descargues, tamién de descargues anteriores."
+  "swd.tooltip.chunk_map.2": "tán guardaos na carpeta de descargues, tamién de descargues anteriores.",
+  "swd.status.low_disk_space": "Poco espaciu nel discu: solo queden %s MB"
 }

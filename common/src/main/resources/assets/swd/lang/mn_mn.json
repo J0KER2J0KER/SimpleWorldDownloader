@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Татаж байх үед",
   "swd.screen.config.chunk_map_mode.always": "Үргэлж",
   "swd.tooltip.chunk_map.1": "Газрын зураг тоглогчийн эргэн тойронд ямар чанк",
-  "swd.tooltip.chunk_map.2": "татах хавтаст хадгалагдсаныг харуулахыг тохируулна, өмнөх татан авалтаас ч гэсэн."
+  "swd.tooltip.chunk_map.2": "татах хавтаст хадгалагдсаныг харуулахыг тохируулна, өмнөх татан авалтаас ч гэсэн.",
+  "swd.status.low_disk_space": "Дискний зай бага байна: ердөө %s МБ үлдсэн"
 }

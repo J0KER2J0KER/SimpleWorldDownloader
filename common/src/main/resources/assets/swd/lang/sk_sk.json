@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Počas sťahovania",
   "swd.screen.config.chunk_map_mode.always": "Vždy",
   "swd.tooltip.chunk_map.1": "Nastaví, či mapa ukazuje, ktoré chunky okolo hráča",
-  "swd.tooltip.chunk_map.2": "sú uložené v priečinku sťahovania, aj z predchádzajúcich sťahovaní."
+  "swd.tooltip.chunk_map.2": "sú uložené v priečinku sťahovania, aj z predchádzajúcich sťahovaní.",
+  "swd.status.low_disk_space": "Málo miesta na disku: zostáva len %s MB"
 }

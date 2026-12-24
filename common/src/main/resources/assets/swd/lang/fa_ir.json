@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "در حین دانلود",
   "swd.screen.config.chunk_map_mode.always": "همیشه",
   "swd.tooltip.chunk_map.1": "تعیین کنید آیا نقشه نشان دهد کدام چانک‌های اطراف بازیکن",
-  "swd.tooltip.chunk_map.2": "در پوشه دانلود ذخیره شده‌اند، از جمله دانلودهای قبلی."
+  "swd.tooltip.chunk_map.2": "در پوشه دانلود ذخیره شده‌اند، از جمله دانلودهای قبلی.",
+  "swd.status.low_disk_space": "فضای دیسک کم است: تنها %s مگابایت باقی مانده"
 }

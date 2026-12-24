@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Tydens aflaai",
   "swd.screen.config.chunk_map_mode.always": "Altyd",
   "swd.tooltip.chunk_map.1": "Stel of 'n kaart wys watter chunks rondom die speler",
-  "swd.tooltip.chunk_map.2": "in die aflaai-gids gestoor is, ook van vroeëre aflaaie."
+  "swd.tooltip.chunk_map.2": "in die aflaai-gids gestoor is, ook van vroeëre aflaaie.",
+  "swd.status.low_disk_space": "Lae skyfspasie: net %s MB oorblywende"
 }

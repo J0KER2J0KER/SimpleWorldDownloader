@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "ca lo nu kargu",
   "swd.screen.config.chunk_map_mode.always": "roroi",
   "swd.tooltip.chunk_map.1": "ko cuxna lo nu cartu cu jarco lo chunk poi sruri lo kelci",
-  "swd.tooltip.chunk_map.2": "poi se vreji ki lo kargu dinju, ji'a lo purci kargu"
+  "swd.tooltip.chunk_map.2": "poi se vreji ki lo kargu dinju, ji'a lo purci kargu",
+  "swd.status.low_disk_space": "diksku cu cmalu .i po'o %s MB cu frili"
 }

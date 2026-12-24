@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "While plunderin'",
   "swd.screen.config.chunk_map_mode.always": "Aye, always",
   "swd.tooltip.chunk_map.1": "Set whether a chart shows which chunks 'round yer scallywag",
-  "swd.tooltip.chunk_map.2": "be saved in the download hold, even from earlier voyages."
+  "swd.tooltip.chunk_map.2": "be saved in the download hold, even from earlier voyages.",
+  "swd.status.low_disk_space": "Low disk space: only %s MB free, matey!"
 }

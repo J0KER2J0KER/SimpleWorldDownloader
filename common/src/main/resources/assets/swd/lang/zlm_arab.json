@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "سماس مموات تورون",
   "swd.screen.config.chunk_map_mode.always": "سنتياسا",
   "swd.tooltip.chunk_map.1": "تتڤكن سام اد ڤتا منونجوقكن چوند مان يڠ براد د سکيليڠ ڤماءين",
-  "swd.tooltip.chunk_map.2": "دسيمڤن دالم فولدر موات تورون، ترماسوق موات تورون سبلومڽ."
+  "swd.tooltip.chunk_map.2": "دسيمڤن دالم فولدر موات تورون، ترماسوق موات تورون سبلومڽ.",
+  "swd.status.low_disk_space": "روڠ چاکرا رنداه: هاڽ %s MB تيڠݢل"
 }

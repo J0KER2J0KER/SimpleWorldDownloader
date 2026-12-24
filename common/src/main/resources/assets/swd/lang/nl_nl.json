@@ -58,5 +58,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Tijdens downloaden",
   "swd.screen.config.chunk_map_mode.always": "Altijd",
   "swd.tooltip.chunk_map.1": "Stel in of een kaart laat zien welke chunks rond de speler",
-  "swd.tooltip.chunk_map.2": "in de downloadmap zijn opgeslagen, ook van eerdere downloads."
+  "swd.tooltip.chunk_map.2": "in de downloadmap zijn opgeslagen, ook van eerdere downloads.",
+  "swd.status.low_disk_space": "Weinig schijfruimte: nog maar %s MB vrij"
 }

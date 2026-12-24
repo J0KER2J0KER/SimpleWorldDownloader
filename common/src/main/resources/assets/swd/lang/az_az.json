@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Yükləmə zamanı",
   "swd.screen.config.chunk_map_mode.always": "Həmişə",
   "swd.tooltip.chunk_map.1": "Xəritənin oyunçunun ətrafındakı hansı çunkların",
-  "swd.tooltip.chunk_map.2": "yükləmə qovluğunda saxlandığını göstərməsini təyin edir, əvvəlki yükləmələr də daxil."
+  "swd.tooltip.chunk_map.2": "yükləmə qovluğunda saxlandığını göstərməsini təyin edir, əvvəlki yükləmələr də daxil.",
+  "swd.status.low_disk_space": "Diskdə az boş yer var: yalnız %s MB qalıb"
 }

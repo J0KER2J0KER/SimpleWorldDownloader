@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "În timpul descărcării",
   "swd.screen.config.chunk_map_mode.always": "Mereu",
   "swd.tooltip.chunk_map.1": "Setează dacă o hartă arată ce chunk-uri din jurul jucătorului",
-  "swd.tooltip.chunk_map.2": "sunt salvate în folderul de descărcare, inclusiv din descărcări anterioare."
+  "swd.tooltip.chunk_map.2": "sunt salvate în folderul de descărcare, inclusiv din descărcări anterioare.",
+  "swd.status.low_disk_space": "Spațiu pe disc redus: doar %s MB liberi"
 }

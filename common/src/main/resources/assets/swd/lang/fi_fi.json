@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Latauksen aikana",
   "swd.screen.config.chunk_map_mode.always": "Aina",
   "swd.tooltip.chunk_map.1": "Aseta, näyttääkö kartta mitkä chunkit pelaajan ympärillä",
-  "swd.tooltip.chunk_map.2": "on tallennettu latauskansioon, myös aiemmista latauksista."
+  "swd.tooltip.chunk_map.2": "on tallennettu latauskansioon, myös aiemmista latauksista.",
+  "swd.status.low_disk_space": "Levytila vähissä: vain %s MB vapaana"
 }

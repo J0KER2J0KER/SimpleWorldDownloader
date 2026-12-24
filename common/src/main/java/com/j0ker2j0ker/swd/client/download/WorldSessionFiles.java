@@ -13,6 +13,9 @@ import java.nio.file.Path;
 import java.nio.file.StandardCopyOption;
 
 final class WorldSessionFiles {
+    private static final long STATUS_SUPPRESSION_MS = 5000L;
+    private static volatile long statusSuppressedUntilMs;
+
     private WorldSessionFiles() {}
 
     static void setupWorldFolder() {
@@ -102,11 +105,25 @@ final class WorldSessionFiles {
     }
 
     static void printStatus(Component msg) {
+        printStatus(msg, false);
+    }
+
+    static void printWarningStatus(Component msg) {
+        statusSuppressedUntilMs = System.currentTimeMillis() + STATUS_SUPPRESSION_MS;
+        printStatus(msg, true);
+    }
+
+    static void printStatus(Component msg, boolean force) {
+        if (!force && System.currentTimeMillis() < statusSuppressedUntilMs) return;
         switch (Swd.CONFIG.notificationMode) {
             case ACTIONBAR -> SaveManager.mc.gui.hud.setOverlayMessage(msg, false);
             case BOSSBAR -> SwdBossBar.show(msg);
             case OFF -> { /* no notification */ }
         }
+    }
+
+    static void clearStatusSuppression() {
+        statusSuppressedUntilMs = 0L;
     }
 
     static void checkPathExists(Path path) {

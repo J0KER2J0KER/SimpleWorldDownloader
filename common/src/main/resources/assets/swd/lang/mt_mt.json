@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Waqt it-tniżżil",
   "swd.screen.config.chunk_map_mode.always": "Dejjem",
   "swd.tooltip.chunk_map.1": "Issettja jekk mappa turix liema chunks madwar il-plejer",
-  "swd.tooltip.chunk_map.2": "huma salvati fil-folder tat-tniżżil, inkluż tniżżil preċedenti."
+  "swd.tooltip.chunk_map.2": "huma salvati fil-folder tat-tniżżil, inkluż tniżżil preċedenti.",
+  "swd.status.low_disk_space": "Spazju fuq id-diska fqir: fadal biss %s MB"
 }

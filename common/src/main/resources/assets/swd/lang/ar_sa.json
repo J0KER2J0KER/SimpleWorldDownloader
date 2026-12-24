@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "أثناء التنزيل",
   "swd.screen.config.chunk_map_mode.always": "دائمًا",
   "swd.tooltip.chunk_map.1": "حدد ما إذا كانت الخريطة تعرض القطع المحيطة باللاعب",
-  "swd.tooltip.chunk_map.2": "المحفوظة في مجلد التنزيل، بما في ذلك التنزيلات السابقة."
+  "swd.tooltip.chunk_map.2": "المحفوظة في مجلد التنزيل، بما في ذلك التنزيلات السابقة.",
+  "swd.status.low_disk_space": "مساحة القرص منخفضة: تبقى %s ميغابايت فقط"
 }

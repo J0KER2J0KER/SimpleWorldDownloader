@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "By downloaden",
   "swd.screen.config.chunk_map_mode.always": "Altyd",
   "swd.tooltip.chunk_map.1": "Stel yn oft in kaart sjen lit hokker chunks om de spiler",
-  "swd.tooltip.chunk_map.2": "yn de downloadmap bewarje binne, ek fan eardere downloads."
+  "swd.tooltip.chunk_map.2": "yn de downloadmap bewarje binne, ek fan eardere downloads.",
+  "swd.status.low_disk_space": "Weinig skiifromte: noch mar %s MB frij"
 }

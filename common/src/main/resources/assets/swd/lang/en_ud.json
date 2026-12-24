@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "ƃuᴉpɐoʃuʍop ǝʃᴉɥM",
   "swd.screen.config.chunk_map_mode.always": "sʎɐʍʃ∀",
   "swd.tooltip.chunk_map.1": "ɹǝʎɐʃd ǝɥʇ punoɹɐ sʞunɥɔ ɥɔᴉɥʍ sʍoɥs dɐɯ ɐ ɹǝɥʇǝɥʍ ʇǝS",
-  "swd.tooltip.chunk_map.2": "˙spɐoʃuʍop ɹǝᴉʃɹɐǝ ƃuᴉpnʃɔuᴉ ʻɹǝpʃoɟ pɐoʃuʍop ǝɥʇ uᴉ pǝʌɐs ǝɹɐ"
+  "swd.tooltip.chunk_map.2": "˙spɐoʃuʍop ɹǝᴉʃɹɐǝ ƃuᴉpnʃɔuᴉ ʻɹǝpʃoɟ pɐoʃuʍop ǝɥʇ uᴉ pǝʌɐs ǝɹɐ",
+  "swd.status.low_disk_space": "ǝǝɹɟ qW %s ʎluo :ǝɔɐds ʞsᴉp ʍo˥"
 }

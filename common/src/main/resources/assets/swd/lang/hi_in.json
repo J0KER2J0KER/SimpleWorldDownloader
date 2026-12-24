@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "डाउनलोड के दौरान",
   "swd.screen.config.chunk_map_mode.always": "हमेशा",
   "swd.tooltip.chunk_map.1": "सेट करें कि क्या मैप दिखाता है कि खिलाड़ी के आसपास कौन से चंक",
-  "swd.tooltip.chunk_map.2": "डाउनलोड फ़ोल्डर में सहेजे गए हैं, पिछले डाउनलोड सहित।"
+  "swd.tooltip.chunk_map.2": "डाउनलोड फ़ोल्डर में सहेजे गए हैं, पिछले डाउनलोड सहित।",
+  "swd.status.low_disk_space": "डिस्क स्थान कम है: केवल %s MB खाली है"
 }

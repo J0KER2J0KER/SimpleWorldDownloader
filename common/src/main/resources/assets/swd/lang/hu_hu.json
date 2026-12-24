@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Letöltés közben",
   "swd.screen.config.chunk_map_mode.always": "Mindig",
   "swd.tooltip.chunk_map.1": "Beállítja, hogy egy térkép mutatja-e, mely chunkok vannak a játékos körül",
-  "swd.tooltip.chunk_map.2": "a letöltési mappában mentve, korábbi letöltésekkel együtt."
+  "swd.tooltip.chunk_map.2": "a letöltési mappában mentve, korábbi letöltésekkel együtt.",
+  "swd.status.low_disk_space": "Kevés a szabad lemezterület: már csak %s MB maradt"
 }

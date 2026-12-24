@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Med prenašanjem",
   "swd.screen.config.chunk_map_mode.always": "Vedno",
   "swd.tooltip.chunk_map.1": "Nastavi, ali zemljevid prikazuje, kateri chunki okoli igralca",
-  "swd.tooltip.chunk_map.2": "so shranjeni v mapi prenosov, tudi iz prejšnjih prenosov."
+  "swd.tooltip.chunk_map.2": "so shranjeni v mapi prenosov, tudi iz prejšnjih prenosov.",
+  "swd.status.low_disk_space": "Malo prostora na disku: ostalo je samo %s MB"
 }

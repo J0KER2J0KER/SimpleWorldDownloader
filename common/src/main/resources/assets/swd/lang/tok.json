@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "tenpo pali",
   "swd.screen.config.chunk_map_mode.always": "tenpo ale",
   "swd.tooltip.chunk_map.1": "o pana e sona pi ma lili ni: ma lili pi poka jan",
-  "swd.tooltip.chunk_map.2": "li awen lon poki pali, kin lon pali pini."
+  "swd.tooltip.chunk_map.2": "li awen lon poki pali, kin lon pali pini.",
+  "swd.status.low_disk_space": "poki ilo li lili: %s MB taso li lon"
 }

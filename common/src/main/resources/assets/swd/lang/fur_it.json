@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Mentri si discjame",
   "swd.screen.config.chunk_map_mode.always": "Simpri",
   "swd.tooltip.chunk_map.1": "Imposte se une mape e mostre cuâi chunks ator dal zuiadôr",
-  "swd.tooltip.chunk_map.2": "a son salvâts te cartele dai discjamaments, ancje di chêi precedents."
+  "swd.tooltip.chunk_map.2": "a son salvâts te cartele dai discjamaments, ancje di chêi precedents.",
+  "swd.status.low_disk_space": "Pôc spazi libar sul disc: a restin dome %s MB"
 }

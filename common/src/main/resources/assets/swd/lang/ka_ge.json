@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "ჩამოტვირთვის დროს",
   "swd.screen.config.chunk_map_mode.always": "ყოველთვის",
   "swd.tooltip.chunk_map.1": "დააყენეთ, აჩვენებს თუ არა რუკა, რომელი ჩანკები მოთამაშის გარშემო",
-  "swd.tooltip.chunk_map.2": "შენახულია ჩამოტვირთვის საქაღალდეში, წინა ჩამოტვირთვების ჩათვლით."
+  "swd.tooltip.chunk_map.2": "შენახულია ჩამოტვირთვის საქაღალდეში, წინა ჩამოტვირთვების ჩათვლით.",
+  "swd.status.low_disk_space": "დისკზე ცოტა ადგილია: მხოლოდ %s მბ დარჩა"
 }

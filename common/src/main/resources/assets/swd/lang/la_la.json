@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Dum descenditur",
   "swd.screen.config.chunk_map_mode.always": "Semper",
   "swd.tooltip.chunk_map.1": "Constitue num tabula monstret qui chunk circa lusorem",
-  "swd.tooltip.chunk_map.2": "serventur in plica descensionis, etiam ex prioribus descensionibus."
+  "swd.tooltip.chunk_map.2": "serventur in plica descensionis, etiam ex prioribus descensionibus.",
+  "swd.status.low_disk_space": "Parum spatii in disco: tantum %s MB libera"
 }

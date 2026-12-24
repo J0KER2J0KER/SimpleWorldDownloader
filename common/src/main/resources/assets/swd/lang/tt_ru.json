@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Йөкләү вакытында",
   "swd.screen.config.chunk_map_mode.always": "Һәрвакыт",
   "swd.tooltip.chunk_map.1": "Картаның уйнаучы тирәсендәге ниндәй чанктарның",
-  "swd.tooltip.chunk_map.2": "йөкләү папкасында саклануын күрсәтүен билгеләгез, шул исәптән элекке йөкләүләрдән дә."
+  "swd.tooltip.chunk_map.2": "йөкләү папкасында саклануын күрсәтүен билгеләгез, шул исәптән элекке йөкләүләрдән дә.",
+  "swd.status.low_disk_space": "Дискта буш урын аз: бары %s МБ калды"
 }

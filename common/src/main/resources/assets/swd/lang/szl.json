@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Przi pobieraniu",
   "swd.screen.config.chunk_map_mode.always": "Zawdy",
   "swd.tooltip.chunk_map.1": "Ustaw, czy mapa pokazuje, kere chunki dookoła gracza",
-  "swd.tooltip.chunk_map.2": "sōm zapisane w folderze pobieraniŏ, tyż z wczaśniejszych pobrań."
+  "swd.tooltip.chunk_map.2": "sōm zapisane w folderze pobieraniŏ, tyż z wczaśniejszych pobrań.",
+  "swd.status.low_disk_space": "Mało placu na dysku: zostało ino %s MB"
 }

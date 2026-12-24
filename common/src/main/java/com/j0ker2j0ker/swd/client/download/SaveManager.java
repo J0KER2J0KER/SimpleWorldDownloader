@@ -84,12 +84,14 @@ public class SaveManager {
         ops = Objects.requireNonNull(mc.level).registryAccess().createSerializationContext(NbtOps.INSTANCE);
         isSaving = true;
         saveSessionId++;
+        WorldSessionFiles.clearStatusSuppression();
         SwdChunkMap.onDownloadStarted();
 
         WorldSessionFiles.determineWorldName();
         path = mc.getLevelSource().getBaseDir().resolve(name);
 
         WorldSessionFiles.setupWorldFolder();
+        DiskSpaceMonitor.start(saveSessionId);
         ScoreboardWriter.start();
         if (Swd.CONFIG.includePlayerData) {
             WorldSessionFiles.createPlayerDataFile();
@@ -119,14 +121,17 @@ public class SaveManager {
         int saveRadius = getSaveRadius();
         if (isResumingExistingWorld) {
             printStatus(Component.translatable("swd.status.resume_saving").withStyle(ChatFormatting.GREEN));
+            DiskSpaceMonitor.checkNow(saveSessionId);
             ChunkSaveCoordinator.saveChunksAround(saveRadius, true);
         } else {
             printStatus(Component.translatable("swd.status.started_saving").withStyle(ChatFormatting.GREEN));
+            DiskSpaceMonitor.checkNow(saveSessionId);
             saveChunksAround(saveRadius);
         }
     }
 
     public static void stop() {
+        DiskSpaceMonitor.stop();
         if (!isSaving) {
             SwdChunkMap.onDownloadStopped();
             return;
@@ -139,7 +144,8 @@ public class SaveManager {
         if (Swd.CONFIG.includePlayerData) {
             WorldSessionFiles.createPlayerDataFile();
         }
-        printStatus(Component.translatable("swd.status.stopped_saving").withStyle(ChatFormatting.RED));
+        WorldSessionFiles.printStatus(Component.translatable("swd.status.stopped_saving").withStyle(ChatFormatting.RED), true);
+        WorldSessionFiles.clearStatusSuppression();
 
         queuedChunks.clear();
         touchedChunks.clear();

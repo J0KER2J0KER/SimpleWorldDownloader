@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "Dum elŝuto",
   "swd.screen.config.chunk_map_mode.always": "Ĉiam",
   "swd.tooltip.chunk_map.1": "Agordas ĉu mapo montras kiuj ĉunkoj ĉirkaŭ la ludanto",
-  "swd.tooltip.chunk_map.2": "estas konservataj en la elŝuta dosierujo, inkluzive de antaŭaj elŝutoj."
+  "swd.tooltip.chunk_map.2": "estas konservataj en la elŝuta dosierujo, inkluzive de antaŭaj elŝutoj.",
+  "swd.status.low_disk_space": "Malmulte da diskospaco: nur %s MB restas"
 }

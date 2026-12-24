@@ -59,5 +59,6 @@
   "swd.screen.config.chunk_map_mode.while_downloading": "N'oge nbudata",
   "swd.screen.config.chunk_map_mode.always": "Mgbe niile",
   "swd.tooltip.chunk_map.1": "Tọọ ma mapa na-egosi chunk ndị gbara onye egwuregwu gburugburu",
-  "swd.tooltip.chunk_map.2": "ka echekwara na nchekwa nbudata, tinyere nbudata mbụ."
+  "swd.tooltip.chunk_map.2": "ka echekwara na nchekwa nbudata, tinyere nbudata mbụ.",
+  "swd.status.low_disk_space": "Obere ohere diski: naanị %s MB fọrọ"
 }
