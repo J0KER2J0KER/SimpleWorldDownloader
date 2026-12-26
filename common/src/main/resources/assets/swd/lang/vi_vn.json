@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Luôn bật",
   "swd.tooltip.chunk_map.1": "Đặt xem bản đồ có hiển thị những chunk nào quanh người chơi",
   "swd.tooltip.chunk_map.2": "được lưu trong thư mục tải xuống hay không, kể cả các lần tải trước.",
-  "swd.status.low_disk_space": "Dung lượng đĩa thấp: chỉ còn %s MB trống"
+  "swd.status.low_disk_space": "Dung lượng đĩa thấp: chỉ còn %s MB trống",
+  "swd.screen.config.label.zip_after_download": "ZIP sau khi tải xuống:",
+  "swd.tooltip.zip_after_download.1": "Tự động đóng gói thế giới đã lưu thành ZIP",
+  "swd.tooltip.zip_after_download.2": "khi việc lưu dừng lại và cho phép chia sẻ từ cửa sổ bật lên.",
+  "swd.button.share_last_world": "Chia sẻ thế giới gần nhất",
+  "swd.zip.title": "ZIP thế giới",
+  "swd.zip.status.packing": "Đang đóng gói thế giới thành ZIP...",
+  "swd.zip.status.ready": "ZIP đã sẵn sàng.",
+  "swd.zip.status.error": "Đóng gói thất bại: %s",
+  "swd.zip.button.share": "Chia sẻ",
+  "swd.zip.share.copying": "Đang chia sẻ ZIP...",
+  "swd.zip.share.success": "Đã chia sẻ ZIP đến: %s",
+  "swd.zip.share.error": "Không thể chia sẻ ZIP: %s\nVị trí ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Không hỏi lại"
 }

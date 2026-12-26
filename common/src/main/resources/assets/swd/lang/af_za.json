@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Altyd",
   "swd.tooltip.chunk_map.1": "Stel of 'n kaart wys watter chunks rondom die speler",
   "swd.tooltip.chunk_map.2": "in die aflaai-gids gestoor is, ook van vroeëre aflaaie.",
-  "swd.status.low_disk_space": "Lae skyfspasie: net %s MB oorblywende"
+  "swd.status.low_disk_space": "Lae skyfspasie: net %s MB oorblywende",
+  "swd.screen.config.label.zip_after_download": "ZIP na aflaai:",
+  "swd.tooltip.zip_after_download.1": "Pak die gestoorde wêreld outomaties in 'n ZIP",
+  "swd.tooltip.zip_after_download.2": "wanneer stoor stop en laat dit vanaf 'n opspringvenster deel.",
+  "swd.button.share_last_world": "Deel laaste wêreld",
+  "swd.zip.title": "Wêreld-ZIP",
+  "swd.zip.status.packing": "Wêreld word in ZIP gepak...",
+  "swd.zip.status.ready": "ZIP is gereed.",
+  "swd.zip.status.error": "Pak het misluk: %s",
+  "swd.zip.button.share": "Deel",
+  "swd.zip.share.copying": "ZIP word gedeel...",
+  "swd.zip.share.success": "ZIP gedeel na: %s",
+  "swd.zip.share.error": "Kon nie ZIP deel nie: %s\nZIP-ligging: %s",
+  "swd.zip.checkbox.dont_ask_again": "Moet nie weer vra nie"
 }

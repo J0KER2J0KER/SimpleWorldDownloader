@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Секогаш",
   "swd.tooltip.chunk_map.1": "Поставете дали картата покажува кои чанкови околу играчот",
   "swd.tooltip.chunk_map.2": "се зачувани во папката за преземање, вклучително претходните преземања.",
-  "swd.status.low_disk_space": "Малку слободен простор на дискот: останаа само %s МБ"
+  "swd.status.low_disk_space": "Малку слободен простор на дискот: останаа само %s МБ",
+  "swd.screen.config.label.zip_after_download": "ZIP по преземање:",
+  "swd.tooltip.zip_after_download.1": "Автоматски спакувај го зачуваниот свет во ZIP",
+  "swd.tooltip.zip_after_download.2": "кога зачувувањето запира и овозможи споделување од скок-прозорец.",
+  "swd.button.share_last_world": "Сподели последен свет",
+  "swd.zip.title": "ZIP на светот",
+  "swd.zip.status.packing": "Светот се пакува во ZIP...",
+  "swd.zip.status.ready": "ZIP е подготвен.",
+  "swd.zip.status.error": "Пакувањето не успеа: %s",
+  "swd.zip.button.share": "Сподели",
+  "swd.zip.share.copying": "ZIP се споделува...",
+  "swd.zip.share.success": "ZIP е споделен во: %s",
+  "swd.zip.share.error": "Не можеше да се сподели ZIP: %s\nЛокација на ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Не прашај повторно"
 }

@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Aye, always",
   "swd.tooltip.chunk_map.1": "Set whether a chart shows which chunks 'round yer scallywag",
   "swd.tooltip.chunk_map.2": "be saved in the download hold, even from earlier voyages.",
-  "swd.status.low_disk_space": "Low disk space: only %s MB free, matey!"
+  "swd.status.low_disk_space": "Low disk space: only %s MB free, matey!",
+  "swd.screen.config.label.zip_after_download": "ZIP after plunderin':",
+  "swd.tooltip.zip_after_download.1": "Pack yer plundered world into a ZIP by itself",
+  "swd.tooltip.zip_after_download.2": "when savin' stops, so ye can share it from a pop-up.",
+  "swd.button.share_last_world": "Share yer last world",
+  "swd.zip.title": "World ZIP",
+  "swd.zip.status.packing": "Packin' the world into a ZIP...",
+  "swd.zip.status.ready": "The ZIP be ready.",
+  "swd.zip.status.error": "Packin' failed: %s",
+  "swd.zip.button.share": "Share",
+  "swd.zip.share.copying": "Sharin' the ZIP...",
+  "swd.zip.share.success": "ZIP shared to: %s",
+  "swd.zip.share.error": "Couldn't share the ZIP: %s\nZIP location: %s",
+  "swd.zip.checkbox.dont_ask_again": "Don't be askin' again"
 }

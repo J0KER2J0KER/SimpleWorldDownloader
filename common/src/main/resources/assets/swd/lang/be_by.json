@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Заўсёды",
   "swd.tooltip.chunk_map.1": "Задае, ці паказвае карта, якія чанкі вакол гульца",
   "swd.tooltip.chunk_map.2": "захаваны ў папцы загрузак, у тым ліку з папярэдніх загрузак.",
-  "swd.status.low_disk_space": "Мала месца на дыску: засталося толькі %s МБ"
+  "swd.status.low_disk_space": "Мала месца на дыску: засталося толькі %s МБ",
+  "swd.screen.config.label.zip_after_download": "ZIP пасля загрузкі:",
+  "swd.tooltip.zip_after_download.1": "Аўтаматычна спакаваць захаваны свет у ZIP",
+  "swd.tooltip.zip_after_download.2": "пасля завяршэння захавання і дазволіць дзяліцца ім з усплывальнага акна.",
+  "swd.button.share_last_world": "Падзяліцца апошнім светам",
+  "swd.zip.title": "ZIP свету",
+  "swd.zip.status.packing": "Свет пакуецца ў ZIP...",
+  "swd.zip.status.ready": "ZIP гатовы.",
+  "swd.zip.status.error": "Пакаванне не ўдалося: %s",
+  "swd.zip.button.share": "Падзяліцца",
+  "swd.zip.share.copying": "ZIP перадаецца...",
+  "swd.zip.share.success": "ZIP перададзены ў: %s",
+  "swd.zip.share.error": "Не ўдалося перадаць ZIP: %s\nРазмяшчэнне ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Больш не пытацца"
 }

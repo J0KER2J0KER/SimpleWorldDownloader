@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Bob amser",
   "swd.tooltip.chunk_map.1": "Gosod a yw map yn dangos pa chunk o gwmpas y chwaraewr",
   "swd.tooltip.chunk_map.2": "sy'n cael eu cadw yn y ffolder lawrlwytho, gan gynnwys lawrlwythiadau blaenorol.",
-  "swd.status.low_disk_space": "Ychydig o le ar y disg: dim ond %s MB ar ôl"
+  "swd.status.low_disk_space": "Ychydig o le ar y disg: dim ond %s MB ar ôl",
+  "swd.screen.config.label.zip_after_download": "ZIP ar ôl lawrlwytho:",
+  "swd.tooltip.zip_after_download.1": "Pecynnu'r byd a gedwir yn awtomatig yn ZIP",
+  "swd.tooltip.zip_after_download.2": "pan fydd cadw'n dod i ben a chaniatáu ei rannu o ffenestr naid.",
+  "swd.button.share_last_world": "Rhannu'r byd diwethaf",
+  "swd.zip.title": "ZIP y byd",
+  "swd.zip.status.packing": "Yn pecynnu'r byd yn ZIP...",
+  "swd.zip.status.ready": "Mae'r ZIP yn barod.",
+  "swd.zip.status.error": "Methodd pecynnu: %s",
+  "swd.zip.button.share": "Rhannu",
+  "swd.zip.share.copying": "Yn rhannu ZIP...",
+  "swd.zip.share.success": "Rhannwyd ZIP i: %s",
+  "swd.zip.share.error": "Methu rhannu ZIP: %s\nLleoliad ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Peidio â gofyn eto"
 }

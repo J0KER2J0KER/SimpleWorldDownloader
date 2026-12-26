@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "reH",
   "swd.tooltip.chunk_map.1": "yIchoH chunk 'och 'e' 'agh chunk potlh De'",
   "swd.tooltip.chunk_map.2": "pol download pa', latlh potlh je.",
-  "swd.status.low_disk_space": "'ay' loS: %s MB neH tu'lu'"
+  "swd.status.low_disk_space": "'ay' loS: %s MB neH tu'lu'",
+  "swd.screen.config.label.zip_after_download": "ZIP tlhoch ral:",
+  "swd.tooltip.zip_after_download.1": "qo' buqta' 'ej ZIPDaq pol",
+  "swd.tooltip.zip_after_download.2": "polmeH mevDI' 'ej pop-upvo' parHa'ghach chaw'",
+  "swd.button.share_last_world": "qo' Qav parHa'",
+  "swd.zip.title": "qo' ZIP",
+  "swd.zip.status.packing": "qo' ZIPDaq poltaH...",
+  "swd.zip.status.ready": "ZIP rar.",
+  "swd.zip.status.error": "pol DI' rurgh: %s",
+  "swd.zip.button.share": "parHa'",
+  "swd.zip.share.copying": "ZIP parHa'taH...",
+  "swd.zip.share.success": "ZIP parHa'lu': %s",
+  "swd.zip.share.error": "ZIP parHa'laHbe': %s\nZIP Daq: %s",
+  "swd.zip.checkbox.dont_ask_again": "yItlhobqa'Qo'"
 }

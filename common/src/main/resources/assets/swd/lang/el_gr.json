@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Πάντα",
   "swd.tooltip.chunk_map.1": "Ορίστε αν ένας χάρτης δείχνει ποια chunks γύρω από τον παίκτη",
   "swd.tooltip.chunk_map.2": "είναι αποθηκευμένα στον φάκελο λήψης, συμπεριλαμβανομένων παλαιότερων λήψεων.",
-  "swd.status.low_disk_space": "Λίγος χώρος στον δίσκο: απομένουν μόνο %s MB"
+  "swd.status.low_disk_space": "Λίγος χώρος στον δίσκο: απομένουν μόνο %s MB",
+  "swd.screen.config.label.zip_after_download": "ZIP μετά τη λήψη:",
+  "swd.tooltip.zip_after_download.1": "Αυτόματη συμπίεση του αποθηκευμένου κόσμου σε ZIP",
+  "swd.tooltip.zip_after_download.2": "όταν σταματήσει η αποθήκευση και κοινοποίησή του από αναδυόμενο παράθυρο.",
+  "swd.button.share_last_world": "Κοινοποίηση τελευταίου κόσμου",
+  "swd.zip.title": "ZIP κόσμου",
+  "swd.zip.status.packing": "Συμπίεση κόσμου σε ZIP...",
+  "swd.zip.status.ready": "Το ZIP είναι έτοιμο.",
+  "swd.zip.status.error": "Η συμπίεση απέτυχε: %s",
+  "swd.zip.button.share": "Κοινοποίηση",
+  "swd.zip.share.copying": "Κοινοποίηση ZIP...",
+  "swd.zip.share.success": "Το ZIP κοινοποιήθηκε στο: %s",
+  "swd.zip.share.error": "Αδυναμία κοινοποίησης ZIP: %s\nΘέση ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Μη ρωτάτε ξανά"
 }

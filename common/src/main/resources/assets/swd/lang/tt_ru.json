@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Һәрвакыт",
   "swd.tooltip.chunk_map.1": "Картаның уйнаучы тирәсендәге ниндәй чанктарның",
   "swd.tooltip.chunk_map.2": "йөкләү папкасында саклануын күрсәтүен билгеләгез, шул исәптән элекке йөкләүләрдән дә.",
-  "swd.status.low_disk_space": "Дискта буш урын аз: бары %s МБ калды"
+  "swd.status.low_disk_space": "Дискта буш урын аз: бары %s МБ калды",
+  "swd.screen.config.label.zip_after_download": "Йөкләүдән соң ZIP:",
+  "swd.tooltip.zip_after_download.1": "Сакланган дөньяны автоматик рәвештә ZIP-ка төрү",
+  "swd.tooltip.zip_after_download.2": "саклау туктагач һәм аны калкыма тәрәзәдән уртаклашуга рөхсәт итү.",
+  "swd.button.share_last_world": "Соңгы дөнья белән уртаклашу",
+  "swd.zip.title": "Дөнья ZIP-ы",
+  "swd.zip.status.packing": "Дөнья ZIP-ка төрле...",
+  "swd.zip.status.ready": "ZIP әзер.",
+  "swd.zip.status.error": "Төрү уңышсыз: %s",
+  "swd.zip.button.share": "Уртаклашу",
+  "swd.zip.share.copying": "ZIP уртаклашыла...",
+  "swd.zip.share.success": "ZIP монда уртаклашылды: %s",
+  "swd.zip.share.error": "ZIP уртаклашып булмады: %s\nZIP урнашкан урын: %s",
+  "swd.zip.checkbox.dont_ask_again": "Бүтән сорама"
 }

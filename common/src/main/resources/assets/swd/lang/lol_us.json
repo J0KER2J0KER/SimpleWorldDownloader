@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "ALWAYZ",
   "swd.tooltip.chunk_map.1": "CHOOS IF A MAPP SHOWZ WICH CHUNKZ AROUND TEH PLAYER",
   "swd.tooltip.chunk_map.2": "IZ SAEVED IN TEH DOWNLOAD FOLDUR, INKLUDING OLD DOWNLOADZ.",
-  "swd.status.low_disk_space": "LOW DISK SPACE: ONLEE %s MB FRREE"
+  "swd.status.low_disk_space": "LOW DISK SPACE: ONLEE %s MB FRREE",
+  "swd.screen.config.label.zip_after_download": "ZIP AFTER DOWNLOAD:",
+  "swd.tooltip.zip_after_download.1": "AUTOMATIKLY PACK TEH SAVD WURLD IN2 A ZIP",
+  "swd.tooltip.zip_after_download.2": "WEN SAVIN STOPS N ALLOW SHARIN IT FRUM A POP-UP.",
+  "swd.button.share_last_world": "SHARE LAST WURLD",
+  "swd.zip.title": "WURLD ZIP",
+  "swd.zip.status.packing": "PACKIN WURLD IN2 ZIP...",
+  "swd.zip.status.ready": "ZIP IZ READY.",
+  "swd.zip.status.error": "PACKIN FAILED: %s",
+  "swd.zip.button.share": "SHARE",
+  "swd.zip.share.copying": "SHARIN ZIP...",
+  "swd.zip.share.success": "SHARD ZIP 2: %s",
+  "swd.zip.share.error": "COULD NOT SHARE ZIP: %s\nZIP LOCASHUN: %s",
+  "swd.zip.checkbox.dont_ask_again": "DONT ASK AGIN"
 }

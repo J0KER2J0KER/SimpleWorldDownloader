@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "همیشه",
   "swd.tooltip.chunk_map.1": "تعیین کنید آیا نقشه نشان دهد کدام چانک‌های اطراف بازیکن",
   "swd.tooltip.chunk_map.2": "در پوشه دانلود ذخیره شده‌اند، از جمله دانلودهای قبلی.",
-  "swd.status.low_disk_space": "فضای دیسک کم است: تنها %s مگابایت باقی مانده"
+  "swd.status.low_disk_space": "فضای دیسک کم است: تنها %s مگابایت باقی مانده",
+  "swd.screen.config.label.zip_after_download": "ZIP پس از دانلود:",
+  "swd.tooltip.zip_after_download.1": "بسته‌بندی خودکار دنیای ذخیره‌شده در ZIP",
+  "swd.tooltip.zip_after_download.2": "هنگام پایان ذخیره‌سازی و اجازه اشتراک‌گذاری از پنجره بازشو.",
+  "swd.button.share_last_world": "اشتراک آخرین دنیا",
+  "swd.zip.title": "ZIP دنیا",
+  "swd.zip.status.packing": "در حال بسته‌بندی دنیا در ZIP...",
+  "swd.zip.status.ready": "ZIP آماده است.",
+  "swd.zip.status.error": "بسته‌بندی ناموفق بود: %s",
+  "swd.zip.button.share": "اشتراک",
+  "swd.zip.share.copying": "در حال اشتراک ZIP...",
+  "swd.zip.share.success": "ZIP به اینجا اشتراک شد: %s",
+  "swd.zip.share.error": "امکان اشتراک ZIP نبود: %s\nمکان ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "دیگر نپرس"
 }

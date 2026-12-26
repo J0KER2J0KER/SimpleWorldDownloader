@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Semper",
   "swd.tooltip.chunk_map.1": "Constitue num tabula monstret qui chunk circa lusorem",
   "swd.tooltip.chunk_map.2": "serventur in plica descensionis, etiam ex prioribus descensionibus.",
-  "swd.status.low_disk_space": "Parum spatii in disco: tantum %s MB libera"
+  "swd.status.low_disk_space": "Parum spatii in disco: tantum %s MB libera",
+  "swd.screen.config.label.zip_after_download": "ZIP post decessionem:",
+  "swd.tooltip.zip_after_download.1": "Mundum servatum automatice in ZIP compingere",
+  "swd.tooltip.zip_after_download.2": "cum servatio cessat et miscere ex pop-up concedere.",
+  "swd.button.share_last_world": "Mundum ultimum miscere",
+  "swd.zip.title": "ZIP mundi",
+  "swd.zip.status.packing": "Mundus in ZIP compingitur...",
+  "swd.zip.status.ready": "ZIP paratum est.",
+  "swd.zip.status.error": "Compingere defecit: %s",
+  "swd.zip.button.share": "Miscere",
+  "swd.zip.share.copying": "ZIP miscetur...",
+  "swd.zip.share.success": "ZIP mistum ad: %s",
+  "swd.zip.share.error": "ZIP miscere non potuit: %s\nLocus ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Noli iterum quaerere"
 }

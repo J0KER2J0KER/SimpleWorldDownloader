@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Altid",
   "swd.tooltip.chunk_map.1": "Indstil om et kort viser, hvilke chunks omkring spilleren",
   "swd.tooltip.chunk_map.2": "der er gemt i downloadmappen, også fra tidligere downloads.",
-  "swd.status.low_disk_space": "Lidt ledig diskplads: kun %s MB tilbage"
+  "swd.status.low_disk_space": "Lidt ledig diskplads: kun %s MB tilbage",
+  "swd.screen.config.label.zip_after_download": "ZIP efter download:",
+  "swd.tooltip.zip_after_download.1": "Pak den gemte verden automatisk i en ZIP",
+  "swd.tooltip.zip_after_download.2": "når gemningen stopper, og gør det muligt at dele den fra en pop-up.",
+  "swd.button.share_last_world": "Del seneste verden",
+  "swd.zip.title": "Verdens-ZIP",
+  "swd.zip.status.packing": "Pakker verden i ZIP...",
+  "swd.zip.status.ready": "ZIP er klar.",
+  "swd.zip.status.error": "Pakning mislykkedes: %s",
+  "swd.zip.button.share": "Del",
+  "swd.zip.share.copying": "Deler ZIP...",
+  "swd.zip.share.success": "ZIP delt til: %s",
+  "swd.zip.share.error": "Kunne ikke dele ZIP: %s\nZIP-placering: %s",
+  "swd.zip.checkbox.dont_ask_again": "Spørg ikke igen"
 }

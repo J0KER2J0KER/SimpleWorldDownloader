@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "เสมอ",
   "swd.tooltip.chunk_map.1": "กำหนดว่าแผนที่จะแสดงชังก์ใดบ้างรอบผู้เล่น",
   "swd.tooltip.chunk_map.2": "ที่บันทึกอยู่ในโฟลเดอร์ดาวน์โหลด รวมถึงการดาวน์โหลดก่อนหน้า",
-  "swd.status.low_disk_space": "พื้นที่ดิสก์เหลือน้อย: เหลือเพียง %s MB"
+  "swd.status.low_disk_space": "พื้นที่ดิสก์เหลือน้อย: เหลือเพียง %s MB",
+  "swd.screen.config.label.zip_after_download": "ZIP หลังดาวน์โหลด:",
+  "swd.tooltip.zip_after_download.1": "บีบอัดโลกที่บันทึกไว้เป็น ZIP โดยอัตโนมัติ",
+  "swd.tooltip.zip_after_download.2": "เมื่อการบันทึกหยุดลง และอนุญาตให้แชร์จากป๊อปอัป",
+  "swd.button.share_last_world": "แชร์โลกล่าสุด",
+  "swd.zip.title": "ZIP ของโลก",
+  "swd.zip.status.packing": "กำลังบีบอัดโลกเป็น ZIP...",
+  "swd.zip.status.ready": "ZIP พร้อมแล้ว",
+  "swd.zip.status.error": "บีบอัดไม่สำเร็จ: %s",
+  "swd.zip.button.share": "แชร์",
+  "swd.zip.share.copying": "กำลังแชร์ ZIP...",
+  "swd.zip.share.success": "แชร์ ZIP ไปที่: %s",
+  "swd.zip.share.error": "ไม่สามารถแชร์ ZIP ได้: %s\nตำแหน่ง ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "ไม่ต้องถามอีก"
 }

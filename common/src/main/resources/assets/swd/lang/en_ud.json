@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "sʎɐʍʃ∀",
   "swd.tooltip.chunk_map.1": "ɹǝʎɐʃd ǝɥʇ punoɹɐ sʞunɥɔ ɥɔᴉɥʍ sʍoɥs dɐɯ ɐ ɹǝɥʇǝɥʍ ʇǝS",
   "swd.tooltip.chunk_map.2": "˙spɐoʃuʍop ɹǝᴉʃɹɐǝ ƃuᴉpnʃɔuᴉ ʻɹǝpʃoɟ pɐoʃuʍop ǝɥʇ uᴉ pǝʌɐs ǝɹɐ",
-  "swd.status.low_disk_space": "ǝǝɹɟ qW %s ʎluo :ǝɔɐds ʞsᴉp ʍo˥"
+  "swd.status.low_disk_space": "ǝǝɹɟ qW %s ʎluo :ǝɔɐds ʞsᴉp ʍo˥",
+  "swd.screen.config.label.zip_after_download": "ZIP after download:",
+  "swd.tooltip.zip_after_download.1": "Automatically pack the saved world into a ZIP",
+  "swd.tooltip.zip_after_download.2": "when saving stops and allow sharing it from a pop-up.",
+  "swd.button.share_last_world": "Share last world",
+  "swd.zip.title": "World ZIP",
+  "swd.zip.status.packing": "Packing world into ZIP...",
+  "swd.zip.status.ready": "ZIP is ready.",
+  "swd.zip.status.error": "Packing failed: %s",
+  "swd.zip.button.share": "Share",
+  "swd.zip.share.copying": "Sharing ZIP...",
+  "swd.zip.share.success": "Shared ZIP to: %s",
+  "swd.zip.share.error": "Could not share ZIP: %s\nZIP location: %s",
+  "swd.zip.checkbox.dont_ask_again": "Don't ask again"
 }

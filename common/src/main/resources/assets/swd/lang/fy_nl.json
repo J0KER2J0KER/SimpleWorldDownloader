@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Altyd",
   "swd.tooltip.chunk_map.1": "Stel yn oft in kaart sjen lit hokker chunks om de spiler",
   "swd.tooltip.chunk_map.2": "yn de downloadmap bewarje binne, ek fan eardere downloads.",
-  "swd.status.low_disk_space": "Weinig skiifromte: noch mar %s MB frij"
+  "swd.status.low_disk_space": "Weinig skiifromte: noch mar %s MB frij",
+  "swd.screen.config.label.zip_after_download": "ZIP nei downloade:",
+  "swd.tooltip.zip_after_download.1": "De bewarre wrâld automatysk yn in ZIP pakke",
+  "swd.tooltip.zip_after_download.2": "as it bewarjen stopt en diele fanút in pop-up tastean.",
+  "swd.button.share_last_world": "Lêste wrâld diele",
+  "swd.zip.title": "Wrâld-ZIP",
+  "swd.zip.status.packing": "Wrâld wurdt yn ZIP pakt...",
+  "swd.zip.status.ready": "ZIP is ree.",
+  "swd.zip.status.error": "Pakken mislearre: %s",
+  "swd.zip.button.share": "Diele",
+  "swd.zip.share.copying": "ZIP wurdt dield...",
+  "swd.zip.share.success": "ZIP dield nei: %s",
+  "swd.zip.share.error": "Koe ZIP net diele: %s\nZIP-lokaasje: %s",
+  "swd.zip.checkbox.dont_ask_again": "Net wer freegje"
 }

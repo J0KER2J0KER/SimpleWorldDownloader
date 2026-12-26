@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Alltid",
   "swd.tooltip.chunk_map.1": "Angi om eit kart viser kva for chunks rundt spelaren",
   "swd.tooltip.chunk_map.2": "som er lagra i nedlastingsmappa, også frå tidlegare nedlastingar.",
-  "swd.status.low_disk_space": "Lite ledig diskplass: bare %s MB igjen"
+  "swd.status.low_disk_space": "Lite ledig diskplass: bare %s MB igjen",
+  "swd.screen.config.label.zip_after_download": "ZIP etter nedlasting:",
+  "swd.tooltip.zip_after_download.1": "Pakk den lagra verda automatisk i ein ZIP",
+  "swd.tooltip.zip_after_download.2": "når lagringa stoppar, og la ho bli delt frå ein pop-up.",
+  "swd.button.share_last_world": "Del siste verd",
+  "swd.zip.title": "Verds-ZIP",
+  "swd.zip.status.packing": "Pakkar verda i ZIP...",
+  "swd.zip.status.ready": "ZIP er klar.",
+  "swd.zip.status.error": "Pakking mislukkast: %s",
+  "swd.zip.button.share": "Del",
+  "swd.zip.share.copying": "Delar ZIP...",
+  "swd.zip.share.success": "ZIP delt til: %s",
+  "swd.zip.share.error": "Kunne ikkje dele ZIP: %s\nZIP-stad: %s",
+  "swd.zip.checkbox.dont_ask_again": "Ikkje spør igjen"
 }

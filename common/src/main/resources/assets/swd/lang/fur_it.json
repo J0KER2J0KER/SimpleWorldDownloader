@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Simpri",
   "swd.tooltip.chunk_map.1": "Imposte se une mape e mostre cuâi chunks ator dal zuiadôr",
   "swd.tooltip.chunk_map.2": "a son salvâts te cartele dai discjamaments, ancje di chêi precedents.",
-  "swd.status.low_disk_space": "Pôc spazi libar sul disc: a restin dome %s MB"
+  "swd.status.low_disk_space": "Pôc spazi libar sul disc: a restin dome %s MB",
+  "swd.screen.config.label.zip_after_download": "ZIP dopo il download:",
+  "swd.tooltip.zip_after_download.1": "Imballa automaticamente il mond salvât in un ZIP",
+  "swd.tooltip.zip_after_download.2": "cuant che al finìs di salvâ e permet di comparteilu da une barache.",
+  "swd.button.share_last_world": "Condividi ultim mond",
+  "swd.zip.title": "ZIP dal mond",
+  "swd.zip.status.packing": "Imballant il mond in ZIP...",
+  "swd.zip.status.ready": "Il ZIP al è pront.",
+  "swd.zip.status.error": "Imballâ al è falît: %s",
+  "swd.zip.button.share": "Condividi",
+  "swd.zip.share.copying": "Condivident il ZIP...",
+  "swd.zip.share.success": "ZIP condividût in: %s",
+  "swd.zip.share.error": "No si à podût condividi il ZIP: %s\nPosition dal ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "No domandâ plui"
 }

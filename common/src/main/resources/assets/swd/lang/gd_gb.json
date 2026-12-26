@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "An-còmhnaidh",
   "swd.tooltip.chunk_map.1": "Suidhich am bi mapa a' sealltainn dè na chunk timcheall air a' chluicheadair",
   "swd.tooltip.chunk_map.2": "a tha air an sàbhaladh san fhilltean luchdaidh, a' gabhail a-steach luchdaidhean roimhe.",
-  "swd.status.low_disk_space": "Beagan àite air an diosg: chan eil ach %s MB an-asgaidh"
+  "swd.status.low_disk_space": "Beagan àite air an diosg: chan eil ach %s MB an-asgaidh",
+  "swd.screen.config.label.zip_after_download": "ZIP an dèidh luchdaich sìos:",
+  "swd.tooltip.zip_after_download.1": "Pacaich an saoghal sàbhailte gu fèin-obrachail ann an ZIP",
+  "swd.tooltip.zip_after_download.2": "nuair a stadas sàbhaladh agus ceadaich a cho-roinn bho uinneag pop-up.",
+  "swd.button.share_last_world": "Co-roinn an saoghal mu dheireadh",
+  "swd.zip.title": "ZIP an t-saoghail",
+  "swd.zip.status.packing": "A' pacadh an t-saoghail ann an ZIP...",
+  "swd.zip.status.ready": "Tha an ZIP deiseil.",
+  "swd.zip.status.error": "Dh'fhàillig am pacadh: %s",
+  "swd.zip.button.share": "Co-roinn",
+  "swd.zip.share.copying": "A' co-roinn ZIP...",
+  "swd.zip.share.success": "Chaidh ZIP a cho-roinn gu: %s",
+  "swd.zip.share.error": "Cha b' urrainn an ZIP a cho-roinn: %s\nÀite an ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Na faighnich a-rithist"
 }

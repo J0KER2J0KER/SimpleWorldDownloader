@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Միշտ",
   "swd.tooltip.chunk_map.1": "Սահմանեք՝ արդյոք քարտեզը ցույց է տալիս, թե խաղացողի շուրջ որ չանկերը",
   "swd.tooltip.chunk_map.2": "պահպանված են ներբեռնման պանակում, ներառյալ նախորդ ներբեռնումները։",
-  "swd.status.low_disk_space": "Քիչ ազատ տեղ սկավառակում՝ մնացել է միայն %s ՄԲ"
+  "swd.status.low_disk_space": "Քիչ ազատ տեղ սկավառակում՝ մնացել է միայն %s ՄԲ",
+  "swd.screen.config.label.zip_after_download": "ZIP-ը ներբեռնումից հետո՝",
+  "swd.tooltip.zip_after_download.1": "Ավտոմատ կերպով փաթեթավորել պահված աշխարհը ZIP-ում",
+  "swd.tooltip.zip_after_download.2": "երբ պահպանումը դադարում է և թույլատրել այն կիսել փոքր պատուհանից։",
+  "swd.button.share_last_world": "Կիսել վերջին աշխարհը",
+  "swd.zip.title": "Աշխարհի ZIP",
+  "swd.zip.status.packing": "Աշխարհը փաթեթավորվում է ZIP-ում...",
+  "swd.zip.status.ready": "ZIP-ը պատրաստ է։",
+  "swd.zip.status.error": "Փաթեթավորումը ձախողվեց՝ %s",
+  "swd.zip.button.share": "Կիսել",
+  "swd.zip.share.copying": "ZIP-ը կիսվում է...",
+  "swd.zip.share.success": "ZIP-ը կիսվեց՝ %s",
+  "swd.zip.share.error": "Չհաջողվեց կիսել ZIP-ը՝ %s\nZIP-ի գտնվելու վայրը՝ %s",
+  "swd.zip.checkbox.dont_ask_again": "Այլևս մի հարցրու"
 }

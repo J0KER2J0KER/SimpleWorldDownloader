@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Always",
   "swd.tooltip.chunk_map.1": "Set whether a map shows which chunks around the player",
   "swd.tooltip.chunk_map.2": "are saved in the download folder, including earlier downloads.",
-  "swd.status.low_disk_space": "Low disk space: only %s MB free"
+  "swd.status.low_disk_space": "Low disk space: only %s MB free",
+  "swd.screen.config.label.zip_after_download": "ZIP after download:",
+  "swd.tooltip.zip_after_download.1": "Automatically pack the saved world into a ZIP",
+  "swd.tooltip.zip_after_download.2": "when saving stops and allow sharing it from a pop-up.",
+  "swd.button.share_last_world": "Share last world",
+  "swd.zip.title": "World ZIP",
+  "swd.zip.status.packing": "Packing world into ZIP...",
+  "swd.zip.status.ready": "ZIP is ready.",
+  "swd.zip.status.error": "Packing failed: %s",
+  "swd.zip.button.share": "Share",
+  "swd.zip.share.copying": "Sharing ZIP...",
+  "swd.zip.share.success": "Shared ZIP to: %s",
+  "swd.zip.share.error": "Could not share ZIP: %s\nZIP location: %s",
+  "swd.zip.checkbox.dont_ask_again": "Don't ask again"
 }

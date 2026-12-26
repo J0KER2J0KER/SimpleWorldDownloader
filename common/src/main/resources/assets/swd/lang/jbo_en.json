@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "roroi",
   "swd.tooltip.chunk_map.1": "ko cuxna lo nu cartu cu jarco lo chunk poi sruri lo kelci",
   "swd.tooltip.chunk_map.2": "poi se vreji ki lo kargu dinju, ji'a lo purci kargu",
-  "swd.status.low_disk_space": "diksku cu cmalu .i po'o %s MB cu frili"
+  "swd.status.low_disk_space": "diksku cu cmalu .i po'o %s MB cu frili",
+  "swd.screen.config.label.zip_after_download": "ZIP ba lo nu fukpi:",
+  "swd.tooltip.zip_after_download.1": "lo vreji terdi cu fukpi lo ZIP",
+  "swd.tooltip.zip_after_download.2": "ca lo nu co'u vreji gi'e curmi lo nu tirna lo pop-up",
+  "swd.button.share_last_world": "tirna lo fanmo terdi",
+  "swd.zip.title": "ZIP pe lo terdi",
+  "swd.zip.status.packing": "lo terdi cu fukpi lo ZIP...",
+  "swd.zip.status.ready": "lo ZIP cu bredi",
+  "swd.zip.status.error": "lo fukpi cu fliba: %s",
+  "swd.zip.button.share": "tirna",
+  "swd.zip.share.copying": "lo ZIP cu se tirna...",
+  "swd.zip.share.success": "lo ZIP cu se tirna fi: %s",
+  "swd.zip.share.error": "na ka'e tirna lo ZIP: %s\nlo ZIP cu zvati: %s",
+  "swd.zip.checkbox.dont_ask_again": "ko za'ure'u na retsku"
 }

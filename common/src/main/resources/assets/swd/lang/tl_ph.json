@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Palagi",
   "swd.tooltip.chunk_map.1": "Itakda kung ang isang mapa ay nagpapakita kung aling mga chunk sa paligid ng manlalaro",
   "swd.tooltip.chunk_map.2": "ay naka-save sa download folder, kasama ang mga naunang download.",
-  "swd.status.low_disk_space": "Mababa ang espasyo sa disk: %s MB na lang ang libre"
+  "swd.status.low_disk_space": "Mababa ang espasyo sa disk: %s MB na lang ang libre",
+  "swd.screen.config.label.zip_after_download": "ZIP pagkatapos mag-download:",
+  "swd.tooltip.zip_after_download.1": "Awtomatikong i-pack ang naka-save na mundo sa ZIP",
+  "swd.tooltip.zip_after_download.2": "kapag tumigil ang pag-save at payagan itong ibahagi mula sa pop-up.",
+  "swd.button.share_last_world": "Ibahagi ang huling mundo",
+  "swd.zip.title": "ZIP ng mundo",
+  "swd.zip.status.packing": "Pina-pack ang mundo sa ZIP...",
+  "swd.zip.status.ready": "Handa na ang ZIP.",
+  "swd.zip.status.error": "Nabigo ang pag-pack: %s",
+  "swd.zip.button.share": "Ibahagi",
+  "swd.zip.share.copying": "Ibinabahagi ang ZIP...",
+  "swd.zip.share.success": "Naibahagi ang ZIP sa: %s",
+  "swd.zip.share.error": "Hindi maibahagi ang ZIP: %s\nLokasyon ng ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Huwag nang itanong muli"
 }

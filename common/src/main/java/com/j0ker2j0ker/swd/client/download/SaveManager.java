@@ -82,13 +82,20 @@ public class SaveManager {
         if (isSaving || mc.player == null) return;
 
         ops = Objects.requireNonNull(mc.level).registryAccess().createSerializationContext(NbtOps.INSTANCE);
+        WorldSessionFiles.clearStatusSuppression();
+        WorldSessionFiles.determineWorldName();
+        Path newPath = mc.getLevelSource().getBaseDir().resolve(name);
+
+        WorldZipper.onDownloadStarting(newPath);
+        joinSaveThread(saveThread);
+
+        path = newPath;
         isSaving = true;
         saveSessionId++;
-        WorldSessionFiles.clearStatusSuppression();
         SwdChunkMap.onDownloadStarted();
-
-        WorldSessionFiles.determineWorldName();
-        path = mc.getLevelSource().getBaseDir().resolve(name);
+        if (Swd.CONFIG != null) {
+            Swd.CONFIG.rememberWorldFolder(path);
+        }
 
         WorldSessionFiles.setupWorldFolder();
         DiskSpaceMonitor.start(saveSessionId);
@@ -130,6 +137,19 @@ public class SaveManager {
         }
     }
 
+    private static void joinSaveThread(Thread thread) {
+        if (thread == null || thread == Thread.currentThread()) return;
+        boolean interrupted = false;
+        while (thread.isAlive()) {
+            try {
+                thread.join();
+            } catch (InterruptedException e) {
+                interrupted = true;
+            }
+        }
+        if (interrupted) Thread.currentThread().interrupt();
+    }
+
     public static void stop() {
         DiskSpaceMonitor.stop();
         if (!isSaving) {
@@ -139,6 +159,9 @@ public class SaveManager {
         ScoreboardWriter.stop();
         PlayerProgressTracker.flushPlayerMetaFiles(true);
         resaveLoadedChunks(getSaveRadius());
+        Thread saveThreadForZip = saveThread;
+        Path stoppedWorldFolder = path;
+        String stoppedWorldName = name;
         isSaving = false;
 
         if (Swd.CONFIG.includePlayerData) {
@@ -172,6 +195,12 @@ public class SaveManager {
         lastTrackedSaveDistance = -1;
         isResumingExistingWorld = false;
         SwdChunkMap.onDownloadStopped();
+        if (Swd.CONFIG != null && stoppedWorldFolder != null) {
+            Swd.CONFIG.rememberWorldFolder(stoppedWorldFolder);
+            if (stoppedWorldName != null) {
+                WorldZipper.onDownloadStopped(stoppedWorldFolder, stoppedWorldName, saveThreadForZip);
+            }
+        }
     }
 
     public static void onScreenClosed(Screen screen) {

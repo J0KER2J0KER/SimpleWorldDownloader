@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Immer",
   "swd.tooltip.chunk_map.1": "Stöid ei, ob a Koatn zeigt, wöiche Chunks rund um an Spüla",
   "swd.tooltip.chunk_map.2": "im Download-Ordner gspeichat san, aa aus früachan Downloads.",
-  "swd.status.low_disk_space": "Wenig Speicherplatz: nur no %s MB frei"
+  "swd.status.low_disk_space": "Wenig Speicherplatz: nur no %s MB frei",
+  "swd.screen.config.label.zip_after_download": "ZIP nochm Download:",
+  "swd.tooltip.zip_after_download.1": "De gspeicherte Welt automatisch in a ZIP packln",
+  "swd.tooltip.zip_after_download.2": "wenn des Speichan aufhead und s vom Pop-up aus teilen.",
+  "swd.button.share_last_world": "Letzte Welt teilen",
+  "swd.zip.title": "Welt-ZIP",
+  "swd.zip.status.packing": "Welt wird in ZIP packlt...",
+  "swd.zip.status.ready": "ZIP is fertig.",
+  "swd.zip.status.error": "Packln fehlgeschlagn: %s",
+  "swd.zip.button.share": "Teilen",
+  "swd.zip.share.copying": "ZIP wird teilt...",
+  "swd.zip.share.success": "ZIP teilt nach: %s",
+  "swd.zip.share.error": "ZIP konnt ned teilt werdn: %s\nZIP-Ort: %s",
+  "swd.zip.checkbox.dont_ask_again": "Nimma mehr frogn"
 }

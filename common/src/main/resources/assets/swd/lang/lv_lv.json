@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Vienmēr",
   "swd.tooltip.chunk_map.1": "Iestata, vai karte rāda, kuri čanki ap spēlētāju",
   "swd.tooltip.chunk_map.2": "ir saglabāti lejupielādes mapē, arī no iepriekšējām lejupielādēm.",
-  "swd.status.low_disk_space": "Maz vietas diskā: atlicis tikai %s MB"
+  "swd.status.low_disk_space": "Maz vietas diskā: atlicis tikai %s MB",
+  "swd.screen.config.label.zip_after_download": "ZIP pēc lejupielādes:",
+  "swd.tooltip.zip_after_download.1": "Automātiski iepakot saglabāto pasauli ZIP",
+  "swd.tooltip.zip_after_download.2": "kad saglabāšana beidzas, un ļaut kopīgot to no uznirstošā loga.",
+  "swd.button.share_last_world": "Kopīgot pēdējo pasauli",
+  "swd.zip.title": "Pasaules ZIP",
+  "swd.zip.status.packing": "Pasaule tiek iepakota ZIP...",
+  "swd.zip.status.ready": "ZIP ir gatavs.",
+  "swd.zip.status.error": "Iepakošana neizdevās: %s",
+  "swd.zip.button.share": "Kopīgot",
+  "swd.zip.share.copying": "Kopīgo ZIP...",
+  "swd.zip.share.success": "ZIP kopīgots uz: %s",
+  "swd.zip.share.error": "Nevarēja kopīgot ZIP: %s\nZIP atrašanās vieta: %s",
+  "swd.zip.checkbox.dont_ask_again": "Vairāk nejautāt"
 }

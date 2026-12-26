@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "I gcónaí",
   "swd.tooltip.chunk_map.1": "Socraigh an léiríonn léarscáil cé na chunk timpeall an imreora",
   "swd.tooltip.chunk_map.2": "atá sábháilte san fhillteán íoslódála, lena n-áirítear íoslódálacha níos luaithe.",
-  "swd.status.low_disk_space": "Beagán spáis diosca: níl ach %s MB saor"
+  "swd.status.low_disk_space": "Beagán spáis diosca: níl ach %s MB saor",
+  "swd.screen.config.label.zip_after_download": "ZIP tar éis íoslódála:",
+  "swd.tooltip.zip_after_download.1": "Pacáil an domhan sábháilte go huathoibríoch i ZIP",
+  "swd.tooltip.zip_after_download.2": "nuair a stadann sábháil agus ceadaigh é a roinnt ó fhuinneog aníos.",
+  "swd.button.share_last_world": "Roinn an domhan deireanach",
+  "swd.zip.title": "ZIP an domhain",
+  "swd.zip.status.packing": "Ag pacáil an domhain i ZIP...",
+  "swd.zip.status.ready": "Tá an ZIP réidh.",
+  "swd.zip.status.error": "Theip ar phacáil: %s",
+  "swd.zip.button.share": "Roinn",
+  "swd.zip.share.copying": "Ag roinnt ZIP...",
+  "swd.zip.share.success": "Roinn an ZIP le: %s",
+  "swd.zip.share.error": "Níorbh fhéidir an ZIP a roinnt: %s\nSuíomh an ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Ná fiafraigh arís"
 }

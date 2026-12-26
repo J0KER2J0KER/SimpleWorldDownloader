@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Винаги",
   "swd.tooltip.chunk_map.1": "Задава дали карта показва кои чънкове около играча",
   "swd.tooltip.chunk_map.2": "са запазени в папката за изтегляне, включително от предишни изтегляния.",
-  "swd.status.low_disk_space": "Малко свободно място на диска: остават само %s МБ"
+  "swd.status.low_disk_space": "Малко свободно място на диска: остават само %s МБ",
+  "swd.screen.config.label.zip_after_download": "ZIP след изтегляне:",
+  "swd.tooltip.zip_after_download.1": "Автоматично опаковане на запазения свят в ZIP",
+  "swd.tooltip.zip_after_download.2": "когато запазването спре и позволява споделянето му от изскачащ прозорец.",
+  "swd.button.share_last_world": "Сподели последния свят",
+  "swd.zip.title": "ZIP на света",
+  "swd.zip.status.packing": "Светът се опакова в ZIP...",
+  "swd.zip.status.ready": "ZIP е готов.",
+  "swd.zip.status.error": "Опаковането не успя: %s",
+  "swd.zip.button.share": "Сподели",
+  "swd.zip.share.copying": "ZIP се споделя...",
+  "swd.zip.share.success": "ZIP е споделен в: %s",
+  "swd.zip.share.error": "ZIP не можа да се сподели: %s\nМясто на ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Не питай отново"
 }

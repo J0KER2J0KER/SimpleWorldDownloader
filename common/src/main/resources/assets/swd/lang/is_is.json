@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Alltaf",
   "swd.tooltip.chunk_map.1": "Stilltu hvort kort sýnir hvaða chunks í kringum spilarann",
   "swd.tooltip.chunk_map.2": "eru vistaðir í niðurhalsmöppunni, líka frá fyrri niðurhöldum.",
-  "swd.status.low_disk_space": "Lítið pláss á diski: aðeins %s MB eftir"
+  "swd.status.low_disk_space": "Lítið pláss á diski: aðeins %s MB eftir",
+  "swd.screen.config.label.zip_after_download": "ZIP eftir niðurhal:",
+  "swd.tooltip.zip_after_download.1": "Pakk vistaða heiminn sjálfkrafa í ZIP",
+  "swd.tooltip.zip_after_download.2": "þegar vistun stöðvast og leyfðu að deila honum úr sprettiglugga.",
+  "swd.button.share_last_world": "Deila síðasta heimi",
+  "swd.zip.title": "Heims-ZIP",
+  "swd.zip.status.packing": "Pákkar heiminn í ZIP...",
+  "swd.zip.status.ready": "ZIP er tilbúið.",
+  "swd.zip.status.error": "Pökkun mistókst: %s",
+  "swd.zip.button.share": "Deila",
+  "swd.zip.share.copying": "Deilir ZIP...",
+  "swd.zip.share.success": "ZIP deilt í: %s",
+  "swd.zip.share.error": "Gat ekki deilt ZIP: %s\nStaðsetning ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Ekki spyrja aftur"
 }

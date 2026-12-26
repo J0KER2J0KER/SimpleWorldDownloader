@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Әрқашан",
   "swd.tooltip.chunk_map.1": "Картаның ойыншының айналасындағы қандай чанктардың",
   "swd.tooltip.chunk_map.2": "жүктеу қалтасында сақталғанын көрсететінін орнатыңыз, соның ішінде бұрынғы жүктеулерден.",
-  "swd.status.low_disk_space": "Дискіде аз бос орын қалды: тек %s МБ бар"
+  "swd.status.low_disk_space": "Дискіде аз бос орын қалды: тек %s МБ бар",
+  "swd.screen.config.label.zip_after_download": "Жүктеуден кейін ZIP:",
+  "swd.tooltip.zip_after_download.1": "Сақталған әлемді автоматты түрде ZIP-ке жинау",
+  "swd.tooltip.zip_after_download.2": "сақтау аяқталғанда және оны қалқымалы терезеден бөлісуге рұқсат беру.",
+  "swd.button.share_last_world": "Соңғы әлемді бөлісу",
+  "swd.zip.title": "Әлем ZIP-і",
+  "swd.zip.status.packing": "Әлем ZIP-ке жиналуда...",
+  "swd.zip.status.ready": "ZIP дайын.",
+  "swd.zip.status.error": "Жинау сәтсіз: %s",
+  "swd.zip.button.share": "Бөлісу",
+  "swd.zip.share.copying": "ZIP бөлісуде...",
+  "swd.zip.share.success": "ZIP мына жерге бөлісілді: %s",
+  "swd.zip.share.error": "ZIP-ті бөлісу мүмкін болмады: %s\nZIP орналасқан жері: %s",
+  "swd.zip.checkbox.dont_ask_again": "Қайта сұрама"
 }

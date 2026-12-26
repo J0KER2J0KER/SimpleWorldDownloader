@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Aina",
   "swd.tooltip.chunk_map.1": "Aseta, näyttääkö kartta mitkä chunkit pelaajan ympärillä",
   "swd.tooltip.chunk_map.2": "on tallennettu latauskansioon, myös aiemmista latauksista.",
-  "swd.status.low_disk_space": "Levytila vähissä: vain %s MB vapaana"
+  "swd.status.low_disk_space": "Levytila vähissä: vain %s MB vapaana",
+  "swd.screen.config.label.zip_after_download": "ZIP latauksen jälkeen:",
+  "swd.tooltip.zip_after_download.1": "Pakkaa tallennettu maailma automaattisesti ZIPiin",
+  "swd.tooltip.zip_after_download.2": "kun tallentaminen loppuu, ja salli jakaminen ponnahdusikkunasta.",
+  "swd.button.share_last_world": "Jaa viimeisin maailma",
+  "swd.zip.title": "Maailman ZIP",
+  "swd.zip.status.packing": "Pakataan maailmaa ZIPiin...",
+  "swd.zip.status.ready": "ZIP on valmis.",
+  "swd.zip.status.error": "Pakkaaminen epäonnistui: %s",
+  "swd.zip.button.share": "Jaa",
+  "swd.zip.share.copying": "Jaetaan ZIPiä...",
+  "swd.zip.share.success": "ZIP jaettu kohteeseen: %s",
+  "swd.zip.share.error": "ZIPiä ei voitu jakaa: %s\nZIPin sijainti: %s",
+  "swd.zip.checkbox.dont_ask_again": "Älä kysy uudelleen"
 }

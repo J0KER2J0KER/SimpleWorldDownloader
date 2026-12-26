@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "எப்போதும்",
   "swd.tooltip.chunk_map.1": "வீரரைச் சுற்றி எந்த சங்க்குகள் பதிவிறக்கக் கோப்புறையில்",
   "swd.tooltip.chunk_map.2": "சேமிக்கப்பட்டுள்ளன என்பதை வரைபடம் காட்ட வேண்டுமா என்பதை அமைக்கவும், முந்தைய பதிவிறக்கங்கள் உட்பட.",
-  "swd.status.low_disk_space": "வட்டு இடம் குறைவாக உள்ளது: %s MB மட்டுமே எஞ்சியுள்ளது"
+  "swd.status.low_disk_space": "வட்டு இடம் குறைவாக உள்ளது: %s MB மட்டுமே எஞ்சியுள்ளது",
+  "swd.screen.config.label.zip_after_download": "பதிவிறக்கத்திற்குப் பின் ZIP:",
+  "swd.tooltip.zip_after_download.1": "சேமிக்கப்பட்ட உலகத்தைத் தானாக ZIP ஆக தொகுக்கவும்",
+  "swd.tooltip.zip_after_download.2": "சேமிப்பு நின்றபின் பாப்-அப்பிலிருந்து பகிர அனுமதிக்கவும்.",
+  "swd.button.share_last_world": "கடைசி உலகத்தைப் பகிர்",
+  "swd.zip.title": "உலக ZIP",
+  "swd.zip.status.packing": "உலகத்தை ZIP ஆக தொகுக்கிறது...",
+  "swd.zip.status.ready": "ZIP தயாராக உள்ளது.",
+  "swd.zip.status.error": "தொகுத்தல் தோல்வியடைந்தது: %s",
+  "swd.zip.button.share": "பகிர்",
+  "swd.zip.share.copying": "ZIP பகிரப்படுகிறது...",
+  "swd.zip.share.success": "ZIP இங்கு பகிரப்பட்டது: %s",
+  "swd.zip.share.error": "ZIP ஐப் பகிர முடியவில்லை: %s\nZIP இருப்பிடம்: %s",
+  "swd.zip.checkbox.dont_ask_again": "மீண்டும் கேட்க வேண்டாம்"
 }

@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Завжди",
   "swd.tooltip.chunk_map.1": "Задає, чи показує карта, які чанки навколо гравця",
   "swd.tooltip.chunk_map.2": "збережені в папці завантажень, зокрема з попередніх завантажень.",
-  "swd.status.low_disk_space": "Мало місця на диску: залишилося лише %s МБ"
+  "swd.status.low_disk_space": "Мало місця на диску: залишилося лише %s МБ",
+  "swd.screen.config.label.zip_after_download": "ZIP після завантаження:",
+  "swd.tooltip.zip_after_download.1": "Автоматично пакувати збережений світ у ZIP",
+  "swd.tooltip.zip_after_download.2": "коли збереження зупиняється, і дозволити ділитися ним із спливного вікна.",
+  "swd.button.share_last_world": "Поділитися останнім світом",
+  "swd.zip.title": "ZIP світу",
+  "swd.zip.status.packing": "Світ пакується в ZIP...",
+  "swd.zip.status.ready": "ZIP готовий.",
+  "swd.zip.status.error": "Пакування не вдалося: %s",
+  "swd.zip.button.share": "Поділитися",
+  "swd.zip.share.copying": "ZIP передається...",
+  "swd.zip.share.success": "ZIP передано до: %s",
+  "swd.zip.share.error": "Не вдалося передати ZIP: %s\nРозташування ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Більше не питати"
 }

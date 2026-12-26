@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "常に",
   "swd.tooltip.chunk_map.1": "プレイヤー周囲のどのチャンクがダウンロードフォルダに",
   "swd.tooltip.chunk_map.2": "保存されているかを地図に表示するか設定します（以前のダウンロードも含む）。",
-  "swd.status.low_disk_space": "ディスクの空き容量が少なくなっています: 残り %s MB"
+  "swd.status.low_disk_space": "ディスクの空き容量が少なくなっています: 残り %s MB",
+  "swd.screen.config.label.zip_after_download": "ダウンロード後にZIP化:",
+  "swd.tooltip.zip_after_download.1": "保存されたワールドを自動的にZIPにまとめる",
+  "swd.tooltip.zip_after_download.2": "保存停止時にポップアップから共有できるようにします。",
+  "swd.button.share_last_world": "最後のワールドを共有",
+  "swd.zip.title": "ワールドZIP",
+  "swd.zip.status.packing": "ワールドをZIPにまとめています...",
+  "swd.zip.status.ready": "ZIPの準備ができました。",
+  "swd.zip.status.error": "ZIP化に失敗しました: %s",
+  "swd.zip.button.share": "共有",
+  "swd.zip.share.copying": "ZIPを共有しています...",
+  "swd.zip.share.success": "ZIPを共有しました: %s",
+  "swd.zip.share.error": "ZIPを共有できませんでした: %s\nZIPの場所: %s",
+  "swd.zip.checkbox.dont_ask_again": "次回から尋ねない"
 }

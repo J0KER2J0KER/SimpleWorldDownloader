@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Ever",
   "swd.tooltip.chunk_map.1": "Set whether a chart showeth which chunks about the traveller",
   "swd.tooltip.chunk_map.2": "are kept in the download folder, even from former downloads.",
-  "swd.status.low_disk_space": "Alack, scant disk space: only %s MB remain free"
+  "swd.status.low_disk_space": "Alack, scant disk space: only %s MB remain free",
+  "swd.screen.config.label.zip_after_download": "ZIP after download:",
+  "swd.tooltip.zip_after_download.1": "Pack the saved world into a ZIP of its own accord",
+  "swd.tooltip.zip_after_download.2": "when saving ceases, and permit its sharing from a pop-up.",
+  "swd.button.share_last_world": "Share the last world",
+  "swd.zip.title": "World ZIP",
+  "swd.zip.status.packing": "Packing the world into a ZIP...",
+  "swd.zip.status.ready": "The ZIP is ready.",
+  "swd.zip.status.error": "Packing failed: %s",
+  "swd.zip.button.share": "Share",
+  "swd.zip.share.copying": "Sharing the ZIP...",
+  "swd.zip.share.success": "ZIP shared unto: %s",
+  "swd.zip.share.error": "Could not share the ZIP: %s\nZIP location: %s",
+  "swd.zip.checkbox.dont_ask_again": "Ask me not again"
 }

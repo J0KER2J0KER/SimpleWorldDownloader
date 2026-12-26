@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Всегда",
   "swd.tooltip.chunk_map.1": "Задаёт, показывает ли карта, какие чанки вокруг игрока",
   "swd.tooltip.chunk_map.2": "сохранены в папке загрузок, в том числе из прошлых загрузок.",
-  "swd.status.low_disk_space": "Мало места на диске: осталось только %s МБ"
+  "swd.status.low_disk_space": "Мало места на диске: осталось только %s МБ",
+  "swd.screen.config.label.zip_after_download": "ZIP после загрузки:",
+  "swd.tooltip.zip_after_download.1": "Автоматически упаковывать сохранённый мир в ZIP",
+  "swd.tooltip.zip_after_download.2": "когда сохранение прекращается, и разрешить делиться им из всплывающего окна.",
+  "swd.button.share_last_world": "Поделиться последним миром",
+  "swd.zip.title": "ZIP мира",
+  "swd.zip.status.packing": "Мир упаковывается в ZIP...",
+  "swd.zip.status.ready": "ZIP готов.",
+  "swd.zip.status.error": "Упаковка не удалась: %s",
+  "swd.zip.button.share": "Поделиться",
+  "swd.zip.share.copying": "ZIP передаётся...",
+  "swd.zip.share.success": "ZIP передан в: %s",
+  "swd.zip.share.error": "Не удалось передать ZIP: %s\nРасположение ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Больше не спрашивать"
 }

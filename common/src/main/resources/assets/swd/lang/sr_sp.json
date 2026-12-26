@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Увек",
   "swd.tooltip.chunk_map.1": "Поставите да ли мапа приказује који су чункови око играча",
   "swd.tooltip.chunk_map.2": "сачувани у фасцикли за преузимање, укључујући ранија преузимања.",
-  "swd.status.low_disk_space": "Мало слободног простора на диску: преостало је само %s МБ"
+  "swd.status.low_disk_space": "Мало слободног простора на диску: преостало је само %s МБ",
+  "swd.screen.config.label.zip_after_download": "ZIP након преузимања:",
+  "swd.tooltip.zip_after_download.1": "Аутоматски спакуј сачувани свет у ZIP",
+  "swd.tooltip.zip_after_download.2": "када чување престане и омогући дељење из искачућег прозора.",
+  "swd.button.share_last_world": "Подели последњи свет",
+  "swd.zip.title": "ZIP света",
+  "swd.zip.status.packing": "Свет се пакује у ZIP...",
+  "swd.zip.status.ready": "ZIP је спреман.",
+  "swd.zip.status.error": "Паковање није успело: %s",
+  "swd.zip.button.share": "Подели",
+  "swd.zip.share.copying": "ZIP се дели...",
+  "swd.zip.share.success": "ZIP подељен у: %s",
+  "swd.zip.share.error": "Није могуће поделити ZIP: %s\nЛокација ZIP-а: %s",
+  "swd.zip.checkbox.dont_ask_again": "Не питај поново"
 }

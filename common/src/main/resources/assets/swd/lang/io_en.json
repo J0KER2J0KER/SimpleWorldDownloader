@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Sempre",
   "swd.tooltip.chunk_map.1": "Establisez ka mapo montras qui chunki cirkum la ludanto",
   "swd.tooltip.chunk_map.2": "esas konservata en la descharjo-dosiero, inkluzite pli frua descharji.",
-  "swd.status.low_disk_space": "Mika diskospaco: nur %s MB restas"
+  "swd.status.low_disk_space": "Mika diskospaco: nur %s MB restas",
+  "swd.screen.config.label.zip_after_download": "ZIP pos descharjo:",
+  "swd.tooltip.zip_after_download.1": "Automatale pakigar la konservita mondo en ZIP",
+  "swd.tooltip.zip_after_download.2": "kande konservado finas e permisas partigar ol de pop-up.",
+  "swd.button.share_last_world": "Partigar lasta mondo",
+  "swd.zip.title": "Mondo-ZIP",
+  "swd.zip.status.packing": "Pakigante la mondo en ZIP...",
+  "swd.zip.status.ready": "La ZIP esas pronta.",
+  "swd.zip.status.error": "Pakigo faliis: %s",
+  "swd.zip.button.share": "Partigar",
+  "swd.zip.share.copying": "Partigante ZIP...",
+  "swd.zip.share.success": "ZIP partigita ad: %s",
+  "swd.zip.share.error": "Ne esis posibla partigar ZIP: %s\nZIP-loko: %s",
+  "swd.zip.checkbox.dont_ask_again": "Ne questionez itere"
 }

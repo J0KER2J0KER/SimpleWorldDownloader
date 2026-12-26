@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "תמיד",
   "swd.tooltip.chunk_map.1": "הגדר אם מפה מציגה אילו צ'אנקים סביב השחקן",
   "swd.tooltip.chunk_map.2": "נשמרים בתיקיית ההורדות, כולל הורדות קודמות.",
-  "swd.status.low_disk_space": "מעט מקום בדיסק: נותרו רק %s MB פנויים"
+  "swd.status.low_disk_space": "מעט מקום בדיסק: נותרו רק %s MB פנויים",
+  "swd.screen.config.label.zip_after_download": "ZIP לאחר הורדה:",
+  "swd.tooltip.zip_after_download.1": "ארוז אוטומטית את העולם השמור לקובץ ZIP",
+  "swd.tooltip.zip_after_download.2": "כשהשמירה נעצרת ומאפשר שיתוף מפופ־אפ.",
+  "swd.button.share_last_world": "שיתוף העולם האחרון",
+  "swd.zip.title": "ZIP של העולם",
+  "swd.zip.status.packing": "אורז את העולם ל־ZIP...",
+  "swd.zip.status.ready": "קובץ ה־ZIP מוכן.",
+  "swd.zip.status.error": "האריזה נכשלה: %s",
+  "swd.zip.button.share": "שיתוף",
+  "swd.zip.share.copying": "משתף ZIP...",
+  "swd.zip.share.success": "ה־ZIP שותף אל: %s",
+  "swd.zip.share.error": "לא ניתן היה לשתף את ה־ZIP: %s\nמיקום ה־ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "אל תשאל שוב"
 }

@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Mindig",
   "swd.tooltip.chunk_map.1": "Beállítja, hogy egy térkép mutatja-e, mely chunkok vannak a játékos körül",
   "swd.tooltip.chunk_map.2": "a letöltési mappában mentve, korábbi letöltésekkel együtt.",
-  "swd.status.low_disk_space": "Kevés a szabad lemezterület: már csak %s MB maradt"
+  "swd.status.low_disk_space": "Kevés a szabad lemezterület: már csak %s MB maradt",
+  "swd.screen.config.label.zip_after_download": "ZIP letöltés után:",
+  "swd.tooltip.zip_after_download.1": "A mentett világ automatikus becsomagolása ZIP-be",
+  "swd.tooltip.zip_after_download.2": "amikor a mentés leáll, és engedélyezze a megosztást felugró ablakból.",
+  "swd.button.share_last_world": "Utolsó világ megosztása",
+  "swd.zip.title": "Világ-ZIP",
+  "swd.zip.status.packing": "Világ csomagolása ZIP-be...",
+  "swd.zip.status.ready": "A ZIP kész.",
+  "swd.zip.status.error": "A csomagolás sikertelen: %s",
+  "swd.zip.button.share": "Megosztás",
+  "swd.zip.share.copying": "ZIP megosztása...",
+  "swd.zip.share.success": "ZIP megosztva ide: %s",
+  "swd.zip.share.error": "Nem sikerült megosztani a ZIP-et: %s\nZIP helye: %s",
+  "swd.zip.checkbox.dont_ask_again": "Ne kérdezze többé"
 }

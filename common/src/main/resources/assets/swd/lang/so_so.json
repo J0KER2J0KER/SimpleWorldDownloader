@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Had iyo jeer",
   "swd.tooltip.chunk_map.1": "Deji haddii khariidad sheegto chunk-yada ku wareegsan ciyaartoyga",
   "swd.tooltip.chunk_map.2": "oo lagu kaydiyay folderka dejinta, oo ay ku jiraan dejimaha hore.",
-  "swd.status.low_disk_space": "Meel bannaan oo disk ah ayaa yar: kaliya %s MB ayaa hadhay"
+  "swd.status.low_disk_space": "Meel bannaan oo disk ah ayaa yar: kaliya %s MB ayaa hadhay",
+  "swd.screen.config.label.zip_after_download": "ZIP kadib soo dejinta:",
+  "swd.tooltip.zip_after_download.1": "Si otomaatig ah u duub adduunka la kaydiyay ZIP",
+  "swd.tooltip.zip_after_download.2": "marka kaydintu joogsato oo loo oggolaado in lala wadaago pop-up.",
+  "swd.button.share_last_world": "La wadaag adduunka ugu dambeeyay",
+  "swd.zip.title": "Adduunka ZIP",
+  "swd.zip.status.packing": "Adduunka ayaa lagu duubayaa ZIP...",
+  "swd.zip.status.ready": "ZIP waa diyaar.",
+  "swd.zip.status.error": "Duubistu way guulaysan weyday: %s",
+  "swd.zip.button.share": "La wadaag",
+  "swd.zip.share.copying": "ZIP waa la wadaagayaa...",
+  "swd.zip.share.success": "ZIP waxaa lala wadaagay: %s",
+  "swd.zip.share.error": "Lama wadaagi karin ZIP: %s\nGoobta ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Ha weydiin mar kale"
 }

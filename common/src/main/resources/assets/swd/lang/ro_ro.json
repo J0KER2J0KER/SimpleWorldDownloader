@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Mereu",
   "swd.tooltip.chunk_map.1": "Setează dacă o hartă arată ce chunk-uri din jurul jucătorului",
   "swd.tooltip.chunk_map.2": "sunt salvate în folderul de descărcare, inclusiv din descărcări anterioare.",
-  "swd.status.low_disk_space": "Spațiu pe disc redus: doar %s MB liberi"
+  "swd.status.low_disk_space": "Spațiu pe disc redus: doar %s MB liberi",
+  "swd.screen.config.label.zip_after_download": "ZIP după descărcare:",
+  "swd.tooltip.zip_after_download.1": "Împachetează automat lumea salvată într-un ZIP",
+  "swd.tooltip.zip_after_download.2": "când salvarea se oprește și permite partajarea ei dintr-un pop-up.",
+  "swd.button.share_last_world": "Partajează ultima lume",
+  "swd.zip.title": "ZIP-ul lumii",
+  "swd.zip.status.packing": "Se împachetează lumea în ZIP...",
+  "swd.zip.status.ready": "ZIP-ul este gata.",
+  "swd.zip.status.error": "Împachetarea a eșuat: %s",
+  "swd.zip.button.share": "Partajează",
+  "swd.zip.share.copying": "Se partajează ZIP-ul...",
+  "swd.zip.share.success": "ZIP partajat în: %s",
+  "swd.zip.share.error": "ZIP-ul nu a putut fi partajat: %s\nLocația ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Nu mai întreba"
 }

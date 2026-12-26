@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Alati",
   "swd.tooltip.chunk_map.1": "Määra, kas kaart näitab, millised chunkid mängija ümber",
   "swd.tooltip.chunk_map.2": "on allalaadimisvälisse salvestatud, ka varasematest allalaadimistest.",
-  "swd.status.low_disk_space": "Vähe kettaruumi: vaba on ainult %s MB"
+  "swd.status.low_disk_space": "Vähe kettaruumi: vaba on ainult %s MB",
+  "swd.screen.config.label.zip_after_download": "ZIP pärast allalaadimist:",
+  "swd.tooltip.zip_after_download.1": "Paki salvestatud maailm automaatselt ZIP-i",
+  "swd.tooltip.zip_after_download.2": "kui salvestamine lõpeb, ja luba seda hüpikaknast jagada.",
+  "swd.button.share_last_world": "Jaga viimast maailma",
+  "swd.zip.title": "Maailma ZIP",
+  "swd.zip.status.packing": "Maailma pakkimine ZIP-i...",
+  "swd.zip.status.ready": "ZIP on valmis.",
+  "swd.zip.status.error": "Pakkimine ebaõnnestus: %s",
+  "swd.zip.button.share": "Jaga",
+  "swd.zip.share.copying": "ZIP-i jagamine...",
+  "swd.zip.share.success": "ZIP jagatud: %s",
+  "swd.zip.share.error": "ZIP-i ei saanud jagada: %s\nZIP-i asukoht: %s",
+  "swd.zip.checkbox.dont_ask_again": "Ära küsi uuesti"
 }

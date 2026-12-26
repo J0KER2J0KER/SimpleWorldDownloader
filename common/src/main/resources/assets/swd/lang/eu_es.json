@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Beti",
   "swd.tooltip.chunk_map.1": "Ezarri mapa batek jokalariaren inguruko zein chunk",
   "swd.tooltip.chunk_map.2": "deskarga karpetan gordeta dauden erakutsiko duen, aurreko deskargak barne.",
-  "swd.status.low_disk_space": "Leku gutxi diskoan: %s MB libre baino ez dira geratzen"
+  "swd.status.low_disk_space": "Leku gutxi diskoan: %s MB libre baino ez dira geratzen",
+  "swd.screen.config.label.zip_after_download": "ZIP deskargatu ondoren:",
+  "swd.tooltip.zip_after_download.1": "Gorde den mundua automatikoki ZIP batean paketatu",
+  "swd.tooltip.zip_after_download.2": "gordetzea gelditzen denean eta leiho gainerakorreko partekatzea baimendu.",
+  "swd.button.share_last_world": "Partekatu azken mundua",
+  "swd.zip.title": "Munduaren ZIP-a",
+  "swd.zip.status.packing": "Mundua ZIP-ean paketatzen...",
+  "swd.zip.status.ready": "ZIP prest dago.",
+  "swd.zip.status.error": "Paketatzeak huts egin du: %s",
+  "swd.zip.button.share": "Partekatu",
+  "swd.zip.share.copying": "ZIP partekatzen...",
+  "swd.zip.share.success": "ZIP hona partekatu da: %s",
+  "swd.zip.share.error": "Ezin izan da ZIP partekatu: %s\nZIP kokapena: %s",
+  "swd.zip.checkbox.dont_ask_again": "Ez galdetu berriro"
 }

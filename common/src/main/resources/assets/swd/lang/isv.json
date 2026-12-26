@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Vsegda",
   "swd.tooltip.chunk_map.1": "Nastavte, pokazuje li mapa, ktore chunkove okolo igrača",
   "swd.tooltip.chunk_map.2": "so shranene v mapi prenosov, tudi iz prejšnjih prenosov.",
-  "swd.status.low_disk_space": "Malo svobodnogo prostora na disku: ostalo je samo %s MB"
+  "swd.status.low_disk_space": "Malo svobodnogo prostora na disku: ostalo je samo %s MB",
+  "swd.screen.config.label.zip_after_download": "ZIP po sčerpanju:",
+  "swd.tooltip.zip_after_download.1": "Avtomatično spakovati shranjeni svět v ZIP",
+  "swd.tooltip.zip_after_download.2": "kogda shranjivanje zastane i dovoliti jego děljenje iz vyskakujućego okna.",
+  "swd.button.share_last_world": "Děliti poslědnji svět",
+  "swd.zip.title": "Svět-ZIP",
+  "swd.zip.status.packing": "Svět se pakuje v ZIP...",
+  "swd.zip.status.ready": "ZIP jest gotov.",
+  "swd.zip.status.error": "Pakovanje ne uspělo: %s",
+  "swd.zip.button.share": "Děliti",
+  "swd.zip.share.copying": "ZIP se dělje...",
+  "swd.zip.share.success": "ZIP děljen k: %s",
+  "swd.zip.share.error": "Nemožno bylo děliti ZIP: %s\nLokacija ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Ne pytati veće"
 }

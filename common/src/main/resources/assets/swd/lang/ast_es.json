@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Siempres",
   "swd.tooltip.chunk_map.1": "Configura si un mapa amuesa qué chunks alredor del xugador",
   "swd.tooltip.chunk_map.2": "tán guardaos na carpeta de descargues, tamién de descargues anteriores.",
-  "swd.status.low_disk_space": "Poco espaciu nel discu: solo queden %s MB"
+  "swd.status.low_disk_space": "Poco espaciu nel discu: solo queden %s MB",
+  "swd.screen.config.label.zip_after_download": "ZIP dempués de descargar:",
+  "swd.tooltip.zip_after_download.1": "Comprimir automáticamente el mundu guardáu nun ZIP",
+  "swd.tooltip.zip_after_download.2": "cuando para de guardase y permitir compartilu dende un ventanu emerxente.",
+  "swd.button.share_last_world": "Compartir últimu mundu",
+  "swd.zip.title": "ZIP del mundu",
+  "swd.zip.status.packing": "Comprimiendo'l mundu nun ZIP...",
+  "swd.zip.status.ready": "El ZIP ta llistu.",
+  "swd.zip.status.error": "Falló la compresión: %s",
+  "swd.zip.button.share": "Compartir",
+  "swd.zip.share.copying": "Compartiendo ZIP...",
+  "swd.zip.share.success": "ZIP compartíu en: %s",
+  "swd.zip.share.error": "Nun se pudo compartir el ZIP: %s\nAllugamientu del ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Nun entrugar otra vez"
 }

@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Her zaman",
   "swd.tooltip.chunk_map.1": "Bir haritanın oyuncunun etrafındaki hangi chunk'ların",
   "swd.tooltip.chunk_map.2": "indirme klasöründe kayıtlı olduğunu göstermesini ayarlar, önceki indirmeler dahil.",
-  "swd.status.low_disk_space": "Disk alanı az: yalnızca %s MB boş"
+  "swd.status.low_disk_space": "Disk alanı az: yalnızca %s MB boş",
+  "swd.screen.config.label.zip_after_download": "İndirmeden sonra ZIP:",
+  "swd.tooltip.zip_after_download.1": "Kaydedilen dünyayı otomatik olarak ZIP'e paketle",
+  "swd.tooltip.zip_after_download.2": "kaydetme durduğunda ve açılır pencereden paylaşmaya izin ver.",
+  "swd.button.share_last_world": "Son dünyayı paylaş",
+  "swd.zip.title": "Dünya ZIP'i",
+  "swd.zip.status.packing": "Dünya ZIP'e paketleniyor...",
+  "swd.zip.status.ready": "ZIP hazır.",
+  "swd.zip.status.error": "Paketleme başarısız: %s",
+  "swd.zip.button.share": "Paylaş",
+  "swd.zip.share.copying": "ZIP paylaşılıyor...",
+  "swd.zip.share.success": "ZIP şuraya paylaşıldı: %s",
+  "swd.zip.share.error": "ZIP paylaşılamadı: %s\nZIP konumu: %s",
+  "swd.zip.checkbox.dont_ask_again": "Bir daha sorma"
 }

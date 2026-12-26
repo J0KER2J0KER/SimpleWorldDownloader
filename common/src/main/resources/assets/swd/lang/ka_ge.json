@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "ყოველთვის",
   "swd.tooltip.chunk_map.1": "დააყენეთ, აჩვენებს თუ არა რუკა, რომელი ჩანკები მოთამაშის გარშემო",
   "swd.tooltip.chunk_map.2": "შენახულია ჩამოტვირთვის საქაღალდეში, წინა ჩამოტვირთვების ჩათვლით.",
-  "swd.status.low_disk_space": "დისკზე ცოტა ადგილია: მხოლოდ %s მბ დარჩა"
+  "swd.status.low_disk_space": "დისკზე ცოტა ადგილია: მხოლოდ %s მბ დარჩა",
+  "swd.screen.config.label.zip_after_download": "ZIP ჩამოტვირთვის შემდეგ:",
+  "swd.tooltip.zip_after_download.1": "შენახული სამყაროს ავტომატურად ჩაწერა ZIP-ში",
+  "swd.tooltip.zip_after_download.2": "როცა შენახვა ჩერდება და მისი გაზიარების საშუალება ამოსულ ფანჯარაში.",
+  "swd.button.share_last_world": "ბოლო სამყაროს გაზიარება",
+  "swd.zip.title": "სამყაროს ZIP",
+  "swd.zip.status.packing": "სამყარო ZIP-ში იწერება...",
+  "swd.zip.status.ready": "ZIP მზადაა.",
+  "swd.zip.status.error": "ჩაწერა ვერ მოხერხდა: %s",
+  "swd.zip.button.share": "გაზიარება",
+  "swd.zip.share.copying": "ZIP ზიარდება...",
+  "swd.zip.share.success": "ZIP გაზიარდა: %s",
+  "swd.zip.share.error": "ZIP-ის გაზიარება ვერ მოხერხდა: %s\nZIP-ის მდებარეობა: %s",
+  "swd.zip.checkbox.dont_ask_again": "აღარ იკითხო"
 }

@@ -2,6 +2,7 @@ package com.j0ker2j0ker.swd.client;
 
 import com.j0ker2j0ker.swd.client.screen.SwdConfigScreen;
 import com.j0ker2j0ker.swd.client.download.SaveManager;
+import com.j0ker2j0ker.swd.client.download.WorldZipper;
 import com.j0ker2j0ker.swd.client.util.SwdBossBar;
 import com.j0ker2j0ker.swd.client.util.SwdChunkMap;
 import net.fabricmc.api.ClientModInitializer;
@@ -44,6 +45,7 @@ public class SwdClient implements ClientModInitializer {
         });
 
         ClientLifecycleEvents.CLIENT_STOPPING.register(client -> {
+            WorldZipper.beginGameShutdown();
             SaveManager.stop();
             SwdChunkMap.clear();
             Swd.CONFIG.save();

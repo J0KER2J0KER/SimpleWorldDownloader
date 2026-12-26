@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Всегда",
   "swd.tooltip.chunk_map.1": "Задаётъ, показываетъ ли карта, какіе чанки вокругъ игрока",
   "swd.tooltip.chunk_map.2": "сохранены въ папкѣ загрузокъ, въ томъ числѣ изъ прошлыхъ загрузокъ.",
-  "swd.status.low_disk_space": "Мало мѣста на дискѣ: осталось только %s МБ"
+  "swd.status.low_disk_space": "Мало мѣста на дискѣ: осталось только %s МБ",
+  "swd.screen.config.label.zip_after_download": "ZIP послѣ загрузки:",
+  "swd.tooltip.zip_after_download.1": "Автоматически упаковывать сохранённый міръ въ ZIP",
+  "swd.tooltip.zip_after_download.2": "когда сохраненіе прекращается, и позволить дѣлиться имъ изъ всплывающаго окна.",
+  "swd.button.share_last_world": "Поделиться послѣднимъ міромъ",
+  "swd.zip.title": "ZIP міра",
+  "swd.zip.status.packing": "Міръ упаковывается въ ZIP...",
+  "swd.zip.status.ready": "ZIP готовъ.",
+  "swd.zip.status.error": "Упаковка не удалась: %s",
+  "swd.zip.button.share": "Поделиться",
+  "swd.zip.share.copying": "ZIP передаётся...",
+  "swd.zip.share.success": "ZIP переданъ въ: %s",
+  "swd.zip.share.error": "Не удалось передать ZIP: %s\nРасположеніе ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Больше не спрашивать"
 }

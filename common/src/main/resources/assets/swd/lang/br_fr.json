@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Atav",
   "swd.tooltip.chunk_map.1": "Dibab hag ur gartenn a ziskouez pe chunk tro-dro d'an c'hoarier",
   "swd.tooltip.chunk_map.2": "a zo enrollet en teul telechariañ, e-barzh an telechargadennoù kent ivez.",
-  "swd.status.low_disk_space": "Nebez egor war ar gantenn: n'eus ket nemet %s MB digor"
+  "swd.status.low_disk_space": "Nebez egor war ar gantenn: n'eus ket nemet %s MB digor",
+  "swd.screen.config.label.zip_after_download": "ZIP goude pellgargañ:",
+  "swd.tooltip.zip_after_download.1": "Pakadur emgefreek ar bed enrollet e-barzh ur ZIP",
+  "swd.tooltip.zip_after_download.2": "pa baouez an enrolladur ha gweredekaat ar rannañ anezhañ adalek ur prenestr-bann.",
+  "swd.button.share_last_world": "Rannañ ar bed diwezhañ",
+  "swd.zip.title": "ZIP ar bed",
+  "swd.zip.status.packing": "O pakadur ar bed er ZIP...",
+  "swd.zip.status.ready": "Prest eo ar ZIP.",
+  "swd.zip.status.error": "C'hwitet eo an pakadur: %s",
+  "swd.zip.button.share": "Rannañ",
+  "swd.zip.share.copying": "O rannañ ar ZIP...",
+  "swd.zip.share.success": "ZIP rannet e-barzh: %s",
+  "swd.zip.share.error": "N'eus ket bet gallet rannañ ar ZIP: %s\nLec'hiadur ar ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Na c'houlenn ket en-dro"
 }

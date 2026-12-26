@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Ëmmer",
   "swd.tooltip.chunk_map.1": "Stëll an, ob eng Kaart weist, wéi eng Chunks ronderëm de Spiller",
   "swd.tooltip.chunk_map.2": "am Download-Ordner gespäichert sinn, och aus fréiere Downloads.",
-  "swd.status.low_disk_space": "Wéineg Plaz op der Disk: just nach %s MB fräi"
+  "swd.status.low_disk_space": "Wéineg Plaz op der Disk: just nach %s MB fräi",
+  "swd.screen.config.label.zip_after_download": "ZIP no dem Download:",
+  "swd.tooltip.zip_after_download.1": "Déi gespäichert Welt automatesch an eng ZIP packen",
+  "swd.tooltip.zip_after_download.2": "wann d'Späicheren ophält an d'Deelen iwwer e Pop-up erlaabt.",
+  "swd.button.share_last_world": "Lescht Welt deelen",
+  "swd.zip.title": "Welt-ZIP",
+  "swd.zip.status.packing": "Welt gëtt an ZIP gepackt...",
+  "swd.zip.status.ready": "ZIP ass fäerdeg.",
+  "swd.zip.status.error": "Packe feelgeschloen: %s",
+  "swd.zip.button.share": "Deelen",
+  "swd.zip.share.copying": "ZIP gëtt gedeelt...",
+  "swd.zip.share.success": "ZIP gedeelt no: %s",
+  "swd.zip.share.error": "ZIP konnt net gedeelt ginn: %s\nZIP-Plaz: %s",
+  "swd.zip.checkbox.dont_ask_again": "Net nach frot"
 }

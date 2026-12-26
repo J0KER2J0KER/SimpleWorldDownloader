@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Vždy",
   "swd.tooltip.chunk_map.1": "Nastaví, či mapa ukazuje, ktoré chunky okolo hráča",
   "swd.tooltip.chunk_map.2": "sú uložené v priečinku sťahovania, aj z predchádzajúcich sťahovaní.",
-  "swd.status.low_disk_space": "Málo miesta na disku: zostáva len %s MB"
+  "swd.status.low_disk_space": "Málo miesta na disku: zostáva len %s MB",
+  "swd.screen.config.label.zip_after_download": "ZIP po stiahnutí:",
+  "swd.tooltip.zip_after_download.1": "Automaticky zabaliť uložený svet do ZIPu",
+  "swd.tooltip.zip_after_download.2": "keď sa ukladanie zastaví a umožniť jeho zdieľanie z vyskakovacieho okna.",
+  "swd.button.share_last_world": "Zdieľať posledný svet",
+  "swd.zip.title": "ZIP sveta",
+  "swd.zip.status.packing": "Svet sa balí do ZIPu...",
+  "swd.zip.status.ready": "ZIP je pripravený.",
+  "swd.zip.status.error": "Balenie zlyhalo: %s",
+  "swd.zip.button.share": "Zdieľať",
+  "swd.zip.share.copying": "ZIP sa zdieľa...",
+  "swd.zip.share.success": "ZIP zdieľaný do: %s",
+  "swd.zip.share.error": "ZIP sa nepodarilo zdieľať: %s\nUmiestnenie ZIPu: %s",
+  "swd.zip.checkbox.dont_ask_again": "Už sa nepýtať"
 }

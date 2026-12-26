@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "tenpo ale",
   "swd.tooltip.chunk_map.1": "o pana e sona pi ma lili ni: ma lili pi poka jan",
   "swd.tooltip.chunk_map.2": "li awen lon poki pali, kin lon pali pini.",
-  "swd.status.low_disk_space": "poki ilo li lili: %s MB taso li lon"
+  "swd.status.low_disk_space": "poki ilo li lili: %s MB taso li lon",
+  "swd.screen.config.label.zip_after_download": "ZIP tan kama:",
+  "swd.tooltip.zip_after_download.1": "o pana e ma awen lon insa ZIP kepeken ilo",
+  "swd.tooltip.zip_after_download.2": "tenpo pini la awen li pini la, o ken pana e ona tan ilo lili.",
+  "swd.button.share_last_world": "o pana e ma pini",
+  "swd.zip.title": "ZIP pi ma",
+  "swd.zip.status.packing": "ilo li pana e ma lon insa ZIP...",
+  "swd.zip.status.ready": "ZIP li pini.",
+  "swd.zip.status.error": "pana li pakala: %s",
+  "swd.zip.button.share": "o pana",
+  "swd.zip.share.copying": "ilo li pana e ZIP...",
+  "swd.zip.share.success": "ZIP li tawa: %s",
+  "swd.zip.share.error": "ZIP li ken ala pana: %s\nma pi ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "o toki ala sin"
 }

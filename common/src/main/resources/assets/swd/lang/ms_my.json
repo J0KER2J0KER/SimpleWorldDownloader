@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Sentiasa",
   "swd.tooltip.chunk_map.1": "Tetapkan sama ada peta menunjukkan chunk yang berada di sekeliling pemain",
   "swd.tooltip.chunk_map.2": "disimpan dalam folder muat turun, termasuk muat turun terdahulu.",
-  "swd.status.low_disk_space": "Ruang cakera rendah: hanya %s MB tinggal"
+  "swd.status.low_disk_space": "Ruang cakera rendah: hanya %s MB tinggal",
+  "swd.screen.config.label.zip_after_download": "ZIP selepas muat turun:",
+  "swd.tooltip.zip_after_download.1": "Pek dunia yang disimpan ke ZIP secara automatik",
+  "swd.tooltip.zip_after_download.2": "apabila penyimpanan berhenti dan benarkan perkongsian daripada pop-up.",
+  "swd.button.share_last_world": "Kongsi dunia terakhir",
+  "swd.zip.title": "ZIP dunia",
+  "swd.zip.status.packing": "Mengepak dunia ke ZIP...",
+  "swd.zip.status.ready": "ZIP sedia.",
+  "swd.zip.status.error": "Pengepakan gagal: %s",
+  "swd.zip.button.share": "Kongsi",
+  "swd.zip.share.copying": "Mengongsi ZIP...",
+  "swd.zip.share.success": "ZIP dikongsi ke: %s",
+  "swd.zip.share.error": "Tidak dapat mengongsi ZIP: %s\nLokasi ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Jangan tanya lagi"
 }

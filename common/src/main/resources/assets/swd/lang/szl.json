@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Zawdy",
   "swd.tooltip.chunk_map.1": "Ustaw, czy mapa pokazuje, kere chunki dookoła gracza",
   "swd.tooltip.chunk_map.2": "sōm zapisane w folderze pobieraniŏ, tyż z wczaśniejszych pobrań.",
-  "swd.status.low_disk_space": "Mało placu na dysku: zostało ino %s MB"
+  "swd.status.low_disk_space": "Mało placu na dysku: zostało ino %s MB",
+  "swd.screen.config.label.zip_after_download": "ZIP po pobraniu:",
+  "swd.tooltip.zip_after_download.1": "Automatycznie spakuj zapisany świat do ZIP",
+  "swd.tooltip.zip_after_download.2": "kedy zapisowańy sie zatrzima i przijozwól udostympnić go z ôkna podryncznego.",
+  "swd.button.share_last_world": "Udostympniyj ôstatni świat",
+  "swd.zip.title": "ZIP świata",
+  "swd.zip.status.packing": "Pakowanie świata do ZIP...",
+  "swd.zip.status.ready": "ZIP je gotowy.",
+  "swd.zip.status.error": "Pakowanie sie niy powiodło: %s",
+  "swd.zip.button.share": "Udostympniyj",
+  "swd.zip.share.copying": "Udostympnia ZIP...",
+  "swd.zip.share.success": "ZIP udostympniōny we: %s",
+  "swd.zip.share.error": "Niy szło udostympnić ZIP: %s\nPołożenie ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Niy pytaj wiyncyj"
 }

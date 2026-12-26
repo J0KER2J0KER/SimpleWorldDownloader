@@ -44,7 +44,7 @@ final class ConfigScrollPanel extends AbstractScrollArea {
 
     @Override
     protected int contentHeight() {
-        return 365;
+        return 410;
     }
 
     @Override

@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Illumë",
   "swd.tooltip.chunk_map.1": "Pé cé rumba rundar yé kelder hapier",
   "swd.tooltip.chunk_map.2": "yé thandor download, asaré i fúmë.",
-  "swd.status.low_disk_space": "Nóre úva: er %s MB lávar"
+  "swd.status.low_disk_space": "Nóre úva: er %s MB lávar",
+  "swd.screen.config.label.zip_after_download": "ZIP apa naltatoli:",
+  "swd.tooltip.zip_after_download.1": "Ambar hapana naltuva ZIP",
+  "swd.tooltip.zip_after_download.2": "íre hapa tyela ar lavë nyariya et pop-up.",
+  "swd.button.share_last_world": "Nyara métima ambar",
+  "swd.zip.title": "Ambar ZIP",
+  "swd.zip.status.packing": "Naltë ambar ZIP...",
+  "swd.zip.status.ready": "ZIP sérë.",
+  "swd.zip.status.error": "Naltië túlë: %s",
+  "swd.zip.button.share": "Nyara",
+  "swd.zip.share.copying": "Nyarië ZIP...",
+  "swd.zip.share.success": "ZIP nyarna mi: %s",
+  "swd.zip.share.error": "Lá polë nyara ZIP: %s\nNómë ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Áva maquetë ata"
 }

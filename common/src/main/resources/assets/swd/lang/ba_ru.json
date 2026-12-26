@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Һәр ваҡыт",
   "swd.tooltip.chunk_map.1": "Картаның уйнаусы тирәһендәге ниндәй чанктарҙың",
   "swd.tooltip.chunk_map.2": "скачивание папкаһында һаҡланыуын күрһәтеүҙе билдәләй, шул иҫәптән элекке скачиваниеларҙан.",
-  "swd.status.low_disk_space": "Дискта аҙ урын ҡалды: бары тик %s МБ буш"
+  "swd.status.low_disk_space": "Дискта аҙ урын ҡалды: бары тик %s МБ буш",
+  "swd.screen.config.label.zip_after_download": "Скачать иткәс ZIP:",
+  "swd.tooltip.zip_after_download.1": "Һаҡланған донъяны автоматик рәүештә ZIP-ҡа йыйыу",
+  "swd.tooltip.zip_after_download.2": "һаҡлау туҡтағас һәм уны ҡалҡыу тәҙрә аша бүлешеү мөмкинлеге.",
+  "swd.button.share_last_world": "Һуңғы донъяны бүлешеү",
+  "swd.zip.title": "Донъя ZIP-ы",
+  "swd.zip.status.packing": "Донъя ZIP-ҡа йыйыла...",
+  "swd.zip.status.ready": "ZIP әҙер.",
+  "swd.zip.status.error": "Йыйыу уңышһыҙ: %s",
+  "swd.zip.button.share": "Бүлешеү",
+  "swd.zip.share.copying": "ZIP бүлешелә...",
+  "swd.zip.share.success": "ZIP бында бүлешелде: %s",
+  "swd.zip.share.error": "ZIP-ты бүлешеп булманы: %s\nZIP урыны: %s",
+  "swd.zip.checkbox.dont_ask_again": "Башҡа һорама"
 }

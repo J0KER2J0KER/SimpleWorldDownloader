@@ -28,6 +28,8 @@ public class SwdConfig {
     }
 
     public String saveWorldTo = "";
+    public boolean zipAfterDownload = true;
+    public String lastWorldFolder = "";
     public boolean autoDownload = false;
     public boolean stopSavingOnDeath = false;
     public boolean resumeDownloads = true;
@@ -74,6 +76,7 @@ public class SwdConfig {
         if (notificationMode == null) notificationMode = NotificationMode.ACTIONBAR;
         if (chunkMapMode == null) chunkMapMode = ChunkMapMode.WHILE_DOWNLOADING;
         if (saveWorldTo == null) saveWorldTo = "";
+        if (lastWorldFolder == null) lastWorldFolder = "";
         if (saveDistance < 0) saveDistance = 0;
         if (saveDistance > RENDER_DISTANCE_SAVE_DISTANCE) saveDistance = RENDER_DISTANCE_SAVE_DISTANCE;
     }
@@ -86,7 +89,16 @@ public class SwdConfig {
         }
     }
 
+    public void rememberWorldFolder(Path worldFolder) {
+        if (worldFolder == null) return;
+        String folder = worldFolder.toAbsolutePath().normalize().toString();
+        if (folder.equals(lastWorldFolder)) return;
+        lastWorldFolder = folder;
+        save();
+    }
+
     public void save() {
+        if (path == null) return;
         try {
             Files.writeString(path, GSON.toJson(this));
         } catch (IOException e) {

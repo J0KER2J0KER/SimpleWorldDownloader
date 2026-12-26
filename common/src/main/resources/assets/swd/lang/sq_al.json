@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Gjithmonë",
   "swd.tooltip.chunk_map.1": "Cakton nëse një hartë tregon cilat chunk-e rreth lojtarit",
   "swd.tooltip.chunk_map.2": "janë ruajtur në dosjen e shkarkimit, përfshirë shkarkimet e mëparshme.",
-  "swd.status.low_disk_space": "Pak hapësirë në disk: kanë mbetur vetëm %s MB"
+  "swd.status.low_disk_space": "Pak hapësirë në disk: kanë mbetur vetëm %s MB",
+  "swd.screen.config.label.zip_after_download": "ZIP pas shkarkimit:",
+  "swd.tooltip.zip_after_download.1": "Paketo automatikisht botën e ruajtur në ZIP",
+  "swd.tooltip.zip_after_download.2": "kur ruajtja ndalon dhe lejo ndarjen e saj nga një dritare pop-up.",
+  "swd.button.share_last_world": "Shpërndaj botën e fundit",
+  "swd.zip.title": "ZIP-i i botës",
+  "swd.zip.status.packing": "Po paketohet bota në ZIP...",
+  "swd.zip.status.ready": "ZIP-i është gati.",
+  "swd.zip.status.error": "Paketimi dështoi: %s",
+  "swd.zip.button.share": "Shpërndaj",
+  "swd.zip.share.copying": "Po shpërndahet ZIP-i...",
+  "swd.zip.share.success": "ZIP u shpërnda në: %s",
+  "swd.zip.share.error": "Nuk mund të shpërndahej ZIP-i: %s\nVendndodhja e ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Mos pyet më"
 }

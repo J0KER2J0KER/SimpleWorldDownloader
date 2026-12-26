@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "常",
   "swd.tooltip.chunk_map.1": "設是否以圖示玩家周圍何區塊",
   "swd.tooltip.chunk_map.2": "存於下載之夾，含前次所下。",
-  "swd.status.low_disk_space": "磁碟空間將盡：僅餘 %s MB 可用"
+  "swd.status.low_disk_space": "磁碟空間將盡：僅餘 %s MB 可用",
+  "swd.screen.config.label.zip_after_download": "下載後封裝 ZIP：",
+  "swd.tooltip.zip_after_download.1": "自動將所存世界封裝為 ZIP",
+  "swd.tooltip.zip_after_download.2": "存檔止時，得以彈窗分享之。",
+  "swd.button.share_last_world": "分享末次世界",
+  "swd.zip.title": "世界 ZIP",
+  "swd.zip.status.packing": "正在封裝世界為 ZIP...",
+  "swd.zip.status.ready": "ZIP 已備。",
+  "swd.zip.status.error": "封裝失敗：%s",
+  "swd.zip.button.share": "分享",
+  "swd.zip.share.copying": "正在分享 ZIP...",
+  "swd.zip.share.success": "已分享 ZIP 至：%s",
+  "swd.zip.share.error": "未能分享 ZIP：%s\nZIP 所在：%s",
+  "swd.zip.checkbox.dont_ask_again": "勿復問"
 }

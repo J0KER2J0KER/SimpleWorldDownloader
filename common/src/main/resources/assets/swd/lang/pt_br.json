@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Sempre",
   "swd.tooltip.chunk_map.1": "Define se um mapa mostra quais chunks ao redor do jogador",
   "swd.tooltip.chunk_map.2": "estão salvos na pasta de downloads, incluindo downloads anteriores.",
-  "swd.status.low_disk_space": "Pouco espaço em disco: apenas %s MB livres"
+  "swd.status.low_disk_space": "Pouco espaço em disco: apenas %s MB livres",
+  "swd.screen.config.label.zip_after_download": "ZIP após o download:",
+  "swd.tooltip.zip_after_download.1": "Compactar automaticamente o mundo salvo em um ZIP",
+  "swd.tooltip.zip_after_download.2": "quando o salvamento parar e permitir compartilhá-lo a partir de um pop-up.",
+  "swd.button.share_last_world": "Compartilhar último mundo",
+  "swd.zip.title": "ZIP do mundo",
+  "swd.zip.status.packing": "Compactando o mundo em ZIP...",
+  "swd.zip.status.ready": "O ZIP está pronto.",
+  "swd.zip.status.error": "Falha ao compactar: %s",
+  "swd.zip.button.share": "Compartilhar",
+  "swd.zip.share.copying": "Compartilhando ZIP...",
+  "swd.zip.share.success": "ZIP compartilhado em: %s",
+  "swd.zip.share.error": "Não foi possível compartilhar o ZIP: %s\nLocal do ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Não perguntar novamente"
 }

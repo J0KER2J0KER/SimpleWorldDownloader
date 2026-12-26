@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Alltid",
   "swd.tooltip.chunk_map.1": "Ställ in um e kart visar wilka chunks runt spelerin",
   "swd.tooltip.chunk_map.2": "sum ir sparad i nedladdningsmappun, og från tidigare nedladdningar.",
-  "swd.status.low_disk_space": "Lite ledug diskplass: bara %s MB kvar"
+  "swd.status.low_disk_space": "Lite ledug diskplass: bara %s MB kvar",
+  "swd.screen.config.label.zip_after_download": "ZIP etter nedladdning:",
+  "swd.tooltip.zip_after_download.1": "Pakk autematiskt dan sparada världin i en ZIP",
+  "swd.tooltip.zip_after_download.2": "när sparninga stannar og lat henne delas frå en pop-up.",
+  "swd.button.share_last_world": "Del senasta världin",
+  "swd.zip.title": "Värld-ZIP",
+  "swd.zip.status.packing": "Pakkar världin i ZIP...",
+  "swd.zip.status.ready": "ZIP är klart.",
+  "swd.zip.status.error": "Pakning misslyckades: %s",
+  "swd.zip.button.share": "Del",
+  "swd.zip.share.copying": "Delar ZIP...",
+  "swd.zip.share.success": "ZIP delad till: %s",
+  "swd.zip.share.error": "Kunde inte dela ZIP: %s\nZIP-plats: %s",
+  "swd.zip.checkbox.dont_ask_again": "Fråg itj ien"
 }

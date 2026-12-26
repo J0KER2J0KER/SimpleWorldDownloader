@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "دائمًا",
   "swd.tooltip.chunk_map.1": "حدد ما إذا كانت الخريطة تعرض القطع المحيطة باللاعب",
   "swd.tooltip.chunk_map.2": "المحفوظة في مجلد التنزيل، بما في ذلك التنزيلات السابقة.",
-  "swd.status.low_disk_space": "مساحة القرص منخفضة: تبقى %s ميغابايت فقط"
+  "swd.status.low_disk_space": "مساحة القرص منخفضة: تبقى %s ميغابايت فقط",
+  "swd.screen.config.label.zip_after_download": "ضغط ZIP بعد التنزيل:",
+  "swd.tooltip.zip_after_download.1": "ضغط العالم المحفوظ تلقائيًا إلى ملف ZIP",
+  "swd.tooltip.zip_after_download.2": "عند توقف الحفظ والسماح بمشاركته من نافذة منبثقة.",
+  "swd.button.share_last_world": "مشاركة آخر عالم",
+  "swd.zip.title": "ملف ZIP للعالم",
+  "swd.zip.status.packing": "جارٍ ضغط العالم إلى ZIP...",
+  "swd.zip.status.ready": "ملف ZIP جاهز.",
+  "swd.zip.status.error": "فشل الضغط: %s",
+  "swd.zip.button.share": "مشاركة",
+  "swd.zip.share.copying": "جارٍ مشاركة ZIP...",
+  "swd.zip.share.success": "تمت مشاركة ZIP إلى: %s",
+  "swd.zip.share.error": "تعذّرت مشاركة ZIP: %s\nموقع ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "لا تسأل مرة أخرى"
 }

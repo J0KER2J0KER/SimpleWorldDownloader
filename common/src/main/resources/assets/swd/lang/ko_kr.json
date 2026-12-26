@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "항상",
   "swd.tooltip.chunk_map.1": "플레이어 주변의 어떤 청크가 다운로드 폴더에 저장되어 있는지",
   "swd.tooltip.chunk_map.2": "지도에 표시할지 설정합니다. 이전 다운로드도 포함됩니다.",
-  "swd.status.low_disk_space": "디스크 공간이 부족합니다: %s MB만 남음"
+  "swd.status.low_disk_space": "디스크 공간이 부족합니다: %s MB만 남음",
+  "swd.screen.config.label.zip_after_download": "다운로드 후 ZIP:",
+  "swd.tooltip.zip_after_download.1": "저장된 월드를 자동으로 ZIP으로 묶기",
+  "swd.tooltip.zip_after_download.2": "저장이 끝나면 팝업에서 공유할 수 있게 합니다.",
+  "swd.button.share_last_world": "마지막 월드 공유",
+  "swd.zip.title": "월드 ZIP",
+  "swd.zip.status.packing": "월드를 ZIP으로 묶는 중...",
+  "swd.zip.status.ready": "ZIP 준비 완료.",
+  "swd.zip.status.error": "묶기 실패: %s",
+  "swd.zip.button.share": "공유",
+  "swd.zip.share.copying": "ZIP 공유 중...",
+  "swd.zip.share.success": "ZIP 공유 위치: %s",
+  "swd.zip.share.error": "ZIP을 공유할 수 없음: %s\nZIP 위치: %s",
+  "swd.zip.checkbox.dont_ask_again": "다시 묻지 않기"
 }

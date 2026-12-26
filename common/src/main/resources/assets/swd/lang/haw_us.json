@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Mau",
   "swd.tooltip.chunk_map.1": "Hoʻonoho inā hōʻike ka palapala ʻāina i nā chunk a puni ka mea pāʻani",
   "swd.tooltip.chunk_map.2": "i mālama ʻia i loko o ka waihona hoʻoiho, me nā hoʻoiho mua.",
-  "swd.status.low_disk_space": "Ua emi ka wahi o ka diska: he %s MB wale nō i koe"
+  "swd.status.low_disk_space": "Ua emi ka wahi o ka diska: he %s MB wale nō i koe",
+  "swd.screen.config.label.zip_after_download": "ZIP ma hope o ka hoʻoiho ʻana:",
+  "swd.tooltip.zip_after_download.1": "E hoʻopili aunoa i ka honua i mālama ʻia i loko o kahi ZIP",
+  "swd.tooltip.zip_after_download.2": "ke pau ka mālama ʻana a ʻae i ke kaʻana ʻana mai kahi puka lele.",
+  "swd.button.share_last_world": "Kaʻana i ka honua hope loa",
+  "swd.zip.title": "ZIP honua",
+  "swd.zip.status.packing": "Ke hoʻopili nei i ka honua i ZIP...",
+  "swd.zip.status.ready": "Mākaukau ka ZIP.",
+  "swd.zip.status.error": "Ua hāʻule ka hoʻopili ʻana: %s",
+  "swd.zip.button.share": "Kaʻana",
+  "swd.zip.share.copying": "Ke kaʻana nei i ka ZIP...",
+  "swd.zip.share.success": "Ua kaʻana ʻia ka ZIP i: %s",
+  "swd.zip.share.error": "ʻAʻole hiki ke kaʻana i ka ZIP: %s\nWahi ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Mai nīnau hou"
 }

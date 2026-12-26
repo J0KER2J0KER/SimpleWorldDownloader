@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Mgbe niile",
   "swd.tooltip.chunk_map.1": "Tọọ ma mapa na-egosi chunk ndị gbara onye egwuregwu gburugburu",
   "swd.tooltip.chunk_map.2": "ka echekwara na nchekwa nbudata, tinyere nbudata mbụ.",
-  "swd.status.low_disk_space": "Obere ohere diski: naanị %s MB fọrọ"
+  "swd.status.low_disk_space": "Obere ohere diski: naanị %s MB fọrọ",
+  "swd.screen.config.label.zip_after_download": "ZIP mgbe nbudata gasịrị:",
+  "swd.tooltip.zip_after_download.1": "Jiri aka kpọchie ụwa echekwara n'ime ZIP",
+  "swd.tooltip.zip_after_download.2": "mgbe nchekwa kwụsịrị ma kwe ka e kesaa ya site na pop-up.",
+  "swd.button.share_last_world": "Kesaa ụwa ikpeazụ",
+  "swd.zip.title": "ZIP ụwa",
+  "swd.zip.status.packing": "Na-akpọchi ụwa n'ime ZIP...",
+  "swd.zip.status.ready": "ZIP dị njikere.",
+  "swd.zip.status.error": "Mkpọchi dara: %s",
+  "swd.zip.button.share": "Kesaa",
+  "swd.zip.share.copying": "Na-ekesa ZIP...",
+  "swd.zip.share.success": "E kesara ZIP na: %s",
+  "swd.zip.share.error": "Enweghị ike ikesa ZIP: %s\nEbe ZIP dị: %s",
+  "swd.zip.checkbox.dont_ask_again": "Ajụla ọzọ"
 }

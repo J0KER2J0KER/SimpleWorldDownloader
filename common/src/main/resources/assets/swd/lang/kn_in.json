@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "ಯಾವಾಗಲೂ",
   "swd.tooltip.chunk_map.1": "ಆಟಗಾರನ ಸುತ್ತ ಯಾವ ಚಂಕ್‌ಗಳು ಡೌನ್‌ಲೋಡ್ ಫೋಲ್ಡರ್‌ನಲ್ಲಿ",
   "swd.tooltip.chunk_map.2": "ಉಳಿಸಲಾಗಿವೆ ಎಂದು ನಕ್ಷೆ ತೋರಿಸಬೇಕೇ ಎಂದು ಹೊಂದಿಸಿ, ಹಿಂದಿನ ಡೌನ್‌ಲೋಡ್‌ಗಳನ್ನೂ ಒಳಗೊಂಡಂತೆ.",
-  "swd.status.low_disk_space": "ಡಿಸ್ಕ್ ಸ್ಥಳ ಕಡಿಮೆಯಾಗಿದೆ: ಕೇವಲ %s MB ಉಳಿದಿದೆ"
+  "swd.status.low_disk_space": "ಡಿಸ್ಕ್ ಸ್ಥಳ ಕಡಿಮೆಯಾಗಿದೆ: ಕೇವಲ %s MB ಉಳಿದಿದೆ",
+  "swd.screen.config.label.zip_after_download": "ಡೌನ್‌ಲೋಡ್ ನಂತರ ZIP:",
+  "swd.tooltip.zip_after_download.1": "ಉಳಿಸಿದ ಜಗತ್ತನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ZIP ಗೆ ಪ್ಯಾಕ್ ಮಾಡಿ",
+  "swd.tooltip.zip_after_download.2": "ಉಳಿಸುವಿಕೆ ನಿಂತಾಗ ಮತ್ತು ಪಾಪ್-ಅಪ್‌ನಿಂದ ಅದನ್ನು ಹಂಚಿಕೊಳ್ಳಲು ಅನುಮತಿಸಿ.",
+  "swd.button.share_last_world": "ಕೊನೆಯ ಜಗತ್ತನ್ನು ಹಂಚಿಕೊಳ್ಳಿ",
+  "swd.zip.title": "ವಿಶ್ವ ZIP",
+  "swd.zip.status.packing": "ಜಗತ್ತನ್ನು ZIP ಗೆ ಪ್ಯಾಕ್ ಮಾಡಲಾಗುತ್ತಿದೆ...",
+  "swd.zip.status.ready": "ZIP ಸಿದ್ಧವಾಗಿದೆ.",
+  "swd.zip.status.error": "ಪ್ಯಾಕಿಂಗ್ ವಿಫಲವಾಗಿದೆ: %s",
+  "swd.zip.button.share": "ಹಂಚಿಕೊಳ್ಳಿ",
+  "swd.zip.share.copying": "ZIP ಹಂಚಿಕೊಳ್ಳಲಾಗುತ್ತಿದೆ...",
+  "swd.zip.share.success": "ZIP ಇಲ್ಲಿಗೆ ಹಂಚಲಾಗಿದೆ: %s",
+  "swd.zip.share.error": "ZIP ಹಂಚಿಕೊಳ್ಳಲು ಸಾಧ್ಯವಾಗಿಲ್ಲ: %s\nZIP ಸ್ಥಳ: %s",
+  "swd.zip.checkbox.dont_ask_again": "ಮತ್ತೆ ಕೇಳಬೇಡಿ"
 }

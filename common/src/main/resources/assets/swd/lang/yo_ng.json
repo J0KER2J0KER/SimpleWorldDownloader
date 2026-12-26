@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Nigbagbogbo",
   "swd.tooltip.chunk_map.1": "Ṣeto boya maapu fi hàn iru chunk ni ayika ẹrọ orin",
   "swd.tooltip.chunk_map.2": "ti a fipamọ sinu folda igbasilẹ, pẹlu igbasilẹ iṣaaju.",
-  "swd.status.low_disk_space": "Aaye disiki kere: %s MB nikan ni o ku"
+  "swd.status.low_disk_space": "Aaye disiki kere: %s MB nikan ni o ku",
+  "swd.screen.config.label.zip_after_download": "ZIP lẹyin igbasilẹ:",
+  "swd.tooltip.zip_after_download.1": "Ṣe ipapọ agbaye ti o fipamọ laifọwọyi sinu ZIP",
+  "swd.tooltip.zip_after_download.2": "nigbati fifipamọ ba duro ati gba laaye lati pin lati inu pop-up.",
+  "swd.button.share_last_world": "Pin agbaye ti o kẹhin",
+  "swd.zip.title": "Agbaye ZIP",
+  "swd.zip.status.packing": "N n ṣe ipapọ agbaye sinu ZIP...",
+  "swd.zip.status.ready": "ZIP ti ṣetan.",
+  "swd.zip.status.error": "Ipapọ kuna: %s",
+  "swd.zip.button.share": "Pin",
+  "swd.zip.share.copying": "N pin ZIP...",
+  "swd.zip.share.success": "Ti pin ZIP si: %s",
+  "swd.zip.share.error": "Ko le pin ZIP: %s\nIbi ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Má tun bi mó"
 }

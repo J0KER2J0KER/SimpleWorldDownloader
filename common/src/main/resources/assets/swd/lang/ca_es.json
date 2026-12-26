@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Sempre",
   "swd.tooltip.chunk_map.1": "Configura si un mapa mostra quins chunks al voltant del jugador",
   "swd.tooltip.chunk_map.2": "estan desats a la carpeta de descàrregues, també de descàrregues anteriors.",
-  "swd.status.low_disk_space": "Poc espai al disc: només queden %s MB lliures"
+  "swd.status.low_disk_space": "Poc espai al disc: només queden %s MB lliures",
+  "swd.screen.config.label.zip_after_download": "ZIP després de la descàrrega:",
+  "swd.tooltip.zip_after_download.1": "Empaqueta automàticament el món desat en un ZIP",
+  "swd.tooltip.zip_after_download.2": "quan s'aturi l'emmagatzematge i permet compartir-lo des d'una finestra emergent.",
+  "swd.button.share_last_world": "Comparteix l'últim món",
+  "swd.zip.title": "ZIP del món",
+  "swd.zip.status.packing": "S'està empaquetant el món en un ZIP...",
+  "swd.zip.status.ready": "El ZIP està llest.",
+  "swd.zip.status.error": "L'empaquetatge ha fallat: %s",
+  "swd.zip.button.share": "Comparteix",
+  "swd.zip.share.copying": "S'està compartint el ZIP...",
+  "swd.zip.share.success": "ZIP compartit a: %s",
+  "swd.zip.share.error": "No s'ha pogut compartir el ZIP: %s\nUbicació del ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "No tornar a preguntar"
 }

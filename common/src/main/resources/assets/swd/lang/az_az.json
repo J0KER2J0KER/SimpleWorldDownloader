@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Həmişə",
   "swd.tooltip.chunk_map.1": "Xəritənin oyunçunun ətrafındakı hansı çunkların",
   "swd.tooltip.chunk_map.2": "yükləmə qovluğunda saxlandığını göstərməsini təyin edir, əvvəlki yükləmələr də daxil.",
-  "swd.status.low_disk_space": "Diskdə az boş yer var: yalnız %s MB qalıb"
+  "swd.status.low_disk_space": "Diskdə az boş yer var: yalnız %s MB qalıb",
+  "swd.screen.config.label.zip_after_download": "Yükləmədən sonra ZIP:",
+  "swd.tooltip.zip_after_download.1": "Yadda saxlanılan dünyanı avtomatik ZIP-ə yığ",
+  "swd.tooltip.zip_after_download.2": "saxlama dayandıqda və onu açılan pəncərədən paylaşmağa imkan ver.",
+  "swd.button.share_last_world": "Son dünyanı paylaş",
+  "swd.zip.title": "Dünya ZIP-i",
+  "swd.zip.status.packing": "Dünya ZIP-ə yığılır...",
+  "swd.zip.status.ready": "ZIP hazırdır.",
+  "swd.zip.status.error": "Yığma alınmadı: %s",
+  "swd.zip.button.share": "Paylaş",
+  "swd.zip.share.copying": "ZIP paylaşılır...",
+  "swd.zip.share.success": "ZIP paylaşıldı: %s",
+  "swd.zip.share.error": "ZIP paylaşıla bilmədi: %s\nZIP yeri: %s",
+  "swd.zip.checkbox.dont_ask_again": "Bir daha soruşma"
 }

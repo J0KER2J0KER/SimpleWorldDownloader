@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Visada",
   "swd.tooltip.chunk_map.1": "Nustato, ar žemėlapis rodo, kurie chunkai aplink žaidėją",
   "swd.tooltip.chunk_map.2": "yra išsaugoti atsisiuntimų aplanke, įskaitant ankstesnius atsisiuntimus.",
-  "swd.status.low_disk_space": "Mažai vietos diske: liko tik %s MB"
+  "swd.status.low_disk_space": "Mažai vietos diske: liko tik %s MB",
+  "swd.screen.config.label.zip_after_download": "ZIP po atsisiuntimo:",
+  "swd.tooltip.zip_after_download.1": "Automatiškai supakuoti išsaugotą pasaulį į ZIP",
+  "swd.tooltip.zip_after_download.2": "kai įrašymas sustoja, ir leisti juo dalytis iš iškylančio lango.",
+  "swd.button.share_last_world": "Dalytis paskutiniu pasauliu",
+  "swd.zip.title": "Pasaulio ZIP",
+  "swd.zip.status.packing": "Pasaulis pakuojamas į ZIP...",
+  "swd.zip.status.ready": "ZIP paruoštas.",
+  "swd.zip.status.error": "Pakavimas nepavyko: %s",
+  "swd.zip.button.share": "Dalytis",
+  "swd.zip.share.copying": "Dalinamasi ZIP...",
+  "swd.zip.share.success": "ZIP paskelbtas: %s",
+  "swd.zip.share.error": "Nepavyko paskelbti ZIP: %s\nZIP vieta: %s",
+  "swd.zip.checkbox.dont_ask_again": "Daugiau nebeklausti"
 }

@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Daimos",
   "swd.tooltip.chunk_map.1": "Heaitta čájehago kárta makkár chunkat spilári birra",
   "swd.tooltip.chunk_map.2": "leat vurkejuvvon viežžanmappii, maiddái ovddit viežžamiin.",
-  "swd.status.low_disk_space": "Unna báiki diskas: dušše %s MB báhcá"
+  "swd.status.low_disk_space": "Unna báiki diskas: dušše %s MB báhcá",
+  "swd.screen.config.label.zip_after_download": "ZIP vieččama maŋŋá:",
+  "swd.tooltip.zip_after_download.1": "Páhkket sáddejuvvon máilmmi automáhtalaččat ZIP-ii",
+  "swd.tooltip.zip_after_download.2": "go sádden giddet ja duodaštuvvo juohkit dan pop-up-eahpariiddas.",
+  "swd.button.share_last_world": "Juohke maŋimuš máilmmi",
+  "swd.zip.title": "Máilmmi-ZIP",
+  "swd.zip.status.packing": "Páhkke máilmmi ZIP-ii...",
+  "swd.zip.status.ready": "ZIP lea gárvvis.",
+  "swd.zip.status.error": "Páhkken eahpádus: %s",
+  "swd.zip.button.share": "Juohke",
+  "swd.zip.share.copying": "Juohká ZIP...",
+  "swd.zip.share.success": "ZIP juohkkojuvvon: %s",
+  "swd.zip.share.error": "Ii sáhttán juohkit ZIP: %s\nZIP sajádat: %s",
+  "swd.zip.checkbox.dont_ask_again": "Ale jeara fas"
 }

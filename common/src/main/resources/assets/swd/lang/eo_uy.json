@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Ĉiam",
   "swd.tooltip.chunk_map.1": "Agordas ĉu mapo montras kiuj ĉunkoj ĉirkaŭ la ludanto",
   "swd.tooltip.chunk_map.2": "estas konservataj en la elŝuta dosierujo, inkluzive de antaŭaj elŝutoj.",
-  "swd.status.low_disk_space": "Malmulte da diskospaco: nur %s MB restas"
+  "swd.status.low_disk_space": "Malmulte da diskospaco: nur %s MB restas",
+  "swd.screen.config.label.zip_after_download": "ZIP post elŝuto:",
+  "swd.tooltip.zip_after_download.1": "Aŭtomate paki la konservitan mondon en ZIP",
+  "swd.tooltip.zip_after_download.2": "kiam konservado ĉesas, kaj permesi dividi ĝin el ŝprucfenestro.",
+  "swd.button.share_last_world": "Dividi lastan mondon",
+  "swd.zip.title": "Monda ZIP",
+  "swd.zip.status.packing": "Pakante la mondon en ZIP...",
+  "swd.zip.status.ready": "ZIP estas preta.",
+  "swd.zip.status.error": "Pakado malsukcesis: %s",
+  "swd.zip.button.share": "Dividi",
+  "swd.zip.share.copying": "Dividante ZIP...",
+  "swd.zip.share.success": "ZIP dividita al: %s",
+  "swd.zip.share.error": "Ne eblis dividi ZIP: %s\nZIP-loko: %s",
+  "swd.zip.checkbox.dont_ask_again": "Ne demandu denove"
 }

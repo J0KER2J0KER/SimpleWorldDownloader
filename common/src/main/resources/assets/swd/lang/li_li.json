@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Altijd",
   "swd.tooltip.chunk_map.1": "Stèl in of 'n kaart tuint welke chunks rónksum de speuler",
   "swd.tooltip.chunk_map.2": "in de downloadmap bewaard waere, ouch van vreuger downloads.",
-  "swd.status.low_disk_space": "Weinig sjiefruumde: nog mer %s MB vrie"
+  "swd.status.low_disk_space": "Weinig sjiefruumde: nog mer %s MB vrie",
+  "swd.screen.config.label.zip_after_download": "ZIP na download:",
+  "swd.tooltip.zip_after_download.1": "De opgeslagen waereld automatisch in 'n ZIP pakke",
+  "swd.tooltip.zip_after_download.2": "wienie 't opslaon staakt en deile vanoet 'n pop-up toestaon.",
+  "swd.button.share_last_world": "Leste waereld deile",
+  "swd.zip.title": "Waereld-ZIP",
+  "swd.zip.status.packing": "Waereld weurt in ZIP gepak...",
+  "swd.zip.status.ready": "ZIP is klaor.",
+  "swd.zip.status.error": "Pakke mislök: %s",
+  "swd.zip.button.share": "Deile",
+  "swd.zip.share.copying": "ZIP weurt gedeild...",
+  "swd.zip.share.success": "ZIP gedeild nao: %s",
+  "swd.zip.share.error": "Kós ZIP neet deile: %s\nZIP-locatie: %s",
+  "swd.zip.checkbox.dont_ask_again": "Neet mie vraoge"
 }

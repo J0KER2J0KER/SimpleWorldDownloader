@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Jümmers",
   "swd.tooltip.chunk_map.1": "Stell in, wokeen en Koort wiest, welke Chunks üm den Speler rüm",
   "swd.tooltip.chunk_map.2": "in'n Download-Orner spiekert sünd, ok ut fröhere Downloads.",
-  "swd.status.low_disk_space": "Wienig Spiekerplatz: bloots noch %s MB free"
+  "swd.status.low_disk_space": "Wienig Spiekerplatz: bloots noch %s MB free",
+  "swd.screen.config.label.zip_after_download": "ZIP na Download:",
+  "swd.tooltip.zip_after_download.1": "De sekert Welt automaatsch in en ZIP packen",
+  "swd.tooltip.zip_after_download.2": "wenn dat Sekern ophöört un Deelen över en Pop-up mööglich maakt.",
+  "swd.button.share_last_world": "Letzte Welt delen",
+  "swd.zip.title": "Welt-ZIP",
+  "swd.zip.status.packing": "Welt warrt in ZIP packt...",
+  "swd.zip.status.ready": "ZIP is fardig.",
+  "swd.zip.status.error": "Packen fehlslaan: %s",
+  "swd.zip.button.share": "Delen",
+  "swd.zip.share.copying": "ZIP warrt deelt...",
+  "swd.zip.share.success": "ZIP deelt na: %s",
+  "swd.zip.share.error": "Kunn ZIP nich delen: %s\nZIP-Oort: %s",
+  "swd.zip.checkbox.dont_ask_again": "Nicht wedder fragen"
 }

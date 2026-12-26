@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "हमेशा",
   "swd.tooltip.chunk_map.1": "सेट करें कि क्या मैप दिखाता है कि खिलाड़ी के आसपास कौन से चंक",
   "swd.tooltip.chunk_map.2": "डाउनलोड फ़ोल्डर में सहेजे गए हैं, पिछले डाउनलोड सहित।",
-  "swd.status.low_disk_space": "डिस्क स्थान कम है: केवल %s MB खाली है"
+  "swd.status.low_disk_space": "डिस्क स्थान कम है: केवल %s MB खाली है",
+  "swd.screen.config.label.zip_after_download": "डाउनलोड के बाद ZIP:",
+  "swd.tooltip.zip_after_download.1": "सहेजी गई दुनिया को स्वचालित रूप से ZIP में पैक करें",
+  "swd.tooltip.zip_after_download.2": "जब सहेजना रुके और पॉप-अप से उसे साझा करने की सुविधा दें।",
+  "swd.button.share_last_world": "पिछली दुनिया साझा करें",
+  "swd.zip.title": "विश्व ZIP",
+  "swd.zip.status.packing": "दुनिया को ZIP में पैक किया जा रहा है...",
+  "swd.zip.status.ready": "ZIP तैयार है।",
+  "swd.zip.status.error": "पैकिंग विफल: %s",
+  "swd.zip.button.share": "साझा करें",
+  "swd.zip.share.copying": "ZIP साझा किया जा रहा है...",
+  "swd.zip.share.success": "ZIP यहाँ साझा किया गया: %s",
+  "swd.zip.share.error": "ZIP साझा नहीं कर सका: %s\nZIP स्थान: %s",
+  "swd.zip.checkbox.dont_ask_again": "दोबारा न पूछें"
 }

@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Semper",
   "swd.tooltip.chunk_map.1": "Imposta se una mappa la mostra quai chunk intorna al giugadur",
   "swd.tooltip.chunk_map.2": "hin salvad in la cartela di download, anca di download passad.",
-  "swd.status.low_disk_space": "Poch spazi liber sul disch: resten domà %s MB"
+  "swd.status.low_disk_space": "Poch spazi liber sul disch: resten domà %s MB",
+  "swd.screen.config.label.zip_after_download": "ZIP dòpo el download:",
+  "swd.tooltip.zip_after_download.1": "Met in automatich el mond salvad dent in un ZIP",
+  "swd.tooltip.zip_after_download.2": "quand el salvament al finiss e 'l permet de condivìdel da una büseda.",
+  "swd.button.share_last_world": "Condivid l'ultim mond",
+  "swd.zip.title": "ZIP del mond",
+  "swd.zip.status.packing": "Dreevia a imballà el mond in ZIP...",
+  "swd.zip.status.ready": "El ZIP l'è pront.",
+  "swd.zip.status.error": "Imballà l'è andà mal: %s",
+  "swd.zip.button.share": "Condivid",
+  "swd.zip.share.copying": "Dreevia a condivid el ZIP...",
+  "swd.zip.share.success": "ZIP condivis in: %s",
+  "swd.zip.share.error": "S'è podud minga condivid el ZIP: %s\nPosizion del ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "Nan dumandà püssee"
 }

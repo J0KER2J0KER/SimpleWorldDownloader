@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "سنتياسا",
   "swd.tooltip.chunk_map.1": "تتڤكن سام اد ڤتا منونجوقكن چوند مان يڠ براد د سکيليڠ ڤماءين",
   "swd.tooltip.chunk_map.2": "دسيمڤن دالم فولدر موات تورون، ترماسوق موات تورون سبلومڽ.",
-  "swd.status.low_disk_space": "روڠ چاکرا رنداه: هاڽ %s MB تيڠݢل"
+  "swd.status.low_disk_space": "روڠ چاکرا رنداه: هاڽ %s MB تيڠݢل",
+  "swd.screen.config.label.zip_after_download": "ZIP سلڤس موات تورون:",
+  "swd.tooltip.zip_after_download.1": "ڤيك دنيا يڠ دسيمڤن سچارا اوتوماتيك کدالم ZIP",
+  "swd.tooltip.zip_after_download.2": "ڤبيلا ڤنيمڤنن برهينتي دان بنرکن ڤرکونگسن درڤد ڤوڤ-اءڤ.",
+  "swd.button.share_last_world": "کونسي دنيا ترداخير",
+  "swd.zip.title": "ZIP دنيا",
+  "swd.zip.status.packing": "مڠيکک دنيا کدالم ZIP...",
+  "swd.zip.status.ready": "ZIP سديا.",
+  "swd.zip.status.error": "ڤيکک مڠݢل: %s",
+  "swd.zip.button.share": "کونسي",
+  "swd.zip.share.copying": "مڠونسي ZIP...",
+  "swd.zip.share.success": "ZIP دکونسي ک: %s",
+  "swd.zip.share.error": "تيدق داڤت مڠونسي ZIP: %s\nلوکاسي ZIP: %s",
+  "swd.zip.checkbox.dont_ask_again": "جاڠن تانيا لاݢي"
 }

@@ -1,6 +1,7 @@
 package com.j0ker2j0ker.swd.client.screen;
 
 import com.j0ker2j0ker.swd.client.Swd;
+import com.j0ker2j0ker.swd.client.download.WorldZipper;
 import com.j0ker2j0ker.swd.client.util.SwdConfig;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.Button;
@@ -86,6 +87,11 @@ public class SwdConfigScreen extends Screen {
     private static final List<Component> CHUNK_MAP_DESC = List.of(
             Component.translatable("swd.tooltip.chunk_map.1"),
             Component.translatable("swd.tooltip.chunk_map.2")
+    );
+
+    private static final List<Component> ZIP_AFTER_DOWNLOAD_DESC = List.of(
+            Component.translatable("swd.tooltip.zip_after_download.1"),
+            Component.translatable("swd.tooltip.zip_after_download.2")
     );
 
     public SwdConfigScreen(Screen parent) {
@@ -202,6 +208,19 @@ public class SwdConfigScreen extends Screen {
                 mode -> Component.translatable("swd.screen.config.chunk_map_mode." + mode.name().toLowerCase(Locale.ROOT)),
                 () -> Swd.CONFIG.chunkMapMode,
                 value -> Swd.CONFIG.chunkMapMode = value
+        ));
+
+        this.settings.add(new BooleanSettingEntry(
+                Component.translatable("swd.screen.config.label.zip_after_download"),
+                ZIP_AFTER_DOWNLOAD_DESC, labelX, 345, controlX, 340,
+                () -> Swd.CONFIG.zipAfterDownload,
+                value -> Swd.CONFIG.zipAfterDownload = value
+        ));
+
+        this.settings.add(new ButtonSettingEntry(
+                labelX, 375, panelWidth - 16,
+                WorldZipper::canShareLastWorld,
+                () -> WorldZipper.shareLastWorld(this)
         ));
 
         for (SettingEntry setting : this.settings) {
@@ -456,6 +475,49 @@ public class SwdConfigScreen extends Screen {
             if (this.button != null) {
                 setter.accept(this.button.getValue());
             }
+        }
+    }
+
+    private final class ButtonSettingEntry extends SettingEntry {
+        private final int buttonX;
+        private final int baseButtonY;
+        private final int buttonWidth;
+        private final BooleanSupplier active;
+        private final Runnable action;
+        private Button button;
+
+        private ButtonSettingEntry(int buttonX, int buttonY, int buttonWidth,
+                                   BooleanSupplier active, Runnable action) {
+            super(Component.empty(), List.of(), buttonX, buttonY, buttonX);
+            this.buttonX = buttonX;
+            this.baseButtonY = buttonY;
+            this.buttonWidth = buttonWidth;
+            this.active = active;
+            this.action = action;
+        }
+
+        @Override
+        public void addWidgets(ConfigScrollPanel panel) {
+            this.button = Button.builder(
+                            Component.translatable("swd.button.share_last_world"),
+                            b -> this.action.run())
+                    .pos(buttonX, panel.getY() + baseButtonY)
+                    .width(buttonWidth)
+                    .build();
+            this.button.active = this.active.getAsBoolean();
+            panel.addWidget(this.button);
+        }
+
+        @Override
+        public void updateWidgetPosition(int panelY, int scrollOffset) {
+            if (this.button != null) {
+                this.button.setY(panelY + this.baseButtonY - scrollOffset);
+                this.button.active = this.active.getAsBoolean();
+            }
+        }
+
+        @Override
+        public void applyToConfig() {
         }
     }
 

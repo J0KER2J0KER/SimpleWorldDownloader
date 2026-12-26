@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Үргэлж",
   "swd.tooltip.chunk_map.1": "Газрын зураг тоглогчийн эргэн тойронд ямар чанк",
   "swd.tooltip.chunk_map.2": "татах хавтаст хадгалагдсаныг харуулахыг тохируулна, өмнөх татан авалтаас ч гэсэн.",
-  "swd.status.low_disk_space": "Дискний зай бага байна: ердөө %s МБ үлдсэн"
+  "swd.status.low_disk_space": "Дискний зай бага байна: ердөө %s МБ үлдсэн",
+  "swd.screen.config.label.zip_after_download": "Таталтын дараах ZIP:",
+  "swd.tooltip.zip_after_download.1": "Хадгалсан ертөнцийг автоматаар ZIP болгон баглах",
+  "swd.tooltip.zip_after_download.2": "хадгалалт зогсоход болон үүнийг поп-апаас хуваалцахыг зөвшөөрөх.",
+  "swd.button.share_last_world": "Сүүлийн ертөнцийг хуваалцах",
+  "swd.zip.title": "Ертөнцийн ZIP",
+  "swd.zip.status.packing": "Ертөнцийг ZIP болгон баглаж байна...",
+  "swd.zip.status.ready": "ZIP бэлэн боллоо.",
+  "swd.zip.status.error": "Баглах амжилтгүй: %s",
+  "swd.zip.button.share": "Хуваалцах",
+  "swd.zip.share.copying": "ZIP хуваалцаж байна...",
+  "swd.zip.share.success": "ZIP-г энд хуваалцлаа: %s",
+  "swd.zip.share.error": "ZIP-г хуваалцаж чадсангүй: %s\nZIP байршил: %s",
+  "swd.zip.checkbox.dont_ask_again": "Дахин бүү асуу"
 }

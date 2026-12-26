@@ -60,5 +60,18 @@
   "swd.screen.config.chunk_map_mode.always": "Immer",
   "swd.tooltip.chunk_map.1": "Stell en, ov en Kaat zeisch, wölshe Chunks öm dä Spiller eröm",
   "swd.tooltip.chunk_map.2": "em Download-Ordnor jespeichert sin, och us frühere Downloads.",
-  "swd.status.low_disk_space": "Winnisch Plaz op de Plaat: blohs noch %s MB frei"
+  "swd.status.low_disk_space": "Winnisch Plaz op de Plaat: blohs noch %s MB frei",
+  "swd.screen.config.label.zip_after_download": "ZIP nohm Download:",
+  "swd.tooltip.zip_after_download.1": "De jespeicherte Welt automattisch en en ZIP packe",
+  "swd.tooltip.zip_after_download.2": "wenn et Speichere ophürt un dat Deile us nem Pop-up müjjelesch mäht.",
+  "swd.button.share_last_world": "Letzte Welt deile",
+  "swd.zip.title": "Welt-ZIP",
+  "swd.zip.status.packing": "Welt weed en ZIP pack...",
+  "swd.zip.status.ready": "ZIP es fäädisch.",
+  "swd.zip.status.error": "Packe es scheef jelaafe: %s",
+  "swd.zip.button.share": "Deile",
+  "swd.zip.share.copying": "ZIP weed jedeilt...",
+  "swd.zip.share.success": "ZIP jedeilt noh: %s",
+  "swd.zip.share.error": "ZIP kunnt nit jedeilt wääde: %s\nZIP-Ort: %s",
+  "swd.zip.checkbox.dont_ask_again": "Nimm mieh froge"
 }

@@ -3,6 +3,7 @@ package com.j0ker2j0ker.swd.neoforge;
 import com.j0ker2j0ker.swd.client.Swd;
 import com.j0ker2j0ker.swd.client.screen.SwdConfigScreen;
 import com.j0ker2j0ker.swd.client.download.SaveManager;
+import com.j0ker2j0ker.swd.client.download.WorldZipper;
 import com.j0ker2j0ker.swd.client.util.SwdBossBar;
 import com.j0ker2j0ker.swd.client.util.SwdChunkMap;
 import net.minecraft.client.Minecraft;
@@ -92,6 +93,7 @@ public class SwdNeoForge {
 
     @SubscribeEvent
     public void onShutdown(GameShuttingDownEvent event) {
+        WorldZipper.beginGameShutdown();
         SaveManager.stop();
         SwdChunkMap.clear();
         Swd.CONFIG.save();
