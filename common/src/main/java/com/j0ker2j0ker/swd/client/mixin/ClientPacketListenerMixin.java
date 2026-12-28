@@ -1,5 +1,8 @@
 package com.j0ker2j0ker.swd.client.mixin;
 
+import net.minecraft.network.protocol.game.ClientboundRemoveEntitiesPacket;
+import net.minecraft.network.protocol.game.ClientboundAddEntityPacket;
+import net.minecraft.network.protocol.game.ClientboundRespawnPacket;
 import com.j0ker2j0ker.swd.client.download.SaveManager;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientPacketListener;
@@ -47,6 +50,21 @@ public abstract class ClientPacketListenerMixin {
         if (!SaveManager.isWithinSaveDistance(packet.pos())) return;
 
         SaveManager.saveChunkNow(packet.pos().getWorldPosition());
+    }
+
+    @Inject(method = "handleRemoveEntities", at = @At("HEAD"))
+    private void handleRemoveEntities(ClientboundRemoveEntitiesPacket packet, CallbackInfo ci) {
+        if (Minecraft.getInstance().isSameThread()) packet.entityIds().forEach((int id) -> SaveManager.onEntityRemoved(id));
+    }
+
+    @Inject(method = "handleAddEntity", at = @At("HEAD"))
+    private void handleAddEntity(ClientboundAddEntityPacket packet, CallbackInfo ci) {
+        if (Minecraft.getInstance().isSameThread()) SaveManager.onEntityAdded(packet.getUUID());
+    }
+
+    @Inject(method = "handleRespawn", at = @At("HEAD"))
+    private void handleRespawn(ClientboundRespawnPacket packet, CallbackInfo ci) {
+        if (Minecraft.getInstance().isSameThread()) SaveManager.onRespawn();
     }
 
     @Inject(method = "handleAwardStats", at = @At("TAIL"))

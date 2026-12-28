@@ -32,7 +32,7 @@ final class ChunkNbtMerger {
                 CompoundTag mergedEntity = newNbt.copy();
 
                 Tag oldItems = copyTag(oldNbt, "Items");
-                if (!hasNonEmptyList(newNbt, "Items") && oldItems != null) {
+                if (!newNbt.contains("Items") && oldItems != null) {
                     mergedEntity.put("Items", oldItems);
                 }
 
@@ -118,19 +118,18 @@ final class ChunkNbtMerger {
             CompoundTag oldNbt = key.isEmpty() ? null : oldByKey.get(key);
 
             if (oldNbt != null) {
-                boolean newHasInv = newNbt.contains("Items") && !newNbt.getList("Items").orElse(new ListTag()).isEmpty();
                 // Keep the current server packet as the base so empty packets do not
                 // roll the block entity back to an older snapshot.
                 CompoundTag mergedBe = newNbt.copy();
 
                 Tag oldItems = copyTag(oldNbt, "Items");
-                Tag oldDisabled = copyTag(oldNbt, "Disabled");
+                Tag oldDisabled = copyTag(oldNbt, "disabled_slots");
                 Tag oldTriggered = copyTag(oldNbt, "Triggered");
                 Tag oldCrafting = copyTag(oldNbt, "crafting_ticks_remaining");
                 Tag oldBook = copyTag(oldNbt, "Book");
 
-                if (!newHasInv && oldItems != null) mergedBe.put("Items", oldItems);
-                if (!newNbt.contains("Disabled") && oldDisabled != null) mergedBe.put("Disabled", oldDisabled);
+                if (!newNbt.contains("Items") && oldItems != null) mergedBe.put("Items", oldItems);
+                if (!newNbt.contains("disabled_slots") && oldDisabled != null) mergedBe.put("disabled_slots", oldDisabled);
                 if (!newNbt.contains("Triggered") && oldTriggered != null) mergedBe.put("Triggered", oldTriggered);
                 if (!newNbt.contains("crafting_ticks_remaining") && oldCrafting != null)
                     mergedBe.put("crafting_ticks_remaining", oldCrafting);

@@ -46,6 +46,8 @@ final class ContainerInteractionHandler {
         if (screen instanceof AbstractContainerScreen<?> container && title.equals(Component.translatable("container.enderchest").getString())) {
             if (SaveManager.mc.player == null) return;
 
+            SaveManager.cacheEnderItems = new ArrayList<>(container.getMenu().getItems().subList(0, 27));
+
             int slotIndex = 0;
             for (ItemStack stack : container.getMenu().getItems()) {
                 if (slotIndex >= 27) break;
@@ -145,29 +147,13 @@ final class ContainerInteractionHandler {
 
         SaveManager.cacheBlockInventories.put(pos, new ArrayList<>(items)); // defensive copy
 
-        // Snapshot the full BlockEntity NBT for Crafter/Dropper/Dispenser.
-        // The server only sends inventory data during active GUI interaction;
-        // non-inventory fields (Crafter disabled/triggered, etc.) must come from
-        // the client-side BE at the moment the player closes the screen.
-        if (SaveManager.mc.level != null && isPrecisionBlockEntityScreen(screen)) {
-            var be = SaveManager.mc.level.getBlockEntity(pos);
-            if (be != null) {
-                CompoundTag snapshot = be.saveWithFullMetadata(SaveManager.mc.level.registryAccess());
-                // Remove the Items key from the snapshot — we'll inject from cache later.
-                snapshot.remove("Items");
-                SaveManager.blockEntitySnapshots.put(pos, snapshot);
-            }
+        // The crafter's disabled slots only exist in the open menu
+        if (screen instanceof net.minecraft.client.gui.screens.inventory.CrafterScreen crafter) {
+            SaveManager.cacheDisabledSlots.put(pos, java.util.stream.IntStream.range(0, 9)
+                    .filter(crafter.getMenu()::isSlotDisabled).toArray());
         }
 
         SaveManager.saveChunkNow(pos);
-    }
-
-    static boolean isPrecisionBlockEntityScreen(Screen screen) {
-        if (screen == null) return false;
-        return switch (screen.getClass().getSimpleName()) {
-            case "CrafterScreen", "DispenserScreen", "DropperScreen" -> true;
-            default -> false;
-        };
     }
 
     static boolean cachePairedChestInventories(BlockPos pos, List<ItemStack> items) {
@@ -197,7 +183,7 @@ final class ContainerInteractionHandler {
         List<ItemStack> leftHalf = new ArrayList<>(items.subList(0, SaveManager.SINGLE_CHEST_SLOTS));
         List<ItemStack> rightHalf = new ArrayList<>(items.subList(SaveManager.SINGLE_CHEST_SLOTS, SaveManager.DOUBLE_CHEST_SLOTS));
 
-        if (type == ChestType.LEFT) {
+        if (type == ChestType.RIGHT) {
             SaveManager.cacheBlockInventories.put(pos, leftHalf);
             SaveManager.cacheBlockInventories.put(partnerPos, rightHalf);
         } else {
@@ -244,7 +230,7 @@ final class ContainerInteractionHandler {
             EntityDataSerializer.saveVillagerData(data).ifPresent(tag -> overlay.put("VillagerData", tag));
             overlay.putBoolean("VillagerDataFinalized", true);
 
-            UUID gossipTarget = SaveManager.cachePlayerUuid != null ? SaveManager.cachePlayerUuid : (SaveManager.mc.player != null ? SaveManager.mc.player.getUUID() : null);
+            UUID gossipTarget = SaveManager.cachePlayerUuid != null ? SaveManager.cachePlayerUuid : SaveManager.mc.getUser().getProfileId();
             overlay.put("Gossips", EntityDataSerializer.buildGossips(reputation, gossipTarget));
         }
 

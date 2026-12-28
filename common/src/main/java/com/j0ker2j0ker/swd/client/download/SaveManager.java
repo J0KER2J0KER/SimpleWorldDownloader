@@ -57,7 +57,9 @@ public class SaveManager {
     static HashMap<BlockPos, CompoundTag> cacheLecterns;
     static HashMap<UUID, List<ItemStack>> cacheEntityInventories;
     static HashMap<UUID, CompoundTag> cacheEntityOverrides;
-    static HashMap<BlockPos, CompoundTag> blockEntitySnapshots;
+    static HashMap<BlockPos, int[]> cacheDisabledSlots;
+    static List<ItemStack> cacheEnderItems;
+    static final Map<UUID, UnloadedEntity> unloadedEntities = new HashMap<>();
     static java.util.Set<UUID> interactedEntities;
     static UUID cachePlayerUuid;
     static JsonObject cachedStatsByType;
@@ -97,6 +99,8 @@ public class SaveManager {
             Swd.CONFIG.rememberWorldFolder(path);
         }
 
+        cacheEnderItems = null;
+        unloadedEntities.clear();
         WorldSessionFiles.setupWorldFolder();
         DiskSpaceMonitor.start(saveSessionId);
         ScoreboardWriter.start();
@@ -108,9 +112,9 @@ public class SaveManager {
         cacheLecterns = new HashMap<>();
         cacheEntityInventories = new HashMap<>();
         cacheEntityOverrides = new HashMap<>();
-        blockEntitySnapshots = new HashMap<>();
+        cacheDisabledSlots = new HashMap<>();
         interactedEntities = new HashSet<>();
-        cachePlayerUuid = mc.player.getUUID();
+        cachePlayerUuid = mc.getUser().getProfileId();
         cachedStatsByType = new JsonObject();
         cachedAdvancements = new JsonObject();
         removedAdvancements = new HashSet<>();
@@ -179,7 +183,9 @@ public class SaveManager {
         if (cacheLecterns != null) cacheLecterns.clear();
         if (cacheEntityInventories != null) cacheEntityInventories.clear();
         if (cacheEntityOverrides != null) cacheEntityOverrides.clear();
-        if (blockEntitySnapshots != null) blockEntitySnapshots.clear();
+        if (cacheDisabledSlots != null) cacheDisabledSlots.clear();
+        cacheEnderItems = null;
+        unloadedEntities.clear();
         if (interactedEntities != null) interactedEntities.clear();
         cachePlayerUuid = null;
         cachedStatsByType = null;
@@ -205,6 +211,38 @@ public class SaveManager {
 
     public static void onScreenClosed(Screen screen) {
         ContainerInteractionHandler.onScreenClosed(screen);
+        if (screen instanceof net.minecraft.client.gui.screens.inventory.AbstractContainerScreen<?>
+                && mc.player != null && mc.player.containerMenu == mc.player.inventoryMenu) {
+            lastClicked = null;
+        }
+    }
+
+    public static void onEntityRemoved(int entityId) {
+        if (!isSaving || mc.level == null || mc.player == null || mc.isLocalServer() || !Swd.CONFIG.includeEntities) return;
+        net.minecraft.world.entity.Entity entity = mc.level.getEntity(entityId);
+        if (entity == null || !entity.isAlive()) return;
+        entity = entity.getRootVehicle();
+        if (entity instanceof net.minecraft.world.entity.player.Player || !entity.isAlive()) return;
+        if (entity instanceof net.minecraft.world.entity.projectile.Projectile
+                || entity instanceof net.minecraft.world.entity.item.PrimedTnt
+                || entity instanceof net.minecraft.world.entity.item.FallingBlockEntity) return;
+        double dx = entity.getX() - mc.player.getX();
+        double dz = entity.getZ() - mc.player.getZ();
+        if (!mc.player.isDeadOrDying() && dx * dx + dz * dz <= 32 * 32) return;
+        CompoundTag nbt = ChunkNbtWriter.saveEntityToNbt(entity);
+        if (!nbt.contains("id")) return;
+        EntityDataSerializer.applyCachedDataRecursive(nbt);
+        unloadedEntities.putIfAbsent(entity.getUUID(), new UnloadedEntity(
+                ChunkSaveCoordinator.packChunkDimKey(entity.chunkPosition(), mc.level.dimension()), nbt));
+    }
+
+    public static void onEntityAdded(UUID uuid) {
+        unloadedEntities.remove(uuid);
+    }
+
+    public static void onRespawn() {
+        if (!isSaving || mc.level == null || mc.isLocalServer()) return;
+        resaveLoadedChunks(getSaveRadius());
     }
 
     /** Caches entity interaction data so it is retained in later chunk saves. */
@@ -361,6 +399,8 @@ public class SaveManager {
         long least = uuid.getLeastSignificantBits();
         return new int[]{(int) (most >> 32), (int) most, (int) (least >> 32), (int) least};
     }
+
+    record UnloadedEntity(String chunkKey, CompoundTag nbt) {}
 
     static record ChunkSaveTask(ChunkPos pos, CompoundTag blockNbt, CompoundTag entityNbt,
                                  net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level> dimension,

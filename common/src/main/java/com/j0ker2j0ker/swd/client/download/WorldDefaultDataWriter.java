@@ -14,7 +14,7 @@ final class WorldDefaultDataWriter {
 
         // custom_boss_events.dat
         CompoundTag root = new CompoundTag();
-        root.put("data", new ListTag());
+        root.put("data", new CompoundTag());
         root.putInt("DataVersion", dataVersion);
 
         Path custom_boss_eventsDat = datFolder.resolve("custom_boss_events.dat");
@@ -94,7 +94,7 @@ final class WorldDefaultDataWriter {
         CompoundTag sequences = new CompoundTag();
         CompoundTag snow = new CompoundTag();
         snow.putLongArray("source", new long[]{0, 0});
-        sequences.put("Minecraft:blocks/snow", snow);
+        sequences.put("minecraft:blocks/snow", snow);
         data.put("sequences", sequences);
 
         root = new CompoundTag();
@@ -117,7 +117,7 @@ final class WorldDefaultDataWriter {
 
         // scoreboard.dat
         root = new CompoundTag();
-        root.put("data", new ListTag());
+        root.put("data", new CompoundTag());
         root.putInt("DataVersion", dataVersion);
 
         Path scoreboardDat = datFolder.resolve("scoreboard.dat");
@@ -125,7 +125,7 @@ final class WorldDefaultDataWriter {
 
         // stopwatches.dat
         data = new CompoundTag();
-        data.put("stopwatches", new ListTag());
+        data.put("stopwatches", new CompoundTag());
 
         root = new CompoundTag();
         root.put("data", data);
@@ -140,7 +140,7 @@ final class WorldDefaultDataWriter {
         data.putByte("thundering", (byte) 0);
         data.putByte("clear_weather_time", (byte) 0);
         data.putInt("rain_time", 0);
-        data.putInt("thundering_time", 0);
+        data.putInt("thunder_time", 0);
 
         root = new CompoundTag();
         root.put("data", data);
@@ -194,7 +194,7 @@ final class WorldDefaultDataWriter {
         generator = new CompoundTag();
         generator.putString("type", "minecraft:flat");
         settings = new CompoundTag();
-        settings.putString("biome", "minecraft:the_nether");
+        settings.putString("biome", "minecraft:nether_wastes");
         settings.put("layers", new ListTag());
         settings.putByte("features", (byte) 0);
         settings.putByte("lakes", (byte) 0);

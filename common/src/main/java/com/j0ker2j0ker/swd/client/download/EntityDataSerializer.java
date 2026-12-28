@@ -37,6 +37,7 @@ final class EntityDataSerializer {
 
             wc.getLevel().getEntities(null, box).forEach(entity -> {
                 if (entity instanceof net.minecraft.world.entity.player.Player) return;
+                if (entity instanceof net.minecraft.world.entity.boss.enderdragon.EnderDragonPart) return;
                 if (entity.isPassenger()) return;
                 if (!entity.chunkPosition().equals(pos)) return;
 
@@ -49,6 +50,13 @@ final class EntityDataSerializer {
                 applyCachedDataRecursive(entityNbt);
 
                 entityList.add(entityNbt);
+            });
+
+            String chunkKey = ChunkSaveCoordinator.packChunkDimKey(pos, wc.getLevel().dimension());
+            SaveManager.unloadedEntities.forEach((uuid, unloaded) -> {
+                if (unloaded.chunkKey().equals(chunkKey) && wc.getLevel().getEntity(uuid) == null) {
+                    entityList.add(unloaded.nbt().copy());
+                }
             });
         }
 
@@ -66,6 +74,12 @@ final class EntityDataSerializer {
                 return;
             }
             CompoundTag beTag = be.saveWithFullMetadata(wc.getLevel().registryAccess());
+            boolean syncsItems = be instanceof net.minecraft.world.level.block.entity.ShelfBlockEntity
+                    || be instanceof net.minecraft.world.level.block.entity.CampfireBlockEntity;
+            if (!syncsItems && beTag.getList("Items").map(ListTag::isEmpty).orElse(false)) beTag.remove("Items");
+            if (beTag.getIntArray("disabled_slots").map(slots -> slots.length == 0).orElse(false)) beTag.remove("disabled_slots");
+            int[] disabledSlots = SaveManager.cacheDisabledSlots.get(bePos);
+            if (disabledSlots != null) beTag.putIntArray("disabled_slots", disabledSlots.clone());
             injectCachedBlockInventory(bePos, beTag);
             if (be instanceof LecternBlockEntity) {
                 injectCachedLectern(bePos, wc.getBlockState(bePos).getValue(LecternBlock.HAS_BOOK), beTag);
@@ -109,6 +123,7 @@ final class EntityDataSerializer {
     }
 
     static void applyCachedDataRecursive(CompoundTag entityNbt) {
+        if (entityNbt.getList("Items").map(ListTag::isEmpty).orElse(false)) entityNbt.remove("Items");
         UUID uuid = readUuidFromNbt(entityNbt);
         if (uuid != null && SaveManager.interactedEntities.contains(uuid)) {
             if (SaveManager.cacheEntityInventories.containsKey(uuid)) {

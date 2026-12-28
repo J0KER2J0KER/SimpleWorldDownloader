@@ -71,8 +71,6 @@ public final class WorldMetadataWriter {
         CompoundTag dataPacks = new CompoundTag();
         ListTag enabled = new ListTag();
         enabled.add(StringTag.valueOf("vanilla"));
-        enabled.add(StringTag.valueOf("fabric-convention-tags-v2"));
-        enabled.add(StringTag.valueOf("fabric-gametest-api-v1"));
         dataPacks.put("Enabled", enabled);
         ListTag disabled = new ListTag();
         disabled.add(StringTag.valueOf("minecart_improvements"));

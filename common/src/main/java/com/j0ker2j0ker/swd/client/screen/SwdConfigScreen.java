@@ -290,16 +290,22 @@ public class SwdConfigScreen extends Screen {
                 int mouseX,
                 int mouseY) {
             int y = panelY + baseLabelY - (int) SwdConfigScreen.this.scrollPanel.scrollAmount();
-            graphics.text(font, label, labelX, y, 0xFFFFFFFF);
+            int labelWidth = controlX - labelX - 4;
+            var lines = font.split(label, labelWidth);
+            int height = lines.size() * font.lineHeight;
+            y -= (height - font.lineHeight) / 2;
+            for (int i = 0; i < lines.size(); i++) {
+                graphics.text(font, lines.get(i), labelX, y + i * font.lineHeight, 0xFFFFFFFF);
+            }
 
-            int maxWidth = Math.min(font.width(label), controlX - labelX);
+            int maxWidth = Math.min(font.width(label), labelWidth);
             int panelTop = SwdConfigScreen.this.scrollPanel.getY();
             int panelBottom = SwdConfigScreen.this.scrollPanel.getBottom();
             if (!tooltip.isEmpty()
                     && SwdConfigScreen.this.scrollPanel.isMouseOver(mouseX, mouseY)
-                    && y + font.lineHeight > panelTop && y < panelBottom
+                    && y + height > panelTop && y < panelBottom
                     && mouseX >= labelX && mouseX < labelX + maxWidth
-                    && mouseY >= y && mouseY < y + font.lineHeight) {
+                    && mouseY >= y && mouseY < y + height) {
                 graphics.setComponentTooltipForNextFrame(font, tooltip, mouseX, mouseY);
             }
         }
@@ -352,7 +358,6 @@ public class SwdConfigScreen extends Screen {
                             Component.translatable("swd.button.reset"),
                             button -> {
                                 this.setValue("");
-                                Swd.CONFIG.saveWorldTo = "";
                             })
                     .pos(fieldX + fieldW + 10, panel.getY() + baseFieldY)
                     .width(60)
@@ -636,7 +641,7 @@ public class SwdConfigScreen extends Screen {
                 protected void updateMessage() {
                     this.value = selectedValue() / 5.0;
                     int seconds = selectedValue();
-                    this.setMessage(seconds == 0 ? Component.literal("Off") : Component.literal(seconds + " s"));
+                    this.setMessage(seconds == 0 ? net.minecraft.network.chat.CommonComponents.OPTION_OFF : Component.literal(seconds + " s"));
                 }
 
                 @Override

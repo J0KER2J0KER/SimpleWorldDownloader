@@ -24,7 +24,7 @@ final class PlayerProgressTracker {
         if (!SaveManager.isSaving || SaveManager.path == null || SaveManager.mc.player == null || SaveManager.mc.isLocalServer() || SaveManager.mc.getCurrentServer() == null)
             return;
         if (SaveManager.cachedStatsByType == null) SaveManager.cachedStatsByType = new JsonObject();
-        if (SaveManager.cachePlayerUuid == null) SaveManager.cachePlayerUuid = SaveManager.mc.player.getUUID();
+        if (SaveManager.cachePlayerUuid == null) SaveManager.cachePlayerUuid = SaveManager.mc.getUser().getProfileId();
 
         boolean changed = false;
         for (Object2IntMap.Entry<Stat<?>> entry : packet.stats().object2IntEntrySet()) {
@@ -53,7 +53,7 @@ final class PlayerProgressTracker {
             return;
         if (SaveManager.cachedAdvancements == null) SaveManager.cachedAdvancements = new JsonObject();
         if (SaveManager.removedAdvancements == null) SaveManager.removedAdvancements = new HashSet<>();
-        if (SaveManager.cachePlayerUuid == null) SaveManager.cachePlayerUuid = SaveManager.mc.player.getUUID();
+        if (SaveManager.cachePlayerUuid == null) SaveManager.cachePlayerUuid = SaveManager.mc.getUser().getProfileId();
 
         boolean changed = false;
         boolean hadProgressUpdates = !packet.progress().isEmpty();
@@ -143,7 +143,7 @@ final class PlayerProgressTracker {
 
         UUID targetPlayerUuid = SaveManager.cachePlayerUuid;
         if (targetPlayerUuid == null && SaveManager.mc.player != null) {
-            targetPlayerUuid = SaveManager.mc.player.getUUID();
+            targetPlayerUuid = SaveManager.mc.getUser().getProfileId();
         }
         if (targetPlayerUuid == null) return;
 

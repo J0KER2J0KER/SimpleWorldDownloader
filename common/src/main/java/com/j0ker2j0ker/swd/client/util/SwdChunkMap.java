@@ -184,7 +184,7 @@ public final class SwdChunkMap {
             checkMarker = false;
         } else if (mode == SwdConfig.ChunkMapMode.ALWAYS) {
             if (mc.getCurrentServer() == null) return;
-            String name = config.saveWorldTo == null ? "" : config.saveWorldTo;
+            String name = config.saveWorldTo == null ? "" : config.saveWorldTo.replaceAll("[\\\\/:*?\"<>|]", "_");
             if (name.isEmpty()) {
                 name = mc.getCurrentServer().ip.replaceAll("[\\\\/:*?\"<>|]", "_");
             }
