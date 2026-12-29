@@ -5,6 +5,7 @@ import com.j0ker2j0ker.swd.client.Swd;
 import com.j0ker2j0ker.swd.client.util.SwdChunkMap;
 import com.j0ker2j0ker.swd.client.util.SwdConfig;
 import com.mojang.serialization.DynamicOps;
+import net.minecraft.SharedConstants;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.item.ItemStack;
@@ -25,7 +26,7 @@ import java.util.concurrent.ScheduledExecutorService;
 
 public class SaveManager {
 
-    static final int DATA_VERSION = 5141;
+    static final int DATA_VERSION = SharedConstants.getCurrentVersion().dataVersion().version();
     static final int PLAYER_INVENTORY_SLOTS = 36;
     static final int DOUBLE_CHEST_SLOTS = 54;
     static final int SINGLE_CHEST_SLOTS = 27;

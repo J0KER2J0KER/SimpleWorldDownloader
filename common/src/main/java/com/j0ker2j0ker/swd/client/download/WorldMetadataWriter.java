@@ -1,5 +1,6 @@
 package com.j0ker2j0ker.swd.client.download;
 
+import net.minecraft.SharedConstants;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.nbt.*;
@@ -18,7 +19,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 
 public final class WorldMetadataWriter {
-    private static final String VERSION_NAME = "26.4.1";
+    private static final String VERSION_NAME = SharedConstants.getCurrentVersion().name();
     private static final byte IS_SNAPSHOT = (byte) 0;
 
     private WorldMetadataWriter() {}
