@@ -25,7 +25,7 @@ import java.util.concurrent.ScheduledExecutorService;
 
 public class SaveManager {
 
-    static final int DATA_VERSION = 5136;
+    static final int DATA_VERSION = 5141;
     static final int PLAYER_INVENTORY_SLOTS = 36;
     static final int DOUBLE_CHEST_SLOTS = 54;
     static final int SINGLE_CHEST_SLOTS = 27;

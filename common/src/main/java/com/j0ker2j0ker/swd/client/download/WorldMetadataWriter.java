@@ -18,8 +18,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 
 public final class WorldMetadataWriter {
-    private static final int DATA_VERSION = 5136;
-    private static final String VERSION_NAME = "26.4";
+    private static final String VERSION_NAME = "26.4.1";
     private static final byte IS_SNAPSHOT = (byte) 0;
 
     private WorldMetadataWriter() {}
@@ -28,7 +27,7 @@ public final class WorldMetadataWriter {
         Files.createDirectories(worldFolder);
         CompoundTag data = new CompoundTag();
 
-        data.putInt("DataVersion", DATA_VERSION);
+        data.putInt("DataVersion", SaveManager.DATA_VERSION);
         data.putString("LevelName", worldName);
         data.putLong("LastPlayed", System.currentTimeMillis());
         data.putInt("version", 19133);
@@ -57,7 +56,7 @@ public final class WorldMetadataWriter {
 
         CompoundTag version = new CompoundTag();
         version.putString("Name", VERSION_NAME);
-        version.putInt("Id", DATA_VERSION);
+        version.putInt("Id", SaveManager.DATA_VERSION);
         version.putString("Series", "main");
         version.putByte("Snapshot", IS_SNAPSHOT);
         data.put("Version", version);
@@ -89,7 +88,7 @@ public final class WorldMetadataWriter {
         ByteBuffer buf = ByteBuffer.allocate(8).putLong(now);
         Files.write(worldFolder.resolve("session.lock"), buf.array());
 
-        WorldDefaultDataWriter.write(worldFolder, spawnDimensionId, activeWorldPath, DATA_VERSION);
+        WorldDefaultDataWriter.write(worldFolder, spawnDimensionId, activeWorldPath, SaveManager.DATA_VERSION);
     }
 
 }
