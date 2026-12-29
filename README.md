@@ -29,6 +29,7 @@ The button next to start/stop opens the settings. You can also use `/swd config`
 
 - Blocks and block entities
 - Entities, including item frames and their items
+- Maps the server has sent to you
 - Scoreboard and teams
 - Server resource pack (if you accepted it)
 - Server icon as world icon
@@ -79,6 +80,11 @@ The button next to start/stop opens the settings. You can also use `/swd config`
 | Chunk re-save delay | Delay before a changed chunk is saved again (up to 5 s). | Off |
 | Save distance | How many chunks around you are saved (0 = only your chunk). | Render Distance |
 | Chunk map | Off, While downloading or Always. | While downloading |
+| ZIP after download | Pack the world into a ZIP when saving stops and show the share pop-up. | On |
+
+## ZIP export
+
+When you stop a download, the world is packed into a ZIP in the `swd-backups` folder and a pop-up lets you share it by copying it to a folder of your choice. You can also use the share button for the last world in the settings.
 
 ## Replays
 
