@@ -259,31 +259,32 @@ final class ScoreboardWriter {
         if (file == null) return;
 
         try {
-            Tag data = ScoreboardSaveData.Packed.CODEC.encodeStart(SaveManager.ops, packed).getOrThrow();
-            CompoundTag root = new CompoundTag();
-            root.put("data", data);
-            root.putInt("DataVersion", SaveManager.DATA_VERSION);
-
-            Path parent = file.getParent();
-            if (parent != null) {
-                Files.createDirectories(parent);
-            }
-            Path temp = Files.createTempFile(parent, "scoreboard-", ".dat.tmp");
-            try {
-                NbtIo.writeCompressed(root, temp);
-                try {
-                    Files.move(temp, file, StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE);
-                } catch (AtomicMoveNotSupportedException e) {
-                    Files.move(temp, file, StandardCopyOption.REPLACE_EXISTING);
-                }
-            } finally {
-                try {
-                    Files.deleteIfExists(temp);
-                } catch (IOException ignored) {
-                }
-            }
+            writeData(file, ScoreboardSaveData.Packed.CODEC.encodeStart(SaveManager.ops, packed).getOrThrow());
         } catch (Exception e) {
             Swd.LOGGER.error("Failed to write scoreboard.dat", e);
+        }
+    }
+
+    static void writeData(Path file, Tag data) throws IOException {
+        CompoundTag root = new CompoundTag();
+        root.put("data", data);
+        root.putInt("DataVersion", SaveManager.DATA_VERSION);
+
+        Path parent = file.getParent();
+        Files.createDirectories(parent);
+        Path temp = Files.createTempFile(parent, "swd-", ".dat.tmp");
+        try {
+            NbtIo.writeCompressed(root, temp);
+            try {
+                Files.move(temp, file, StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE);
+            } catch (AtomicMoveNotSupportedException e) {
+                Files.move(temp, file, StandardCopyOption.REPLACE_EXISTING);
+            }
+        } finally {
+            try {
+                Files.deleteIfExists(temp);
+            } catch (IOException ignored) {
+            }
         }
     }
 

@@ -16,6 +16,7 @@ public class LocalPlayerMixin {
     @Inject(method = "tick", at = @At("TAIL"))
     private void stopSavingOnDeath(CallbackInfo ci) {
         SaveManager.tickScoreboard();
+        SaveManager.tickMaps();
         SaveManager.tickChunkTracking();
         SwdChunkMap.tick(Minecraft.getInstance());
         LocalPlayer player = (LocalPlayer) (Object) this;

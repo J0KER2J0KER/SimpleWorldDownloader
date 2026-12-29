@@ -104,6 +104,7 @@ public class SaveManager {
         WorldSessionFiles.setupWorldFolder();
         DiskSpaceMonitor.start(saveSessionId);
         ScoreboardWriter.start();
+        MapWriter.start();
         if (Swd.CONFIG.includePlayerData) {
             WorldSessionFiles.createPlayerDataFile();
         }
@@ -161,6 +162,7 @@ public class SaveManager {
             return;
         }
         ScoreboardWriter.stop();
+        MapWriter.stop();
         PlayerProgressTracker.flushPlayerMetaFiles(true);
         resaveLoadedChunks(getSaveRadius());
         Thread saveThreadForZip = saveThread;
@@ -390,6 +392,7 @@ public class SaveManager {
 
     public static void saveChunksAround(int radius) { ChunkSaveCoordinator.saveChunksAround(radius); }
     public static void tickScoreboard() { ScoreboardWriter.tick(); }
+    public static void tickMaps() { MapWriter.tick(); }
     public static void saveChunkToRegion(Path folder, LevelChunk chunk, boolean showMessage, net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level> dimension) { ChunkSaveCoordinator.saveChunkToRegion(folder, chunk, showMessage, dimension); }
     public static void scheduleDelayedChunkResave(int x, int z, net.minecraft.resources.ResourceKey<net.minecraft.world.level.Level> dimension) { ChunkSaveCoordinator.scheduleDelayedChunkResave(x, z, dimension); }
     public static void printStatus(Component message) { WorldSessionFiles.printStatus(message); }
